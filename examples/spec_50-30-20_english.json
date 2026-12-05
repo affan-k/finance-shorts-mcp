@@ -1,0 +1,20 @@
+{"tag": "50/30/20 RULE", "currency": "₹", "channel": "@YourChannel",
+ "scenes": [
+  {"say": "Your salary is gone by the 20th? Fix it with one simple rule.", "type": "headline",
+   "lines": ["Salary gone", "by the 20th?"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/9613908/9613908-hd_1080_1920_24fps.mp4"},
+  {"say": "Say you earn thirty thousand rupees a month.", "type": "counter", "label": "Say you earn", "value": 30000, "suffix": "per month",
+   "footage_url": "https://videos.pexels.com/video-files/7383804/7383804-hd_1080_1920_24fps.mp4"},
+  {"say": "Fifty percent, fifteen thousand, goes to needs. Rent, groceries, bills and EMI.", "type": "split", "total": 30000, "active": 0, "darken": 0.75,
+   "segments": [{"pct": 50, "name": "NEEDS", "sub": "Must-pay expenses", "items": ["Rent", "Groceries", "Bills", "EMI"]},
+                {"pct": 30, "name": "WANTS", "sub": "Fun and lifestyle", "items": ["Shopping", "Eating out", "Movies"]},
+                {"pct": 20, "name": "SAVINGS", "sub": "Pay yourself first", "items": ["Savings", "Investing"]}],
+   "footage_url": "https://videos.pexels.com/video-files/40810693/17437343_1080_1920_60fps.mp4"},
+  {"say": "Thirty percent, nine thousand, is for wants. Shopping, eating out, movies.", "type": "split", "total": 30000, "active": 1, "darken": 0.75,
+   "segments": [{"pct": 50, "name": "NEEDS"}, {"pct": 30, "name": "WANTS", "sub": "Fun and lifestyle", "items": ["Shopping", "Eating out", "Movies"]}, {"pct": 20, "name": "SAVINGS"}]},
+  {"say": "And twenty percent, six thousand, goes straight to savings, the day your salary lands.", "type": "split", "total": 30000, "active": 2, "darken": 0.75,
+   "segments": [{"pct": 50, "name": "NEEDS"}, {"pct": 30, "name": "WANTS"}, {"pct": 20, "name": "SAVINGS", "sub": "Pay yourself first", "items": ["Savings", "Investing"]}]},
+  {"say": "Save six thousand every month, and that is seventy two thousand rupees in one year.", "type": "growth", "monthly": 6000, "months": 12, "tagline": "In just 1 year!"},
+  {"say": "Follow for a new money tip every day.", "type": "cta", "lines": ["Follow for daily", "money tips"],
+   "footage_url": "https://videos.pexels.com/video-files/36717013/15561777_1080_1920_60fps.mp4"}
+ ]}
