@@ -4,7 +4,7 @@ You will do 6 parts, about 60 minutes in total, all in your web browser.
 At the end, Claude has its own buttons to make videos and upload them to your channel as PRIVATE.
 
 What you need: the Google account that owns your YouTube channel, a debit/credit card for Google Cloud billing
-(the free tier covers this channel's normal use, but Google asks for a card), and the `finance-shorts-mcp.zip` file.
+(the free tier covers this channel's normal use, but Google asks for a card), and your GitHub repo `affan-k/finance-shorts-mcp`.
 
 ---
 
@@ -62,13 +62,14 @@ and run `python get_youtube_token.py`.)
 ## Part 5: Put the server online with Cloud Run (15 min)
 
 1. In Google Cloud, click the **Cloud Shell** icon (a `>_` box, top right). A terminal opens at the bottom.
-2. Click the three-dot menu in Cloud Shell, then **Upload**, and upload `finance-shorts-mcp.zip`.
-3. Paste this and press Enter:
+2. Paste this and press Enter. It downloads your code from GitHub and makes a secret:
    ```
-   unzip -o finance-shorts-mcp.zip && cd mcp_server && python3 -c "import secrets; print(secrets.token_urlsafe(32))"
+   git clone https://github.com/affan-k/finance-shorts-mcp && cd finance-shorts-mcp && python3 -c "import secrets; print(secrets.token_urlsafe(32))"
    ```
    It prints a long random text. Copy it into your notepad as **MCP_SECRET**.
-4. Paste the command below, but first replace each `PASTE_...` with the value from your notepad
+   (If the repo is private, Cloud Shell asks you to log in to GitHub: use your GitHub username and a
+   personal access token as the password, or make the repo public for this step. The code has no secrets in it.)
+3. Paste the command below, but first replace each `PASTE_...` with the value from your notepad
    and `@YourChannel` with your channel handle:
    ```
    gcloud run deploy finance-shorts --source . --region asia-south1 \
@@ -76,10 +77,14 @@ and run `python get_youtube_token.py`.)
      --set-env-vars "MCP_SECRET=PASTE_SECRET,PEXELS_API_KEY=PASTE_PEXELS,YT_CLIENT_ID=PASTE_ID,YT_CLIENT_SECRET=PASTE_CLIENT_SECRET,YT_REFRESH_TOKEN=PASTE_REFRESH,CHANNEL_NAME=@YourChannel,DEFAULT_VOICE=en-IN-Chirp3-HD-Charon"
    ```
    If it asks questions, answer **Y**. It takes about 5 minutes.
-5. At the end it prints a **Service URL** like `https://finance-shorts-abc123-el.a.run.app`.
+4. At the end it prints a **Service URL** like `https://finance-shorts-abc123-el.a.run.app`.
    Your MCP address is: `SERVICE_URL/mcp/YOUR_MCP_SECRET`
    Example: `https://finance-shorts-abc123-el.a.run.app/mcp/Xy7...`
    The secret in the address is what stops strangers from using your server, so never share this address.
+
+**Updating later:** when Claude improves the code in GitHub, open Cloud Shell and run
+`cd finance-shorts-mcp && git pull && gcloud run deploy finance-shorts --source . --region asia-south1`
+(your secret settings are kept).
 
 ## Part 6: Plug it into Claude (2 min)
 
