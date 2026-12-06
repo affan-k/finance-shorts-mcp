@@ -43,6 +43,15 @@ def main(spec_path, out):
         audio, durs = services.synthesize([sc["say"] for sc in spec["scenes"]], workdir,
                                           spec.get("voice"), spec.get("speed", 1.05))
     render.render(spec, durs, audio, out, workdir)
+    if spec.get("music", True):  # soft, copyright-free background music under the voice
+        import music_bed
+        bed = os.path.join(workdir, "bed.wav")
+        music_bed.make_bed(sum(durs) + 0.5, bed)
+        tmp = out[:-4] + ".music.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", bed, "-filter_complex",
+                        f"[1:a]volume={spec.get('music_volume', 0.13)}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", tmp], check=True)
+        os.replace(tmp, out)
     print(json.dumps({"video": out, "seconds": round(sum(durs), 1),
                       "credits": spec.get("credits", [])}, indent=2))
 

@@ -247,10 +247,11 @@ def captions(d, sc, lt, dur):
 
 
 # ---------------- rendering ----------------
-def footage_reader(path, dur):
+def footage_reader(path, dur, size=(W, H)):
     if not path:
         return None
-    vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+    fw, fh = size
+    vf = f"scale={fw}:{fh}:force_original_aspect_ratio=increase,crop={fw}:{fh},fps={FPS}"
     return subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", path, "-t", f"{dur:.3f}",
                              "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 
@@ -269,23 +270,72 @@ def draw_frame(spec, sc, lt, dur, bg_img, is_first):
     return img
 
 
+LW, LH = 1920, 1080          # landscape (normal YouTube video) size
+PANEL_W = int(W * LH / H)     # portrait graphics panel scaled to full height: 607 px
+
+
+def frame_size(spec):
+    return (LW, LH) if spec.get("format") == "landscape" else (W, H)
+
+
+def draw_frame_landscape(spec, sc, lt, dur, bg_img, is_first):
+    """Footage fills the left side; the animated graphics panel sits on the right."""
+    if bg_img is not None:
+        img = Image.blend(bg_img, Image.new("RGB", (LW, LH), BG), sc.get("darken_l", 0.35))
+    else:
+        img = Image.new("RGB", (LW, LH), BG)
+    panel = Image.new("RGB", (W, H), BG)
+    GRAPHICS[sc.get("type", "headline")](ImageDraw.Draw(panel), sc, lt, spec)
+    img.paste(panel.resize((PANEL_W, LH), Image.LANCZOS), (LW - PANEL_W, 0))
+    d = ImageDraw.Draw(img)
+    left_w = LW - PANEL_W
+    if spec.get("tag"):
+        f = font(30)
+        tw = d.textlength(spec["tag"], font=f)
+        pill(d, 50 + tw / 2 + 28, 40, spec["tag"], f, BG, YELLOW, padx=28, pady=10)
+    if spec.get("channel"):
+        d.text((50, 105), spec["channel"], font=font(28, "Medium"), fill=WHITE)
+    # captions over the footage
+    chunks = caption_chunks(sc["say"])
+    total = sum(len(c) for c in chunks)
+    acc, line = 0.0, chunks[-1]
+    for c in chunks:
+        acc += len(c) / total * dur * 0.95
+        if lt < acc:
+            line = c
+            break
+    f = fit(d, line, 56, left_w - 120)
+    w = d.textlength(line, font=f)
+    x0, y0 = left_w / 2 - w / 2, 900
+    for dx, dy in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2), (4, 5)]:
+        d.text((x0 + dx, y0 + dy), line, font=f, fill=(0, 0, 0))
+    d.text((x0, y0), line, font=f, fill=YELLOW)
+    text_c(d, "Educational only · Not financial advice", left_w / 2, 1030, font(24, "Regular"), MUTED)
+    if lt < 0.15 and not is_first:
+        img = Image.blend(Image.new("RGB", (LW, LH), BG), img, lt / 0.15)
+    return img
+
+
 def render_scene(spec, idx, dur, out):
     sc = spec["scenes"][idx]
     n = max(1, int(round(dur * FPS)))
-    reader = footage_reader(sc.get("footage_path"), n / FPS + 0.5)
+    fw, fh = frame_size(spec)
+    land = spec.get("format") == "landscape"
+    reader = footage_reader(sc.get("footage_path"), n / FPS + 0.5, (fw, fh))
     tmp = out[:-4] + ".part.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "20",
+                            "-s", f"{fw}x{fh}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "20",
                             "-preset", "veryfast", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     last_bg = None
     for i in range(n):
         bg = None
         if reader:
-            raw = reader.stdout.read(W * H * 3)
-            if len(raw) == W * H * 3:
-                last_bg = Image.frombytes("RGB", (W, H), raw)
+            raw = reader.stdout.read(fw * fh * 3)
+            if len(raw) == fw * fh * 3:
+                last_bg = Image.frombytes("RGB", (fw, fh), raw)
             bg = last_bg
-        enc.stdin.write(draw_frame(spec, sc, i / FPS, dur, bg, idx == 0).tobytes())
+        draw = draw_frame_landscape if land else draw_frame
+        enc.stdin.write(draw(spec, sc, i / FPS, dur, bg, idx == 0).tobytes())
     enc.stdin.close()
     if reader:
         reader.kill()
@@ -316,11 +366,13 @@ def render(spec, durations, audio_path, out, workdir):
 
 def preview(spec, idx, t, bg_path=None, out="preview.png"):
     sc = spec["scenes"][idx]
+    fw, fh = frame_size(spec)
     bg = None
     if bg_path:
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", "1", "-i", bg_path, "-frames:v", "1", "-vf",
-                              f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
+                              f"scale={fw}:{fh}:force_original_aspect_ratio=increase,crop={fw}:{fh}",
                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
-        bg = Image.frombytes("RGB", (W, H), raw)
-    draw_frame(spec, sc, t, sc.get("_dur", 5), bg, idx == 0).save(out)
+        bg = Image.frombytes("RGB", (fw, fh), raw)
+    draw = draw_frame_landscape if spec.get("format") == "landscape" else draw_frame
+    draw(spec, sc, t, sc.get("_dur", 5), bg, idx == 0).save(out)
     return out

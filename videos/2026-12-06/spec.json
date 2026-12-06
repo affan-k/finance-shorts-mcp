@@ -1,0 +1,101 @@
+{
+ "tag": "MONEY LESSONS",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "credits": [
+  "Jakub Zerdzicki (Pexels): https://www.pexels.com/video/dynamic-financial-data-on-tablet-and-screen-35771140/",
+  "Jakub Zerdzicki (Pexels): https://www.pexels.com/video/counting-cash-and-planning-finance-with-banknotes-34812223/",
+  "Jakub Zerdzicki (Pexels): https://www.pexels.com/video/professional-trading-analysis-on-tablet-and-desktop-35606106/",
+  "kaboompics (Pexels): https://www.pexels.com/video/a-woman-worries-in-over-spending-5981446/",
+  "Polina Tankilevitch (Pexels): https://www.pexels.com/video/a-young-man-reading-a-book-on-a-table-8550150/",
+  "Leeloo The First (Pexels): https://www.pexels.com/video/young-woman-reading-a-book-5409006/"
+ ],
+ "scenes": [
+  {
+   "say": "Warren Buffett, one of the greatest investors in history, has passed away at ninety six. Here are four simple money lessons he lived by.",
+   "type": "headline",
+   "lines": [
+    "Remembering",
+    "Warren Buffett",
+    "1930 - 2026"
+   ],
+   "highlight": 1,
+   "y": 560,
+   "footage_url": "https://videos.pexels.com/video-files/35771140/15165652_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "Lesson one. Spend less than you earn. Even as a billionaire, he lived in the same Omaha house he bought in 1958.",
+   "type": "headline",
+   "lines": [
+    "Lesson 1",
+    "Spend less",
+    "than you earn"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/34812223/14759438_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "Lesson two. Think long term. Most of his wealth was built after his fiftieth birthday, by letting money grow for decades.",
+   "type": "headline",
+   "lines": [
+    "Lesson 2",
+    "Think",
+    "long term"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/35606106/15089539_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "Lesson three. Avoid expensive debt. He often warned that high credit card interest makes it very hard to get ahead.",
+   "type": "headline",
+   "lines": [
+    "Lesson 3",
+    "Avoid",
+    "costly debt"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/5981446/5981446-hd_1080_2048_25fps.mp4"
+  },
+  {
+   "say": "Lesson four. Invest in yourself. He believed your own skills are the best investment you can ever make.",
+   "type": "headline",
+   "lines": [
+    "Lesson 4",
+    "Invest in",
+    "yourself"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/8550150/8550150-hd_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "Simple habits, practiced for a lifetime.",
+   "type": "list",
+   "title": "His 4 money habits",
+   "items": [
+    "Spend less than you earn",
+    "Think long term",
+    "Avoid costly debt",
+    "Invest in yourself"
+   ]
+  },
+  {
+   "say": "Follow for a new money lesson every day.",
+   "type": "cta",
+   "lines": [
+    "Follow for daily",
+    "money lessons"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/5409006/5409006-hd_1080_1920_30fps.mp4"
+  }
+ ],
+ "voice_files": [
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/65091bca-3efc-43bc-b2cd-0119914a2e91.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/6a9afc68-b4ea-4893-8dab-d282aeafc3c7.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/e695f0f1-b31e-4df5-a526-b4cd498dcce0.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/45cf4d8f-0eaa-4d7f-af1c-806e88b6cd3e.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/adff1881-d1e9-459a-b589-2287615e14c4.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/b385419c-0398-46dd-95f2-7e09bca2ca4e.mp3",
+  "https://assets.vidiq.com/voiceovers/2214b9b6-f3dc-48e3-9996-d60d4f7a8014/1d81ebcb-c0b0-4c49-a435-23f76b77b5ff.mp3"
+ ]
+}
