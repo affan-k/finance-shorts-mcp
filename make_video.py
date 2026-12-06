@@ -30,13 +30,18 @@ def ensure_voice_model():
 
 def main(spec_path, out):
     spec = json.load(open(spec_path))
-    ensure_voice_model()
     workdir = tempfile.mkdtemp()
     for i, sc in enumerate(spec["scenes"]):
         if sc.get("footage_url"):
             sc["footage_path"] = services.download(sc["footage_url"], os.path.join(workdir, f"clip_{i:02d}.mp4"))
-    audio, durs = services.synthesize([sc["say"] for sc in spec["scenes"]], workdir,
-                                      spec.get("voice"), spec.get("speed", 1.05))
+    if spec.get("voice_files"):  # ready-made voice lines (e.g. a studio voice), one per scene
+        lines = [services.download(u, os.path.join(workdir, f"vo_{i:02d}.mp3"))
+                 for i, u in enumerate(spec["voice_files"])]
+        audio, durs = services.join_lines(lines, workdir)
+    else:
+        ensure_voice_model()
+        audio, durs = services.synthesize([sc["say"] for sc in spec["scenes"]], workdir,
+                                          spec.get("voice"), spec.get("speed", 1.05))
     render.render(spec, durs, audio, out, workdir)
     print(json.dumps({"video": out, "seconds": round(sum(durs), 1),
                       "credits": spec.get("credits", [])}, indent=2))

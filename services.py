@@ -25,7 +25,7 @@ def synthesize(lines, workdir, voice=None, speaking_rate=1.08):
     """Makes one MP3 per line, joins them with short pauses.
     Returns (full_audio_path, [scene durations])."""
     voice = voice or DEFAULT_VOICE
-    paths, durs = [], []
+    paths = []
     if os.environ.get("TTS_ENGINE", "google") == "kokoro":  # free open-source voice, runs locally
         import soundfile as sf
         from kokoro_onnx import Kokoro
@@ -58,7 +58,12 @@ def synthesize(lines, workdir, voice=None, speaking_rate=1.08):
             with open(p, "wb") as f:
                 f.write(resp.audio_content)
             paths.append(p)
-    # pad each line, then join
+    return join_lines(paths, workdir)
+
+
+def join_lines(paths, workdir):
+    """Pads each voice line with a short pause and joins them. Returns (audio, [durations])."""
+    durs = []
     padded = []
     for i, p in enumerate(paths):
         q = os.path.join(workdir, f"pad_{i:02d}.wav")
