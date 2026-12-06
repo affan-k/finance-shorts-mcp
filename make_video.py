@@ -1,0 +1,46 @@
+"""Make one finance Short on this machine, with no server and no accounts.
+
+Usage:
+  python make_video.py spec.json out.mp4
+
+Uses the free Kokoro voice (downloaded once to ~/.kokoro) and footage URLs given in the
+spec ("footage_url" per scene). Prints the footage credits to paste into the description.
+"""
+import json, os, subprocess, sys, tempfile
+
+os.environ.setdefault("TTS_ENGINE", "kokoro")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+os.environ.setdefault("FONT_DIR", os.path.join(HERE, "fonts"))
+
+import render, services  # noqa: E402
+
+MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+
+
+def ensure_voice_model():
+    mdir = os.environ.setdefault("KOKORO_DIR", os.path.expanduser("~/.kokoro"))
+    os.makedirs(mdir, exist_ok=True)
+    for name in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        path = os.path.join(mdir, name)
+        if not os.path.exists(path):
+            print("downloading", name)
+            services.download(MODEL_URL + name, path)
+
+
+def main(spec_path, out):
+    spec = json.load(open(spec_path))
+    ensure_voice_model()
+    workdir = tempfile.mkdtemp()
+    for i, sc in enumerate(spec["scenes"]):
+        if sc.get("footage_url"):
+            sc["footage_path"] = services.download(sc["footage_url"], os.path.join(workdir, f"clip_{i:02d}.mp4"))
+    audio, durs = services.synthesize([sc["say"] for sc in spec["scenes"]], workdir,
+                                      spec.get("voice"), spec.get("speed", 1.05))
+    render.render(spec, durs, audio, out, workdir)
+    print(json.dumps({"video": out, "seconds": round(sum(durs), 1),
+                      "credits": spec.get("credits", [])}, indent=2))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

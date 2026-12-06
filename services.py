@@ -26,7 +26,18 @@ def synthesize(lines, workdir, voice=None, speaking_rate=1.08):
     Returns (full_audio_path, [scene durations])."""
     voice = voice or DEFAULT_VOICE
     paths, durs = [], []
-    if os.environ.get("DRY_RUN") == "1":  # no Google account yet: silent audio, estimated timing
+    if os.environ.get("TTS_ENGINE", "google") == "kokoro":  # free open-source voice, runs locally
+        import soundfile as sf
+        from kokoro_onnx import Kokoro
+        mdir = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.kokoro"))
+        k = Kokoro(os.path.join(mdir, "kokoro-v1.0.onnx"), os.path.join(mdir, "voices-v1.0.bin"))
+        kvoice = voice if voice and "-" not in voice else os.environ.get("KOKORO_VOICE", "am_michael")
+        for i, line in enumerate(lines):
+            samples, sr = k.create(line, voice=kvoice, speed=speaking_rate, lang="en-us")
+            p = os.path.join(workdir, f"line_{i:02d}.wav")
+            sf.write(p, samples, sr)
+            paths.append(p)
+    elif os.environ.get("DRY_RUN") == "1":  # no voice account: silent audio, estimated timing
         for i, line in enumerate(lines):
             d = max(1.5, len(line.split()) / 2.7)
             p = os.path.join(workdir, f"line_{i:02d}.mp3")
