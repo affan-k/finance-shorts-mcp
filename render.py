@@ -200,8 +200,11 @@ def g_cta(d, sc, lt, spec):
     if a > 0:
         s = a * (1 + 0.06 * math.sin(lt * 6))
         cx, cy = W / 2, 1060
-        d.rounded_rectangle([cx - 260 * s, cy - 80 * s, cx + 260 * s, cy + 80 * s], radius=int(80 * s), fill=RED)
-        text_c(d, "FOLLOW", cx, cy - 52 * s, font(80 * s), WHITE, shadow=False)
+        label = sc.get("button", "FOLLOW")
+        fb = font(80 * s)
+        hw = max(260 * s, d.textlength(label, font=fb) / 2 + 70 * s)
+        d.rounded_rectangle([cx - hw, cy - 80 * s, cx + hw, cy + 80 * s], radius=int(80 * s), fill=RED)
+        text_c(d, label, cx, cy - 52 * s, fb, WHITE, shadow=False)
 
 
 GRAPHICS = {"headline": g_headline, "counter": g_counter, "split": g_split,

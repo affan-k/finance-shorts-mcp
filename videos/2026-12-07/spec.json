@@ -1,0 +1,369 @@
+{
+ "tag": "50/30/20 RULE",
+ "format": "landscape",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "music": true,
+ "credits": [
+  "kaboompics (Pexels): https://www.pexels.com/video/counting-finance-7710744/",
+  "kaboompics (Pexels): https://www.pexels.com/video/a-woman-checking-and-accounting-receipts-5981291/",
+  "kaboompics (Pexels): https://www.pexels.com/video/a-person-using-a-calculator-7710766/",
+  "Jakub Zerdzicki (Pexels): https://www.pexels.com/video/financial-planning-using-smartphone-calculator-30014172/",
+  "Glimpses Into Reality (Pexels): https://www.pexels.com/video/shopping-cart-journey-through-grocery-aisle-29068393/",
+  "Jack Sparrow (Pexels): https://www.pexels.com/video/a-couple-buying-groceries-4121625/",
+  "Gustavo Fring (Pexels): https://www.pexels.com/video/people-eating-together-3970182/",
+  "Dziana Hasanbekava (Pexels): https://www.pexels.com/video/man-counting-pennies-7062994/",
+  "Kindel Media (Pexels): https://www.pexels.com/video/key-on-a-person-s-hand-7578842/",
+  "RDNE Stock project (Pexels): https://www.pexels.com/video/woman-holding-the-key-of-a-house-8293009/",
+  "Ivan S (Pexels): https://www.pexels.com/video/person-browsing-on-online-store-7568745/",
+  "Mikhail Nilov (Pexels): https://www.pexels.com/video/a-man-using-a-smartphone-while-holding-a-bank-card-7535106/"
+ ],
+ "scenes": [
+  {
+   "chapter": "Why your salary disappears",
+   "say": "Salary credited on the first, and gone by the twentieth? In the next few minutes, you'll learn one simple rule that gives every rupee a job. The fifty, thirty, twenty rule.",
+   "type": "headline",
+   "lines": [
+    "Salary gone",
+    "by the 20th?",
+    "Try 50/30/20"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/5981291/5981291-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "chapter": "What is the 50/30/20 rule",
+   "say": "The rule splits your monthly pay into three buckets. Fifty percent for needs, thirty percent for wants, and twenty percent for savings.",
+   "type": "list",
+   "title": "Three buckets",
+   "items": [
+    "50% Needs",
+    "30% Wants",
+    "20% Savings"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7710766/7710766-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "It was made popular by Elizabeth Warren and her daughter, Amelia Warren Tyagi, in their two thousand five book, All Your Worth.",
+   "type": "headline",
+   "lines": [
+    "Popularised in",
+    "All Your Worth",
+    "(2005 book)"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/7710744/7710744-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "One important detail. Use your take-home salary, the amount that actually lands in your bank account after tax and P F deductions.",
+   "type": "headline",
+   "lines": [
+    "Use your",
+    "take-home pay",
+    "not your CTC"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/30014172/12877469_1920_1080_25fps.mp4"
+  },
+  {
+   "chapter": "Worked example: Rs 50,000 salary",
+   "say": "Let's work through an example. Say your take-home salary is fifty thousand rupees a month.",
+   "type": "counter",
+   "label": "Take-home salary",
+   "value": 50000,
+   "suffix": "per month",
+   "footage_url": "https://videos.pexels.com/video-files/30014172/12877469_1920_1080_25fps.mp4"
+  },
+  {
+   "say": "Fifty percent, that is twenty five thousand rupees, goes to needs.",
+   "type": "split",
+   "total": 50000,
+   "active": 0,
+   "segments": [
+    {
+     "pct": 50,
+     "name": "NEEDS",
+     "sub": "Must-pay bills",
+     "items": [
+      "Rent",
+      "Groceries",
+      "Bills",
+      "EMI"
+     ]
+    },
+    {
+     "pct": 30,
+     "name": "WANTS"
+    },
+    {
+     "pct": 20,
+     "name": "SAVINGS"
+    }
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7578842/7578842-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "say": "Thirty percent, fifteen thousand rupees, is for wants.",
+   "type": "split",
+   "total": 50000,
+   "active": 1,
+   "segments": [
+    {
+     "pct": 50,
+     "name": "NEEDS"
+    },
+    {
+     "pct": 30,
+     "name": "WANTS",
+     "sub": "Fun and lifestyle",
+     "items": [
+      "Eating out",
+      "OTT",
+      "Shopping"
+     ]
+    },
+    {
+     "pct": 20,
+     "name": "SAVINGS"
+    }
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/3970182/3970182-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "say": "And twenty percent, ten thousand rupees, goes to savings. Move it the day your salary arrives, before you spend anything.",
+   "type": "split",
+   "total": 50000,
+   "active": 2,
+   "segments": [
+    {
+     "pct": 50,
+     "name": "NEEDS"
+    },
+    {
+     "pct": 30,
+     "name": "WANTS"
+    },
+    {
+     "pct": 20,
+     "name": "SAVINGS",
+     "sub": "Pay yourself first",
+     "items": [
+      "Emergency fund",
+      "Goals"
+     ]
+    }
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7062994/7062994-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "say": "Ten thousand a month adds up to one lakh twenty thousand rupees in a single year, and that is before any interest.",
+   "type": "growth",
+   "monthly": 10000,
+   "months": 12,
+   "tagline": "In just 1 year",
+   "footage_url": "https://videos.pexels.com/video-files/7062994/7062994-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "chapter": "Needs vs wants vs savings in India",
+   "say": "So what counts as a need? Bills you must pay to live and work. Rent or home loan EMI, groceries, electricity, gas and water, your phone and internet, your commute, and insurance premiums.",
+   "type": "list",
+   "title": "NEEDS (50%)",
+   "items": [
+    "Rent or home loan EMI",
+    "Groceries",
+    "Electricity, gas, water",
+    "Phone and internet",
+    "Commute and insurance"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/29068393/12563855_1920_1080_30fps.mp4"
+  },
+  {
+   "say": "Wants make life fun, but you could live without them. Eating out and food delivery, streaming subscriptions, shopping, weekend trips, and upgrading your phone.",
+   "type": "list",
+   "title": "WANTS (30%)",
+   "items": [
+    "Eating out, food delivery",
+    "Streaming subscriptions",
+    "Shopping and gadgets",
+    "Weekend trips",
+    "Phone upgrades"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7568745/7568745-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "say": "Some things sit in between. Groceries are a need, but daily food delivery is a want. A basic phone plan is a need, the premium one is a want. Be honest with yourself.",
+   "type": "headline",
+   "lines": [
+    "Need or want?",
+    "Be honest",
+    "with yourself"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/4121625/4121625-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "say": "Savings covers your emergency fund, paying off loans faster, and money for long-term goals like a home or retirement.",
+   "type": "list",
+   "title": "SAVINGS (20%)",
+   "items": [
+    "Emergency fund",
+    "Extra loan repayment",
+    "Long-term goals"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7062994/7062994-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "chapter": "High rent or EMIs? Adjust the rule",
+   "say": "But what if you live in a big city, and rent alone takes eighteen thousand rupees out of your fifty thousand?",
+   "type": "headline",
+   "lines": [
+    "High rent?",
+    "Big EMIs?",
+    "Bend the rule"
+   ],
+   "highlight": 0,
+   "footage_url": "https://videos.pexels.com/video-files/8293009/8293009-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "say": "Then bend the rule. Try sixty, twenty, twenty. Needs get thirty thousand, wants shrink to ten thousand, and savings stay at ten thousand.",
+   "type": "split",
+   "total": 50000,
+   "active": 2,
+   "segments": [
+    {
+     "pct": 60,
+     "name": "NEEDS"
+    },
+    {
+     "pct": 20,
+     "name": "WANTS"
+    },
+    {
+     "pct": 20,
+     "name": "SAVINGS",
+     "sub": "Wants shrink, savings stay",
+     "items": [
+      "Needs 60%",
+      "Wants 20%"
+     ]
+    }
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7578842/7578842-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "say": "If loan EMIs eat a big part of your pay, cut wants first, and put any extra money toward your costliest debt, like unpaid credit card dues, which usually carry very high interest.",
+   "type": "headline",
+   "lines": [
+    "Cut wants first",
+    "Clear costly debt",
+    "first"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/7535106/7535106-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "say": "Can't manage twenty percent yet? That's okay. Start with five or ten percent, and raise it a little every time you get a hike.",
+   "type": "headline",
+   "lines": [
+    "Can't save 20%?",
+    "Start with 5-10%",
+    "raise it each hike"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/30014172/12877469_1920_1080_25fps.mp4"
+  },
+  {
+   "chapter": "Where to keep the 20%",
+   "say": "Now, where does the twenty percent go? Step one is an emergency fund, money for a job loss or a medical bill. A common guideline is three to six months of your expenses.",
+   "type": "headline",
+   "lines": [
+    "Step 1",
+    "Emergency fund",
+    "3-6 months of expenses"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/7710744/7710744-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "In our example, six months of needs is one lakh fifty thousand rupees.",
+   "type": "counter",
+   "label": "6 months of needs",
+   "value": 150000,
+   "suffix": "6 x Rs 25,000",
+   "footage_url": "https://videos.pexels.com/video-files/7710766/7710766-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "Keep it safe and easy to reach, like a savings account or a fixed deposit. A recurring deposit lets you build it month by month at a fixed interest rate.",
+   "type": "list",
+   "title": "Keep it safe and liquid",
+   "items": [
+    "Savings account",
+    "Fixed deposit",
+    "Recurring deposit"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/5981291/5981291-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "After that, people choose options based on their goals. Recurring deposits give a fixed, predictable return. Index funds simply follow a market index, like the Nifty fifty, so their value goes up and down, and returns are never guaranteed.",
+   "type": "list",
+   "title": "Step 2: Longer goals",
+   "items": [
+    "RD: fixed, predictable",
+    "Index fund: tracks market",
+    "Market returns not guaranteed"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7710766/7710766-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "This is not a recommendation. Pick what fits your goals and comfort with risk, or speak to a SEBI registered adviser.",
+   "type": "headline",
+   "lines": [
+    "Not a",
+    "recommendation",
+    "Know your risk"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/30014172/12877469_1920_1080_25fps.mp4"
+  },
+  {
+   "chapter": "Common mistakes",
+   "say": "Now, five common mistakes. Using your C T C instead of take-home pay. Saving only what is left at month end. Investing before you have an emergency fund. Calling wants needs. And giving up after one bad month.",
+   "type": "list",
+   "title": "5 common mistakes",
+   "items": [
+    "Using CTC, not take-home",
+    "Saving what's left over",
+    "No emergency fund first",
+    "Calling wants needs",
+    "Quitting after 1 bad month"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7568745/7568745-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "chapter": "Quick recap",
+   "say": "Quick recap. Fifty percent needs, thirty percent wants, twenty percent savings, paid first. Adjust it for rent and EMIs, and build your emergency fund before anything else.",
+   "type": "list",
+   "title": "Recap",
+   "items": [
+    "50% Needs",
+    "30% Wants",
+    "20% Savings, paid first",
+    "Adjust for rent and EMIs",
+    "Emergency fund first"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/7710744/7710744-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "say": "If this helped, subscribe to Paisa Simple for simple money lessons. And tell me in the comments, what percentage of your salary do you save right now?",
+   "type": "cta",
+   "lines": [
+    "Subscribe for simple",
+    "money lessons"
+   ],
+   "button": "SUBSCRIBE",
+   "footage_url": "https://videos.pexels.com/video-files/7062994/7062994-hd_1920_1080_24fps.mp4"
+  }
+ ]
+}
