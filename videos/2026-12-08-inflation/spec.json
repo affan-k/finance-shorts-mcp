@@ -1,0 +1,39 @@
+{
+ "tag": "INFLATION",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "music": true,
+ "credits": [
+  "kaboompics (Pexels): https://www.pexels.com/video/man-counting-banknotes-6326861/",
+  "Mike Jones (Pexels): https://www.pexels.com/video/a-person-holding-a-melon-8801854/",
+  "Canshotz (Pexels): https://www.pexels.com/video/saving-money-with-a-smile-coins-and-bills-36639391/",
+  "Airam Dato-on (Pexels): https://www.pexels.com/video/bustling-local-market-with-rice-for-sale-36024521/",
+  "kaboompics (Pexels): https://www.pexels.com/video/a-woman-using-a-calculator-7710747/",
+  "Leeloo The First (Pexels): https://www.pexels.com/video/a-woman-calculating-while-writing-on-notebook-7247826/"
+ ],
+ "scenes": [
+  {"say": "Your money is shrinking, even if you never spend a single rupee.", "type": "headline",
+   "lines": ["Your money", "is shrinking", "quietly"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/6326861/6326861-hd_1080_2048_25fps.mp4"},
+  {"say": "India's retail inflation hit six point zero nine percent in October, above the RBI's six percent upper limit. Food prices rose almost nine percent.", "type": "headline",
+   "lines": ["Inflation", "6.09%", "in October 2026"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/8801854/8801854-hd_1080_1920_24fps.mp4"},
+  {"say": "Here's what that means. Say you keep one lakh rupees aside today.", "type": "counter",
+   "label": "You keep aside", "value": 100000, "suffix": "today",
+   "footage_url": "https://videos.pexels.com/video-files/36639391/15533731_1080_1920_30fps.mp4"},
+  {"say": "If prices rise six percent a year, in five years it will only buy what about seventy four thousand seven hundred rupees buys today.", "type": "counter",
+   "label": "In 5 years it buys only", "value": 74700, "suffix": "of today's goods"},
+  {"say": "At that pace, prices double in about twelve years.", "type": "headline",
+   "lines": ["Prices double", "in ~12 years", "at 6% a year"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/36024521/15276943_1080_1920_24fps.mp4"},
+  {"say": "So, check your real return: the interest you earn, minus inflation. Keep your emergency fund safe and easy to reach. And for long-term goals, learn which options aim to beat inflation.", "type": "list",
+   "title": "What you can do",
+   "items": ["Real return = interest - inflation", "Emergency fund: safe and liquid", "Long-term money: aim to beat inflation"],
+   "footage_url": "https://videos.pexels.com/video-files/7710747/7710747-hd_1080_2048_25fps.mp4"},
+  {"say": "Follow Paisa Simple for money, made simple.", "type": "cta",
+   "lines": ["Follow for daily", "money lessons"],
+   "footage_url": "https://videos.pexels.com/video-files/7247826/7247826-hd_1080_1920_30fps.mp4"}
+ ]
+}
