@@ -232,21 +232,95 @@ def caption_chunks(text):
     return chunks
 
 
+def word_timeline(text, dur):
+    """Splits the spoken line into short groups (max 3 words) and gives each word a start time."""
+    words = text.split()
+    weights = [len(w) + 2 for w in words]
+    total = sum(weights) or 1
+    t, times = 0.0, []
+    for wt in weights:
+        times.append(t)
+        t += wt / total * dur * 0.94
+    groups, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        if len(cur) >= 3 or w.endswith((".", "?", "!", ":", ",")):
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    return words, times, groups
+
+
+def karaoke(d, sc, lt, dur, cx, y, maxw, size):
+    """Big captions, three words at a time; the word being spoken pops in yellow."""
+    words, times, groups = word_timeline(sc["say"], dur)
+    if not words:
+        return
+    cur = max(i for i in range(len(words)) if times[i] <= lt) if lt >= 0 else 0
+    grp = next(g for g in groups if cur in g)
+    f = font(size)
+    space = d.textlength(" ", font=f)
+    widths = [d.textlength(words[i], font=f) for i in grp]
+    total = sum(widths) + space * (len(grp) - 1)
+    if total > maxw:
+        f = font(size * maxw / total)
+        space = d.textlength(" ", font=f)
+        widths = [d.textlength(words[i], font=f) for i in grp]
+        total = sum(widths) + space * (len(grp) - 1)
+    x = cx - total / 2
+    stroke = max(4, int(f.size * 0.09))
+    for k, i in enumerate(grp):
+        active = i == cur
+        ff = f
+        if active:
+            pop = 1 + 0.18 * (1 - ease_out((lt - times[i]) / 0.14))
+            ff = font(f.size * pop)
+        wv = d.textlength(words[i], font=ff)
+        yy = y - (ff.size - f.size) * 0.6
+        d.text((x + widths[k] / 2 - wv / 2, yy), words[i], font=ff, fill=YELLOW if active else WHITE,
+               stroke_width=stroke, stroke_fill=(0, 0, 0))
+        x += widths[k] + space
+
+
 def captions(d, sc, lt, dur):
-    chunks = caption_chunks(sc["say"])
-    total = sum(len(c) for c in chunks)
-    acc, line = 0.0, chunks[-1]
-    for c in chunks:
-        acc += len(c) / total * dur * 0.95
-        if lt < acc:
-            line = c
-            break
-    f = fit(d, line, 60, W - 140)
-    w = d.textlength(line, font=f)
-    x0, y0 = W / 2 - w / 2, 1590
-    for dx, dy in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2), (4, 5)]:
-        d.text((x0 + dx, y0 + dy), line, font=f, fill=(0, 0, 0))
-    d.text((x0, y0), line, font=f, fill=YELLOW)
+    karaoke(d, sc, lt, dur, W / 2, 1540, W - 120, 84)
+
+
+def progress_bar(d, spec, idx, lt, width):
+    starts, total = spec.get("_starts"), spec.get("_total")
+    if not starts or not total:
+        return
+    frac = clamp((starts[idx] + lt) / total)
+    d.rectangle([0, 0, width, 9], fill=(40, 48, 75))
+    d.rectangle([0, 0, width * frac, 9], fill=YELLOW)
+
+
+_masks = {}
+
+
+def shade_mask(size, mid):
+    """Darkens the top and bottom of the footage more than the middle, so it stays vivid but text stays readable."""
+    key = (size, round(mid, 2))
+    if key not in _masks:
+        fw, fh = size
+        col = Image.new("L", (1, fh))
+        for yy in range(fh):
+            p = yy / fh
+            edge = max(0.0, (0.18 - p) / 0.18, (p - 0.70) / 0.30)
+            a = mid + (0.85 - mid) * clamp(edge)
+            col.putpixel((0, yy), int(255 * a))
+        _masks[key] = col.resize((fw, fh))
+    return _masks[key]
+
+
+def move_footage(bg, lt, dur, size):
+    """Punch-in at the cut, then a slow zoom: keeps the eye moving."""
+    fw, fh = size
+    z = 1.0 + 0.12 * (1 - ease_out(lt / 0.35)) + 0.06 * clamp(lt / max(dur, 0.1))
+    cw, ch = fw / z, fh / z
+    x0, y0 = (fw - cw) / 2, (fh - ch) / 2
+    return bg.resize((fw, fh), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 
 
 # ---------------- rendering ----------------
@@ -259,17 +333,18 @@ def footage_reader(path, dur, size=(W, H)):
                              "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 
 
-def draw_frame(spec, sc, lt, dur, bg_img, is_first):
+def draw_frame(spec, sc, lt, dur, bg_img, is_first, idx=0):
     if bg_img is not None:
-        img = Image.blend(bg_img, Image.new("RGB", (W, H), BG), sc.get("darken", 0.55))
+        bg = move_footage(bg_img, lt, dur, (W, H))
+        img = Image.composite(Image.new("RGB", (W, H), BG), bg, shade_mask((W, H), sc.get("darken", 0.5)))
     else:
         img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-    GRAPHICS[sc.get("type", "headline")](d, sc, lt, spec)
+    glt = lt * 1.8 if is_first else lt          # the hook appears almost instantly
+    GRAPHICS[sc.get("type", "headline")](d, sc, glt, spec)
     chrome(d, spec)
     captions(d, sc, lt, dur)
-    if lt < 0.15 and not is_first:
-        img = Image.blend(Image.new("RGB", (W, H), BG), img, lt / 0.15)
+    progress_bar(d, spec, idx, lt, W)
     return img
 
 
@@ -281,14 +356,15 @@ def frame_size(spec):
     return (LW, LH) if spec.get("format") == "landscape" else (W, H)
 
 
-def draw_frame_landscape(spec, sc, lt, dur, bg_img, is_first):
+def draw_frame_landscape(spec, sc, lt, dur, bg_img, is_first, idx=0):
     """Footage fills the left side; the animated graphics panel sits on the right."""
     if bg_img is not None:
-        img = Image.blend(bg_img, Image.new("RGB", (LW, LH), BG), sc.get("darken_l", 0.35))
+        bg = move_footage(bg_img, lt, dur, (LW, LH))
+        img = Image.composite(Image.new("RGB", (LW, LH), BG), bg, shade_mask((LW, LH), sc.get("darken_l", 0.3)))
     else:
         img = Image.new("RGB", (LW, LH), BG)
     panel = Image.new("RGB", (W, H), BG)
-    GRAPHICS[sc.get("type", "headline")](ImageDraw.Draw(panel), sc, lt, spec)
+    GRAPHICS[sc.get("type", "headline")](ImageDraw.Draw(panel), sc, lt * 1.8 if is_first else lt, spec)
     img.paste(panel.resize((PANEL_W, LH), Image.LANCZOS), (LW - PANEL_W, 0))
     d = ImageDraw.Draw(img)
     left_w = LW - PANEL_W
@@ -298,24 +374,9 @@ def draw_frame_landscape(spec, sc, lt, dur, bg_img, is_first):
         pill(d, 50 + tw / 2 + 28, 40, spec["tag"], f, BG, YELLOW, padx=28, pady=10)
     if spec.get("channel"):
         d.text((50, 105), spec["channel"], font=font(28, "Medium"), fill=WHITE)
-    # captions over the footage
-    chunks = caption_chunks(sc["say"])
-    total = sum(len(c) for c in chunks)
-    acc, line = 0.0, chunks[-1]
-    for c in chunks:
-        acc += len(c) / total * dur * 0.95
-        if lt < acc:
-            line = c
-            break
-    f = fit(d, line, 56, left_w - 120)
-    w = d.textlength(line, font=f)
-    x0, y0 = left_w / 2 - w / 2, 900
-    for dx, dy in [(-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2), (4, 5)]:
-        d.text((x0 + dx, y0 + dy), line, font=f, fill=(0, 0, 0))
-    d.text((x0, y0), line, font=f, fill=YELLOW)
+    karaoke(d, sc, lt, dur, left_w / 2, 860, left_w - 120, 72)
     text_c(d, "Educational only · Not financial advice", left_w / 2, 1030, font(24, "Regular"), MUTED)
-    if lt < 0.15 and not is_first:
-        img = Image.blend(Image.new("RGB", (LW, LH), BG), img, lt / 0.15)
+    progress_bar(d, spec, idx, lt, LW)
     return img
 
 
@@ -338,7 +399,7 @@ def render_scene(spec, idx, dur, out):
                 last_bg = Image.frombytes("RGB", (fw, fh), raw)
             bg = last_bg
         draw = draw_frame_landscape if land else draw_frame
-        enc.stdin.write(draw(spec, sc, i / FPS, dur, bg, idx == 0).tobytes())
+        enc.stdin.write(draw(spec, sc, i / FPS, dur, bg, idx == 0, idx).tobytes())
     enc.stdin.close()
     if reader:
         reader.kill()
@@ -349,6 +410,11 @@ def render_scene(spec, idx, dur, out):
 
 def render(spec, durations, audio_path, out, workdir):
     """durations: seconds per scene (voice length + pad). audio_path: full narration."""
+    starts, t = [], 0.0
+    for dsec in durations:
+        starts.append(t)
+        t += dsec
+    spec["_starts"], spec["_total"] = starts, t
     parts = []
     for i, dur in enumerate(durations):
         p = os.path.join(workdir, f"scene_{i:02d}.mp4")
@@ -377,5 +443,5 @@ def preview(spec, idx, t, bg_path=None, out="preview.png"):
                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
         bg = Image.frombytes("RGB", (fw, fh), raw)
     draw = draw_frame_landscape if spec.get("format") == "landscape" else draw_frame
-    draw(spec, sc, t, sc.get("_dur", 5), bg, idx == 0).save(out)
+    draw(spec, sc, t, sc.get("_dur", 5), bg, idx == 0, idx).save(out)
     return out

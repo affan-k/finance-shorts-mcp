@@ -43,13 +43,24 @@ def main(spec_path, out):
         audio, durs = services.synthesize([sc["say"] for sc in spec["scenes"]], workdir,
                                           spec.get("voice"), spec.get("speed", 1.05))
     render.render(spec, durs, audio, out, workdir)
-    if spec.get("music", True):  # soft, copyright-free background music under the voice
-        import music_bed
+    # background music (generated, copyright-free) and sound effects on cuts, pop-ups and numbers
+    import music_bed, sfx
+    inputs, filters, labels = ["-i", out], [], ["[0:a]"]
+    if spec.get("music", True):
         bed = os.path.join(workdir, "bed.wav")
-        music_bed.make_bed(sum(durs) + 0.5, bed)
-        tmp = out[:-4] + ".music.mp4"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", bed, "-filter_complex",
-                        f"[1:a]volume={spec.get('music_volume', 0.13)}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+        music_bed.make_bed(sum(durs) + 0.5, bed, style=spec.get("music_style", "upbeat"))
+        inputs += ["-i", bed]
+        filters.append(f"[{len(labels)}:a]volume={spec.get('music_volume', 0.11)}[m]")
+        labels.append("[m]")
+    if spec.get("sfx", True):
+        fx = sfx.build_track(spec, durs, os.path.join(workdir, "sfx.wav"))
+        inputs += ["-i", fx]
+        filters.append(f"[{len(labels)}:a]volume={spec.get('sfx_volume', 0.5)}[s]")
+        labels.append("[s]")
+    if len(labels) > 1:
+        graph = ";".join(filters + ["".join(labels) + f"amix=inputs={len(labels)}:duration=first:normalize=0[a]"])
+        tmp = out[:-4] + ".mix.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph,
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", tmp], check=True)
         os.replace(tmp, out)
     print(json.dumps({"video": out, "seconds": round(sum(durs), 1),

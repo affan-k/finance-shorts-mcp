@@ -28,6 +28,18 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
 - **Long video:** 3–5 minutes, 15–30 scenes, intro hook → clear sections → recap → subscribe ask.
 - Rupee amounts: realistic for Indian salaries (e.g. ₹25,000–₹60,000 a month), say numbers in words in "say".
 
+### Keep people watching (retention rules — apply to every video)
+- **Hook in the first 1.5 seconds:** open with the viewer's problem or a surprising number, as a question
+  ("Your EMI is going up?"). Never open with "Hi" or the channel name.
+- **Open loop:** in scene 2 or 3 promise something at the end ("stay till the end, there's one way this helps you")
+  and pay it off in the second-last scene.
+- **Short scenes:** 3–7 seconds each; a new visual (scene) at least every 6 seconds. Split long lines into two scenes.
+- **Talk to "you", use real rupee numbers, one idea per scene.** No filler words, no long intros.
+- **Voice speed:** `"speed": 1.1` for news and tips; `1.0` for calm or tribute videos.
+- **Music:** `"music_style": "upbeat"` (default) for most videos; `"calm"` for tributes or serious/sad news.
+- The engine adds the rest automatically: punch-in and slow zoom on footage, big word-by-word captions,
+  a progress bar at the top, and sound effects (whoosh on cuts, pop on text, "ching" on money counters).
+
 ## 3. Footage (vidIQ `vidiq_find_broll`, 1 credit per search, free Pexels clips)
 - Shorts: `orientation: portrait`. Long videos: `orientation: landscape`.
 - 3–5 searches per Short, 6–10 per long video; reuse clips across scenes where it fits.
