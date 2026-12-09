@@ -1,0 +1,39 @@
+{
+ "tag": "ITR DEADLINE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "music": true,
+ "credits": [
+  "Cis14_04 09 (Pexels): https://www.pexels.com/video/flipping-calendar-pages-in-motion-35332817/",
+  "Monstera Production (Pexels): https://www.pexels.com/video/person-typing-on-a-laptop-5274254/",
+  "Jakub Zerdzicki (Pexels): https://www.pexels.com/video/counting-cash-on-desk-with-smartphone-calculator-34839526/",
+  "Mikhail Nilov (Pexels): https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/",
+  "ArtHouse Studio (Pexels): https://www.pexels.com/video/a-woman-marking-the-documents-8256210/",
+  "MART PRODUCTION (Pexels): https://www.pexels.com/video/person-working-at-home-7590779/"
+ ],
+ "scenes": [
+  {"say": "Missed the July deadline for your income tax return? You still have until December thirty first.", "type": "headline",
+   "lines": ["Missed your ITR?", "Dec 31", "is your last chance"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/35332817/14970411_1080_1920_30fps.mp4"},
+  {"say": "For income earned in financial year twenty twenty five to twenty six, you can still file a belated return until December thirty first, twenty twenty six.", "type": "headline",
+   "lines": ["Belated return", "FY 2025-26", "by 31 Dec 2026"], "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/5274254/5274254-hd_1080_2048_30fps.mp4"},
+  {"say": "There's a late fee. One thousand rupees if your total income is up to five lakh rupees.", "type": "counter",
+   "label": "Late fee", "value": 1000, "suffix": "income up to ₹5 lakh",
+   "footage_url": "https://videos.pexels.com/video-files/34839526/14768197_1080_1920_25fps.mp4"},
+  {"say": "And five thousand rupees if it's above five lakh.", "type": "counter",
+   "label": "Late fee", "value": 5000, "suffix": "income above ₹5 lakh"},
+  {"say": "If you still owe tax, interest of one percent a month is added on the unpaid amount.", "type": "headline",
+   "lines": ["+1% a month", "interest on", "unpaid tax"], "highlight": 0,
+   "footage_url": "https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4"},
+  {"say": "Filing now still lets you claim a refund. Miss December thirty first, and only an updated return is left, which can't claim refunds. And late filers can't carry forward most losses.", "type": "list",
+   "title": "Why file before Dec 31", "darken": 0.75,
+   "items": ["Refund can still be claimed", "After Dec 31: no refund route", "Most losses can't carry forward"],
+   "footage_url": "https://videos.pexels.com/video-files/8256210/8256210-hd_1080_2048_24fps.mp4"},
+  {"say": "Follow Paisa Simple for money deadlines, made simple.", "type": "cta",
+   "lines": ["Follow for", "money, made simple"],
+   "footage_url": "https://videos.pexels.com/video-files/7590779/7590779-hd_1080_2048_25fps.mp4"}
+ ]
+}
