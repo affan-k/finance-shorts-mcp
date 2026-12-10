@@ -40,7 +40,12 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
 - The engine adds the rest automatically: punch-in and slow zoom on footage, big word-by-word captions,
   a progress bar at the top, and sound effects (whoosh on cuts, pop on text, "ching" on money counters).
 
-### Two looks to choose from
+### Look: ALWAYS use the sketch style
+The channel owner chose the hand-drawn sketch style (real moving hand, marker drawings) for every video.
+Put `"style": "sketch"` in every spec. Do not use the footage or 3D styles unless the owner asks.
+No footage searches are needed, so vidIQ credits are only for research or a studio voice.
+
+### Other looks (only if the owner asks)
 - **Footage style** (default, no `style` key): real Pexels clips with animated numbers on top.
 - **Sketch style** (`"style": "sketch"`): a marker hand-draws text, doodle icons and charts on paper, (no scribble sound by default; add `"scribble": true` to turn it on). No footage needed (saves vidIQ credits). Optional per scene `"icon"`: house, coin, piggy,
   arrow_up, arrow_down, bank, clock, calendar, wallet, document, person, chart, bulb, warning, phone
