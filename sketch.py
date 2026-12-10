@@ -256,7 +256,7 @@ class Board:
         ImageDraw.Draw(img).text((6, 4), txt, font=f, fill=color + (255,))
         x0 = int(cx - tw / 2)
         self.items.append({"kind": "text", "img": np.array(img), "x": x0, "y": int(y), "w": tw, "h": th,
-                           "cost": tw * 1.3 + 40})
+                           "cost": tw * 1.6 + 60})
         return x0, int(y), tw, th
 
 
@@ -434,11 +434,21 @@ class SceneDrawer:
         self.ctx = cairo.Context(self.surface)
         self.ctx.set_line_cap(cairo.LINE_CAP_ROUND)
         self.ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-        total = sum(it["cost"] for it in self.board.items) or 1.0
-        draw_time = clamp(dur * (0.45 if first else 0.62), 0.8, 6.0)
+        # plan: the hand glides (lifted) to the start of each item, then draws it
+        items = self.board.items
+        self.plan = []
+        here = (fw * 1.05, fh * 0.95)  # the hand enters from the bottom right
+        for i, it in enumerate(items):
+            st, en = item_ends(it)
+            dist = math.hypot(st[0] - here[0], st[1] - here[1])
+            self.plan.append(("move", here, st, 30 + dist * 0.45))
+            self.plan.append(("draw", i, None, it["cost"]))
+            here = en
+        total = sum(step[3] for step in self.plan) or 1.0
+        draw_time = clamp(dur * (0.78 if first else 0.88), 1.0, 10.0)
         self.speed = total / draw_time
-        self.done = [0.0] * len(self.board.items)
-        self.pen = (fw * 0.8, fh * 0.9)
+        self.done = [0.0] * len(items)
+        self.pen = (fw * 1.05, fh * 0.95)
         self.finished_at = None
 
     def _draw_stroke(self, it, a, b):
@@ -509,28 +519,49 @@ class SceneDrawer:
         acc = 0.0
         tip = None
         self.surface.flush()
-        for i, it in enumerate(self.board.items):
-            cost = it["cost"]
+        for kind, a, b, cost in self.plan:
             target = clamp((budget - acc) / cost) if cost else 1.0
             acc += cost
-            if target > self.done[i]:
+            if kind == "move":
+                if 0 < target < 1:  # lifted glide with a small arc
+                    e = target * target * (3 - 2 * target)
+                    tip = (a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e - 28 * math.sin(math.pi * target))
+                    break
+                continue
+            it = self.board.items[a]
+            if target > self.done[a]:
                 fn = {"stroke": self._draw_stroke, "text": self._draw_text, "fill": self._draw_fill}[it["kind"]]
-                tip = fn(it, self.done[i], target)
-                self.done[i] = target
+                tip = fn(it, self.done[a], target)
+                self.done[a] = target
             if target < 1.0:
                 break
         self.surface.mark_dirty()
         if tip is not None:
-            self.pen = tip
+            # a little smoothing so the hand never jumps
+            self.pen = (self.pen[0] + (tip[0] - self.pen[0]) * 0.65, self.pen[1] + (tip[1] - self.pen[1]) * 0.65)
         elif self.finished_at is None and all(d >= 1.0 for d in self.done):
             self.finished_at = lt
         img = Image.fromarray(self.buf[..., [2, 1, 0]].copy())
         px, py = self.pen
-        if self.finished_at is not None:  # the pen leaves the paper
-            k = clamp((lt - self.finished_at) / 0.5)
-            px, py = px + k * 700, py + k * 900
+        if self.finished_at is not None:  # the hand slowly leaves the paper
+            k = clamp((lt - self.finished_at) / 0.9)
+            k = k * k * (3 - 2 * k)
+            px, py = px + k * 800, py + k * 900
         draw_hand(img, px, py)
         return img
+
+
+def item_ends(it):
+    """Where the hand starts and finishes an item."""
+    if it["kind"] == "stroke":
+        return it["pts"][0], it["pts"][-1]
+    if it["kind"] == "text":
+        y = it["y"] + it["h"] * 0.62
+        return (it["x"], y), (it["x"] + it["w"], y)
+    xs = [p[0] for p in it["pts"]]
+    ys = [p[1] for p in it["pts"]]
+    c = ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2)
+    return c, c
 
 
 _hand = {}

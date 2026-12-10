@@ -78,7 +78,7 @@ def build_track(spec, durations, out):
             for j in range(1, len(sc.get("items", []))):
                 place(p, t + 0.4 + j * 0.5, 0.3)
         if spec.get("style") == "sketch":
-            draw_t = max(0.8, min(dur * (0.45 if k == 0 else 0.62), 6.0))
+            draw_t = max(1.0, min(dur * (0.78 if k == 0 else 0.88), 10.0))
             place(scribble(draw_t), t, 0.35)
         if kind in ("counter", "growth") and dur > 1.8:
             place(c, t + (1.6 if kind == "counter" else 3.0), 0.4)
