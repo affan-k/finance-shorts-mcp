@@ -7,7 +7,7 @@ The channel manager uploads it by hand (about 2 minutes), so Claude never upload
 ## 0. Set up the workspace
 ```
 git clone https://github.com/affan-k/finance-shorts-mcp ~/fsm
-pip install --break-system-packages -q kokoro-onnx soundfile pillow requests
+pip install --break-system-packages -q kokoro-onnx soundfile pillow requests cairocffi numpy
 ```
 `make_video.py` downloads the free voice model (about 350 MB) on first use.
 Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credits.
