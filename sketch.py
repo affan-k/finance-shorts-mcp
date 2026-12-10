@@ -547,7 +547,7 @@ class SceneDrawer:
             k = clamp((lt - self.finished_at) / 0.9)
             k = k * k * (3 - 2 * k)
             px, py = px + k * 800, py + k * 900
-        draw_hand(img, px, py)
+        draw_hand(img, px, py, lt)
         return img
 
 
@@ -567,18 +567,24 @@ def item_ends(it):
 _hand = {}
 
 
-def draw_hand(img, x, y):
-    """Pastes the real hand (holding the marker) so the marker tip touches (x, y)."""
+def draw_hand(img, x, y, t=0.0):
+    """A real hand (video frames, filmed from above) holding the marker, tip at (x, y).
+    The frames play back and forth so the fingers and wrist move naturally."""
     import json as _json
     fw = img.width
     scale = 1.25 if fw < 1500 else 1.0
     if scale not in _hand:
-        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
-        meta = _json.load(open(os.path.join(base, "hand.json")))
-        spr = Image.open(os.path.join(base, "hand.png")).convert("RGBA")
-        spr = spr.resize((int(spr.width * scale), int(spr.height * scale)), Image.LANCZOS)
-        _hand[scale] = (spr, meta["tip_x"] * scale, meta["tip_y"] * scale)
-    spr, tx, ty = _hand[scale]
+        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "hand_seq")
+        meta = _json.load(open(os.path.join(base, "hand_seq.json")))
+        sprites = []
+        for k in range(meta["frames"]):
+            spr = Image.open(os.path.join(base, f"h{k:02d}.png")).convert("RGBA")
+            sprites.append(spr.resize((int(spr.width * scale), int(spr.height * scale)), Image.LANCZOS))
+        _hand[scale] = (sprites, meta["tip_x"] * scale, meta["tip_y"] * scale, meta["fps"])
+    sprites, tx, ty, fps = _hand[scale]
+    n = len(sprites)
+    i = int(t * fps) % (2 * n - 2) if n > 1 else 0
+    spr = sprites[i if i < n else 2 * n - 2 - i]      # ping-pong: never jumps
     img.paste(spr, (int(x - tx), int(y - ty)), spr)
 
 

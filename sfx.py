@@ -71,13 +71,13 @@ def build_track(spec, durations, out):
     for k, (sc, dur) in enumerate(zip(spec["scenes"], durations)):
         kind = sc.get("type", "headline")
         if k > 0:
-            place(w, t - 0.18, 0.35)
+            place(w, t - 0.18, 0.22)
         if kind in ("headline", "list", "cta"):
-            place(p, t + 0.05, 0.45)
+            place(p, t + 0.05, 0.3)
         if kind == "list":
             for j in range(1, len(sc.get("items", []))):
                 place(p, t + 0.4 + j * 0.5, 0.3)
-        if spec.get("style") == "sketch":
+        if spec.get("style") == "sketch" and spec.get("scribble", False):
             draw_t = max(1.0, min(dur * (0.78 if k == 0 else 0.88), 10.0))
             place(scribble(draw_t), t, 0.35)
         if kind in ("counter", "growth") and dur > 1.8:

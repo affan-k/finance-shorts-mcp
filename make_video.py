@@ -50,12 +50,12 @@ def main(spec_path, out):
         bed = os.path.join(workdir, "bed.wav")
         music_bed.make_bed(sum(durs) + 0.5, bed, style=spec.get("music_style", "upbeat"))
         inputs += ["-i", bed]
-        filters.append(f"[{len(labels)}:a]volume={spec.get('music_volume', 0.11)}[m]")
+        filters.append(f"[{len(labels)}:a]volume={spec.get('music_volume', 0.09)}[m]")
         labels.append("[m]")
     if spec.get("sfx", True):
         fx = sfx.build_track(spec, durs, os.path.join(workdir, "sfx.wav"))
         inputs += ["-i", fx]
-        filters.append(f"[{len(labels)}:a]volume={spec.get('sfx_volume', 0.5)}[s]")
+        filters.append(f"[{len(labels)}:a]volume={spec.get('sfx_volume', 0.4)}[s]")
         labels.append("[s]")
     if len(labels) > 1:
         graph = ";".join(filters + ["".join(labels) + f"amix=inputs={len(labels)}:duration=first:normalize=0[a]"])

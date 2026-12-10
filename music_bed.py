@@ -60,9 +60,9 @@ def make_upbeat(dur, out, sr=44100, bpm=100):
     while k * beat < dur:
         at = k * beat
         add(kick, at, 0.9)
-        add(hat, at + beat / 2, 0.25)
+        add(hat, at + beat / 2, 0.08)
         if k % 2 == 1:
-            add(clap, at, 0.25)
+            add(clap, at, 0.07)
         if k % 4 == 0:  # one chord per bar, short stabs on beats
             ch = chords[(k // 4) % 4]
             for b in range(4):
