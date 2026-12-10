@@ -48,7 +48,7 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
   (otherwise picked from the words). Works for Shorts and landscape videos.
   A real hand (cut out from a Pexels clip) holds the marker; icons get coloured in, key lines get a highlighter
   swash, the camera slides to each new page and slowly pushes in. In the description's footage credits add:
-  "Hand: K – https://www.pexels.com/video/close-up-video-of-a-person-writing-with-a-marker-8251963/".
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/".
 
 ## 3. Footage (vidIQ `vidiq_find_broll`, 1 credit per search, free Pexels clips)
 - Shorts: `orientation: portrait`. Long videos: `orientation: landscape`.

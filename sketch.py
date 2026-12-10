@@ -571,7 +571,7 @@ def draw_hand(img, x, y):
     """Pastes the real hand (holding the marker) so the marker tip touches (x, y)."""
     import json as _json
     fw = img.width
-    scale = 0.42 if fw < 1500 else 0.36
+    scale = 1.25 if fw < 1500 else 1.0
     if scale not in _hand:
         base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
         meta = _json.load(open(os.path.join(base, "hand.json")))
