@@ -11,7 +11,7 @@ import cairocffi as cairo
 from PIL import Image, ImageDraw, ImageFont
 
 FONT_DIR = os.environ.get("FONT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts"))
-PAPER = (250, 247, 240)
+PAPER = (253, 251, 246)
 INK = (34, 34, 38)
 RED = (214, 48, 49)
 BLUE = (31, 97, 200)
@@ -164,6 +164,43 @@ def icon_strokes(w, name, cx, cy, s):
     return []
 
 
+ICON_FILL = {"house": (255, 183, 77), "coin": (255, 214, 64), "piggy": (255, 150, 170), "bank": (150, 190, 240),
+             "calendar": (255, 160, 140), "wallet": (200, 150, 100), "document": (180, 220, 255), "bulb": (255, 225, 90),
+             "warning": (255, 200, 80), "phone": (180, 180, 200), "clock": (190, 230, 200)}
+
+
+def icon_fill(w, name, cx, cy, s):
+    """Closed outline to colour in for each icon (None if the icon has no fill)."""
+    if name == "house":
+        return [(cx - s * 0.75, cy - s * 0.15), (cx, cy - s * 0.8), (cx + s * 0.75, cy - s * 0.15), (cx + s * 0.75, cy + s * 0.8), (cx - s * 0.75, cy + s * 0.8)]
+    if name in ("coin", "clock"):
+        return w.ellipse(cx, cy, s * 0.8, s * 0.8, turns=1.0, amp=0)
+    if name == "piggy":
+        return w.ellipse(cx, cy, s, s * 0.7, turns=1.0, amp=0)
+    if name == "bank":
+        return [(cx - s, cy - s * 0.35), (cx, cy - s), (cx + s, cy - s * 0.35)]
+    if name == "calendar":
+        return [(cx - s, cy - s * 0.75), (cx + s, cy - s * 0.75), (cx + s, cy - s * 0.35), (cx - s, cy - s * 0.35)]
+    if name in ("wallet", "phone"):
+        return [(cx - s, cy - s * 0.6), (cx + s, cy - s * 0.6), (cx + s, cy + s * 0.7), (cx - s, cy + s * 0.7)] if name == "wallet" else \
+               [(cx - s * 0.5, cy - s), (cx + s * 0.5, cy - s), (cx + s * 0.5, cy + s), (cx - s * 0.5, cy + s)]
+    if name == "document":
+        return [(cx - s * 0.7, cy - s), (cx + s * 0.35, cy - s), (cx + s * 0.7, cy - s * 0.6), (cx + s * 0.7, cy + s), (cx - s * 0.7, cy + s)]
+    if name == "bulb":
+        return w.ellipse(cx, cy - s * 0.2, s * 0.6, s * 0.6, turns=1.0, amp=0)
+    if name == "warning":
+        return [(cx, cy - s), (cx + s, cy + s * 0.75), (cx - s, cy + s * 0.75)]
+    return None
+
+
+def draw_icon(b, name, cx, cy, s, width):
+    for pts in icon_strokes(b.w, name, cx, cy, s):
+        b.stroke(pts, INK, width)
+    fp = icon_fill(b.w, name, cx, cy, s)
+    if fp:
+        b.fill(fp, ICON_FILL.get(name, (255, 214, 64)))
+
+
 def auto_icon(text):
     t = text.lower()
     for words, name in [(("emi", "loan", "home", "house", "rent"), "house"), (("save", "saving", "piggy"), "piggy"),
@@ -193,6 +230,19 @@ class Board:
         cum = np.concatenate([[0], np.cumsum(seg)])
         self.items.append({"kind": "stroke", "pts": pts, "cum": cum, "len": cum[-1], "color": color, "width": width,
                            "cost": cum[-1] * 0.8})
+
+    def fill(self, pts, color, alpha=0.45):
+        """A flat marker colour inside a closed shape (multiplied, so ink lines stay dark)."""
+        if len(pts) >= 3:
+            self.items.append({"kind": "fill", "pts": pts, "color": color, "alpha": alpha, "cost": 60})
+
+    def swash(self, x0, y0, x1, y1, color=HIGHLIGHT):
+        """A highlighter stroke behind a word or line."""
+        pts = self.w.line([(x0, (y0 + y1) / 2), (x1, (y0 + y1) / 2 - 4)], amp=2)
+        seg = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(pts[:-1], pts[1:])]
+        cum = np.concatenate([[0], np.cumsum(seg)])
+        self.items.append({"kind": "stroke", "pts": pts, "cum": cum, "len": cum[-1], "color": color,
+                           "width": (y1 - y0), "cost": cum[-1] * 0.35, "multiply": True, "cap": "butt"})
 
     def text(self, txt, cx, y, size, color=INK, maxw=900, bold=True):
         f = kfont(size, bold)
@@ -224,11 +274,18 @@ def build(sc, spec, box):
         lines = sc.get("lines", [])
         hi = sc.get("highlight", len(lines) - 1)
         name = sc.get("icon") or auto_icon(sc.get("say", "") + " " + " ".join(lines))
-        for pts in icon_strokes(w, name, cx, by0 + 150 * u, 120 * u):
-            b.stroke(pts, INK, 7 * u + 1)
-        y = by0 + 360 * u
+        draw_icon(b, name, cx, by0 + 170 * u, 150 * u, 8 * u + 1)
+        y = by0 + 400 * u
         for i, line in enumerate(lines):
             big = i == hi
+            if big:  # highlighter first, then the words on top
+                probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+                f = kfont(150 * u)
+                while probe.textlength(line, font=f) > bw - 40 and f.size > 24:
+                    f = kfont(f.size - 4)
+                tw0 = probe.textlength(line, font=f)
+                asc, desc = f.getmetrics()
+                b.swash(cx - tw0 / 2 - 10, y + asc * 0.45, cx + tw0 / 2 + 10, y + asc + desc * 0.5)
             x, yy, tw, th = b.text(line, cx, y, (150 if big else 92) * u, RED if big else INK, bw - 40)
             if big:
                 b.stroke(w.line([(x + 20, yy + th + 4), (x + tw - 20, yy + th - 4)], amp=3), RED, 9 * u + 1)
@@ -239,10 +296,10 @@ def build(sc, spec, box):
         val = money(sc["value"], cur)
         x, y, tw, th = b.text(val, cx, by0 + 330 * u, 190 * u, GREEN, bw - 60)
         b.stroke(w.ellipse(cx, y + th / 2, tw / 2 + 50 * u, th / 2 + 40 * u), GREEN, 8 * u + 1)
+        b.fill(w.ellipse(cx, y + th / 2, tw / 2 + 50 * u, th / 2 + 40 * u, turns=1.0, amp=0), (170, 235, 190), 0.5)
         if sc.get("suffix"):
             b.text(sc["suffix"], cx, y + th + 90 * u, 70 * u, INK, bw - 40, bold=False)
-        for pts in icon_strokes(w, sc.get("icon") or "coin", bx1 - 120 * u, by0 + 120 * u, 70 * u):
-            b.stroke(pts, INK, 6 * u + 1)
+        draw_icon(b, sc.get("icon") or "coin", bx1 - 120 * u, by0 + 120 * u, 80 * u, 6 * u + 1)
 
     elif kind == "split":
         segs, act, total = sc["segments"], sc["active"], sc["total"]
@@ -286,8 +343,10 @@ def build(sc, spec, box):
             b.text(sc["tagline"], cx, y + th + 10 * u, 70 * u, RED, bw - 40)
 
     elif kind == "list":
+        probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+        tw0 = min(probe.textlength(sc.get("title", ""), font=kfont(100 * u)), bw - 40)
+        b.swash(cx - tw0 / 2 - 10, by0 + 40 * u + 60 * u, cx + tw0 / 2 + 10, by0 + 40 * u + 125 * u)
         x, y, tw, th = b.text(sc.get("title", ""), cx, by0 + 40 * u, 100 * u, INK, bw - 40)
-        b.stroke(w.line([(x + 20, y + th + 2), (x + tw - 20, y + th - 6)], amp=3), RED, 8 * u + 1)
         yy = y + th + 70 * u
         items = sc.get("items", [])
         step = min(170 * u, (by1 - yy - 40 * u) / max(1, len(items)))
@@ -311,8 +370,8 @@ def build(sc, spec, box):
         label = sc.get("button", "SUBSCRIBE")
         x, yb, tw, th = b.text(label, cx, y + 120 * u, 110 * u, RED, bw - 120)
         b.stroke(w.rect(x - 40 * u, yb - 20 * u, x + tw + 40 * u, yb + th + 20 * u), RED, 9 * u + 1)
-        for pts in icon_strokes(w, "bulb" if "tip" in " ".join(sc.get("lines", [])).lower() else "person", cx, yb + th + 260 * u, 90 * u):
-            b.stroke(pts, INK, 7 * u + 1)
+        b.fill([(x - 40 * u, yb - 20 * u), (x + tw + 40 * u, yb - 20 * u), (x + tw + 40 * u, yb + th + 20 * u), (x - 40 * u, yb + th + 20 * u)], (255, 190, 190), 0.55)
+        draw_icon(b, "bulb" if "tip" in " ".join(sc.get("lines", [])).lower() else "person", cx, yb + th + 260 * u, 100 * u, 7 * u + 1)
     center_vertically(b, by0, by1)
     return b
 
@@ -321,7 +380,7 @@ def center_vertically(b, by0, by1):
     """Moves the whole drawing so it sits in the middle of the drawing area."""
     ys = []
     for it in b.items:
-        if it["kind"] == "stroke":
+        if it["kind"] in ("stroke", "fill"):
             ys += [p[1] for p in it["pts"]]
         else:
             ys += [it["y"], it["y"] + it["h"]]
@@ -331,7 +390,7 @@ def center_vertically(b, by0, by1):
     dy = (by0 + by1) / 2 - (lo + hi) / 2
     dy = max(by0 - lo, min(dy, by1 - hi))
     for it in b.items:
-        if it["kind"] == "stroke":
+        if it["kind"] in ("stroke", "fill"):
             it["pts"] = [(x, y + dy) for x, y in it["pts"]]
         else:
             it["y"] = int(it["y"] + dy)
@@ -350,6 +409,13 @@ def paper(size):
         noise = np.kron(noise, np.ones((4, 4), np.int16))[:fh, :fw]
         for c in range(3):
             base[..., c] = np.clip(PAPER[c] + noise, 0, 255)
+        gap = 54 if fw < 1500 else 60
+        for yy in range(gap // 2, fh, gap):  # light dot grid, like a notebook
+            for xx in range(gap // 2, fw, gap):
+                base[yy - 2:yy + 2, xx - 2:xx + 2] = (226, 221, 209)
+        yy, xx = np.mgrid[0:fh, 0:fw]
+        vig = 1 - 0.045 * (((xx - fw / 2) / (fw / 2)) ** 2 + ((yy - fh / 2) / (fh / 2)) ** 2)
+        base[:] = (base * vig[..., None]).clip(0, 255).astype(np.uint8)
         _paper[size] = base
     return _paper[size]
 
@@ -385,6 +451,8 @@ class SceneDrawer:
         r, g, bl = [c / 255 for c in it["color"]]
         ctx.set_source_rgb(r, g, bl)
         ctx.set_line_width(it["width"])
+        ctx.set_operator(cairo.OPERATOR_MULTIPLY if it.get("multiply") else cairo.OPERATOR_OVER)
+        ctx.set_line_cap(cairo.LINE_CAP_BUTT if it.get("cap") == "butt" else cairo.LINE_CAP_ROUND)
 
         def at(d):
             k = int(clamp(np.searchsorted(cum, d, side="right") - 1, 0, len(pts) - 2))
@@ -399,7 +467,25 @@ class SceneDrawer:
         end = at(b)
         ctx.line_to(*end)
         ctx.stroke()
+        ctx.set_operator(cairo.OPERATOR_OVER)
         return end
+
+    def _draw_fill(self, it, a, b):
+        """Colours the shape in, fading up over a few frames (each frame adds a thin layer)."""
+        ctx = self.ctx
+        r, g, bl = [c / 255 for c in it["color"]]
+        step = (b - a) * it["alpha"]
+        ctx.set_operator(cairo.OPERATOR_MULTIPLY)
+        ctx.set_source_rgba(1 - (1 - r) * 1, 1 - (1 - g) * 1, 1 - (1 - bl) * 1, step)
+        ctx.move_to(*it["pts"][0])
+        for p in it["pts"][1:]:
+            ctx.line_to(*p)
+        ctx.close_path()
+        ctx.fill()
+        ctx.set_operator(cairo.OPERATOR_OVER)
+        xs = [p[0] for p in it["pts"]]
+        ys = [p[1] for p in it["pts"]]
+        return ((min(xs) + max(xs)) / 2 + (max(xs) - min(xs)) * 0.25 * math.sin(b * 12), (min(ys) + max(ys)) / 2)
 
     def _draw_text(self, it, a, b):
         x, y, w, h, img = it["x"], it["y"], it["w"], it["h"], it["img"]
@@ -428,7 +514,7 @@ class SceneDrawer:
             target = clamp((budget - acc) / cost) if cost else 1.0
             acc += cost
             if target > self.done[i]:
-                fn = self._draw_stroke if it["kind"] == "stroke" else self._draw_text
+                fn = {"stroke": self._draw_stroke, "text": self._draw_text, "fill": self._draw_fill}[it["kind"]]
                 tip = fn(it, self.done[i], target)
                 self.done[i] = target
             if target < 1.0:
@@ -443,8 +529,26 @@ class SceneDrawer:
         if self.finished_at is not None:  # the pen leaves the paper
             k = clamp((lt - self.finished_at) / 0.5)
             px, py = px + k * 700, py + k * 900
-        draw_pen(img, px, py)
+        draw_hand(img, px, py)
         return img
+
+
+_hand = {}
+
+
+def draw_hand(img, x, y):
+    """Pastes the real hand (holding the marker) so the marker tip touches (x, y)."""
+    import json as _json
+    fw = img.width
+    scale = 0.42 if fw < 1500 else 0.36
+    if scale not in _hand:
+        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+        meta = _json.load(open(os.path.join(base, "hand.json")))
+        spr = Image.open(os.path.join(base, "hand.png")).convert("RGBA")
+        spr = spr.resize((int(spr.width * scale), int(spr.height * scale)), Image.LANCZOS)
+        _hand[scale] = (spr, meta["tip_x"] * scale, meta["tip_y"] * scale)
+    spr, tx, ty = _hand[scale]
+    img.paste(spr, (int(x - tx), int(y - ty)), spr)
 
 
 def draw_pen(img, x, y):

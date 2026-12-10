@@ -46,6 +46,9 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
   scribble sound. No footage needed (saves vidIQ credits). Optional per scene `"icon"`: house, coin, piggy,
   arrow_up, arrow_down, bank, clock, calendar, wallet, document, person, chart, bulb, warning, phone
   (otherwise picked from the words). Works for Shorts and landscape videos.
+  A real hand (cut out from a Pexels clip) holds the marker; icons get coloured in, key lines get a highlighter
+  swash, the camera slides to each new page and slowly pushes in. In the description's footage credits add:
+  "Hand: K – https://www.pexels.com/video/close-up-video-of-a-person-writing-with-a-marker-8251963/".
 
 ## 3. Footage (vidIQ `vidiq_find_broll`, 1 credit per search, free Pexels clips)
 - Shorts: `orientation: portrait`. Long videos: `orientation: landscape`.

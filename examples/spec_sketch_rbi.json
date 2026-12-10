@@ -1,0 +1,105 @@
+{
+ "tag": "RBI RATE HIKE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "credits": [
+  "Nicola Barts (Pexels): https://www.pexels.com/video/a-stressed-man-reading-a-past-due-bill-7918627/",
+  "Tima Miroshnichenko (Pexels): https://www.pexels.com/video/a-man-counting-bank-notes-6700261/",
+  "Mikhail Nilov (Pexels): https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/",
+  "RDNE Stock project (Pexels): https://www.pexels.com/video/a-couple-with-a-key-on-their-hands-8293116/",
+  "Pavel Danilyuk (Pexels): https://www.pexels.com/video/a-realtor-handing-over-the-keys-to-the-married-couple-7817154/",
+  "kaboompics (Pexels): https://www.pexels.com/video/man-counting-banknotes-6326861/",
+  "MART PRODUCTION (Pexels): https://www.pexels.com/video/coins-in-the-bag-8103766/"
+ ],
+ "scenes": [
+  {
+   "say": "Your EMI might go up next month. Here's exactly how much.",
+   "type": "headline",
+   "lines": [
+    "Your EMI",
+    "is going UP?"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/7918627/7918627-hd_1080_1920_24fps.mp4"
+  },
+  {
+   "say": "On December fourth, the RBI raised the repo rate from five and a half to six percent.",
+   "type": "headline",
+   "lines": [
+    "Repo rate",
+    "6%",
+    "up from 5.5%"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/6700261/6700261-hd_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "That's the second hike in a row. And stay till the end, because this hike can actually help you.",
+   "type": "headline",
+   "lines": [
+    "2nd hike",
+    "in a row"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "Say you have a thirty lakh rupee floating rate home loan for twenty years. At eight and a half percent, your EMI is about twenty six thousand rupees.",
+   "type": "counter",
+   "label": "EMI at 8.5%",
+   "value": 26035,
+   "suffix": "₹30 lakh loan, 20 years",
+   "footage_url": "https://videos.pexels.com/video-files/8293116/8293116-hd_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "If your bank passes on the full hike and your rate becomes nine percent, the EMI rises to about twenty seven thousand.",
+   "type": "counter",
+   "label": "EMI at 9%",
+   "value": 26992,
+   "suffix": "if the full hike is passed on",
+   "footage_url": "https://videos.pexels.com/video-files/7817154/7817154-hd_1080_1920_25fps.mp4"
+  },
+  {
+   "say": "That's nearly one thousand rupees more every month, about eleven and a half thousand a year.",
+   "type": "growth",
+   "monthly": 957,
+   "months": 12,
+   "tagline": "Extra per year"
+  },
+  {
+   "say": "So what can you do? Check when your loan rate resets, prepay a little if you can, and compare rates.",
+   "type": "list",
+   "title": "What you can do",
+   "darken": 0.75,
+   "items": [
+    "Check your reset date",
+    "Prepay a little",
+    "Compare loan rates"
+   ],
+   "footage_url": "https://videos.pexels.com/video-files/6326861/6326861-hd_1080_2048_25fps.mp4"
+  },
+  {
+   "say": "Now the good part. If you save, banks may now pay you more on fixed deposits.",
+   "type": "headline",
+   "lines": [
+    "The good part:",
+    "FD rates",
+    "may rise"
+   ],
+   "highlight": 1,
+   "footage_url": "https://videos.pexels.com/video-files/8103766/8103766-hd_1080_2048_25fps.mp4"
+  },
+  {
+   "say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money news, simple"
+   ]
+  }
+ ],
+ "music_style": "upbeat",
+ "style": "sketch"
+}

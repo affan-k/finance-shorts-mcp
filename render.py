@@ -389,9 +389,22 @@ def sketch_frames(spec, idx, dur, n):
     box = (650, 90, 1270, 840) if land else (70, 230, 1010, 1440)
     drawer = sketch.SceneDrawer(sc, spec, size, box, dur, first=idx == 0)
     fw, fh = size
+    paper_img = Image.fromarray(sketch.paper(size))
     for i in range(n):
         lt = i / FPS
         img = drawer.frame(lt)
+        # camera: new page slides in from the right, then a slow push-in while drawing
+        z = 1.0 + 0.045 * clamp(lt / max(dur, 0.1))
+        slide = 0 if idx == 0 else (1 - ease_out(lt / 0.32)) * fw * 0.35
+        zw, zh = int(fw * z), int(fh * z)
+        zimg = img.resize((zw, zh), Image.BILINEAR) if z > 1.001 else img
+        ox, oy = int(-(zw - fw) / 2 + slide), int(-(zh - fh) / 2)
+        if slide > 0.5:
+            canvas = paper_img.copy()
+            canvas.paste(zimg, (ox, oy))
+            img = canvas
+        else:
+            img = zimg.crop((-ox, -oy, -ox + fw, -oy + fh)) if z > 1.001 else zimg
         d = ImageDraw.Draw(img)
         if spec.get("tag"):
             f = sketch.kfont(40 if not land else 34)
