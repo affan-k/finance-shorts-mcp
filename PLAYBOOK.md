@@ -40,6 +40,13 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
 - The engine adds the rest automatically: punch-in and slow zoom on footage, big word-by-word captions,
   a progress bar at the top, and sound effects (whoosh on cuts, pop on text, "ching" on money counters).
 
+### Two looks to choose from
+- **Footage style** (default, no `style` key): real Pexels clips with animated numbers on top.
+- **Sketch style** (`"style": "sketch"`): a marker hand-draws text, doodle icons and charts on paper, with a
+  scribble sound. No footage needed (saves vidIQ credits). Optional per scene `"icon"`: house, coin, piggy,
+  arrow_up, arrow_down, bank, clock, calendar, wallet, document, person, chart, bulb, warning, phone
+  (otherwise picked from the words). Works for Shorts and landscape videos.
+
 ## 3. Footage (vidIQ `vidiq_find_broll`, 1 credit per search, free Pexels clips)
 - Shorts: `orientation: portrait`. Long videos: `orientation: landscape`.
 - 3–5 searches per Short, 6–10 per long video; reuse clips across scenes where it fits.

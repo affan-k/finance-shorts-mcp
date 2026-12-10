@@ -380,11 +380,58 @@ def draw_frame_landscape(spec, sc, lt, dur, bg_img, is_first, idx=0):
     return img
 
 
+def sketch_frames(spec, idx, dur, n):
+    """Frames for the hand-drawn whiteboard style."""
+    import sketch
+    sc = spec["scenes"][idx]
+    land = spec.get("format") == "landscape"
+    size = (LW, LH) if land else (W, H)
+    box = (650, 90, 1270, 840) if land else (70, 230, 1010, 1440)
+    drawer = sketch.SceneDrawer(sc, spec, size, box, dur, first=idx == 0)
+    fw, fh = size
+    for i in range(n):
+        lt = i / FPS
+        img = drawer.frame(lt)
+        d = ImageDraw.Draw(img)
+        if spec.get("tag"):
+            f = sketch.kfont(40 if not land else 34)
+            tw = d.textlength(spec["tag"], font=f)
+            x0 = fw / 2 - tw / 2 if not land else 60
+            y0 = 80 if not land else 40
+            d.text((x0, y0), spec["tag"], font=f, fill=sketch.RED)
+            d.line([(x0, y0 + f.size * 1.25), (x0 + tw, y0 + f.size * 1.2)], fill=sketch.RED, width=4)
+        if land:
+            sketch.karaoke(img, sc, lt, dur, fw / 2, 900, fw - 400, 64)
+        else:
+            sketch.karaoke(img, sc, lt, dur, fw / 2, 1530, fw - 120, 84)
+        f = sketch.kfont(26 if not land else 22, bold=False)
+        txt = "Educational only · Not financial advice"
+        d.text((fw / 2 - d.textlength(txt, font=f) / 2, fh - 70 if not land else fh - 45), txt, font=f, fill=(120, 118, 110))
+        starts, total = spec.get("_starts"), spec.get("_total")
+        if starts and total:
+            frac = clamp((starts[idx] + lt) / total)
+            d.rectangle([0, 0, fw, 9], fill=(225, 220, 208))
+            d.rectangle([0, 0, fw * frac, 9], fill=sketch.INK)
+        yield img
+
+
 def render_scene(spec, idx, dur, out):
     sc = spec["scenes"][idx]
     n = max(1, int(round(dur * FPS)))
     fw, fh = frame_size(spec)
     land = spec.get("format") == "landscape"
+    if spec.get("style") == "sketch":
+        tmp = out[:-4] + ".part.mp4"
+        enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                "-s", f"{fw}x{fh}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "20",
+                                "-preset", "veryfast", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+        for img in sketch_frames(spec, idx, dur, n):
+            enc.stdin.write(img.tobytes())
+        enc.stdin.close()
+        if enc.wait() != 0:
+            raise RuntimeError(f"encode failed for scene {idx}")
+        os.replace(tmp, out)
+        return
     reader = footage_reader(sc.get("footage_path"), n / FPS + 0.5, (fw, fh))
     tmp = out[:-4] + ".part.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",

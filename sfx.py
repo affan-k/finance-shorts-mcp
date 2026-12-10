@@ -44,6 +44,19 @@ def ching(dur=0.7):
     return 0.5 * tone / 2.1 + 0.3 * click
 
 
+def scribble(dur):
+    """Soft marker-on-paper sound for the sketch style."""
+    n = int(SR * dur)
+    rng = np.random.default_rng(int(dur * 1000))
+    noise = rng.standard_normal(n)
+    hp = np.diff(noise, prepend=0)                      # brighter, papery
+    t = np.arange(n) / SR
+    mod = 0.55 + 0.45 * np.sin(2 * np.pi * (9 + 3 * np.sin(2 * np.pi * 0.7 * t)) * t) ** 2
+    gaps = (np.sin(2 * np.pi * 1.3 * t + rng.uniform(0, 6)) > -0.6).astype(float)
+    env = np.minimum(t / 0.05, 1) * np.minimum((dur - t) / 0.1, 1)
+    return 0.5 * hp * mod * gaps * env / 3
+
+
 def build_track(spec, durations, out):
     total = sum(durations) + 1.0
     track = np.zeros(int(SR * total))
@@ -64,6 +77,9 @@ def build_track(spec, durations, out):
         if kind == "list":
             for j in range(1, len(sc.get("items", []))):
                 place(p, t + 0.4 + j * 0.5, 0.3)
+        if spec.get("style") == "sketch":
+            draw_t = max(0.8, min(dur * (0.45 if k == 0 else 0.62), 6.0))
+            place(scribble(draw_t), t, 0.35)
         if kind in ("counter", "growth") and dur > 1.8:
             place(c, t + (1.6 if kind == "counter" else 3.0), 0.4)
         t += dur
