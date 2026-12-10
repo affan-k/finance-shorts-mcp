@@ -1,0 +1,341 @@
+{
+ "style": "3d",
+ "tag": "START EARLY",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "music_style": "upbeat",
+ "value_per_unit": 2000000,
+ "objects": [
+  {
+   "id": "riya",
+   "x": -1.25,
+   "z": 0,
+   "name": "Riya",
+   "sub": "starts at 25",
+   "metal": "gold"
+  },
+  {
+   "id": "aman",
+   "x": 1.25,
+   "z": 0,
+   "name": "Aman",
+   "sub": "starts at 35",
+   "metal": "silver"
+  }
+ ],
+ "scenes": [
+  {
+   "say": "Two friends save the same five thousand rupees every month. One ends up with almost three times more.",
+   "values": {
+    "riya": 19141384,
+    "aman": 6689452
+   },
+   "grow": [
+    0.05,
+    0.75
+   ],
+   "labels": false,
+   "cam": [
+    [
+     8,
+     4,
+     19
+    ],
+    [
+     4,
+     8,
+     20
+    ]
+   ],
+   "look": [
+    [
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "lines": [
+    "Same savings.",
+    "3x the money?"
+   ],
+   "highlight": 1
+  },
+  {
+   "say": "Here's how. Riya starts at twenty five. Aman waits until thirty five.",
+   "values": {
+    "riya": 0,
+    "aman": 0
+   },
+   "grow": [
+    0.0,
+    0.25
+   ],
+   "cam": [
+    [
+     4,
+     8,
+     20
+    ],
+    [
+     0,
+     3.4,
+     11
+    ]
+   ],
+   "look": [
+    [
+     0,
+     6,
+     0
+    ],
+    [
+     0,
+     0.6,
+     0
+    ]
+   ]
+  },
+  {
+   "say": "Both invest five thousand a month until sixty, at an assumed ten percent a year.",
+   "cam": [
+    [
+     0,
+     3.4,
+     11
+    ],
+    [
+     -1.5,
+     3.2,
+     10.5
+    ]
+   ],
+   "look": [
+    [
+     0,
+     0.6,
+     0
+    ],
+    [
+     0,
+     0.8,
+     0
+    ]
+   ],
+   "lines": [
+    "₹5,000 a month",
+    "until age 60",
+    "10% a year (assumed)"
+   ],
+   "highlight": 0
+  },
+  {
+   "say": "Riya puts in twenty one lakh rupees. Aman puts in fifteen lakh.",
+   "values": {
+    "riya": 2100000,
+    "aman": 1500000
+   },
+   "grow": [
+    0.05,
+    0.8
+   ],
+   "values_shown": true,
+   "cam": [
+    [
+     -1.5,
+     3.2,
+     10.5
+    ],
+    [
+     1.5,
+     3.4,
+     10.5
+    ]
+   ],
+   "look": [
+    [
+     0,
+     0.8,
+     0
+    ],
+    [
+     0,
+     1.0,
+     0
+    ]
+   ]
+  },
+  {
+   "say": "Now watch what compounding does to that money.",
+   "values_shown": true,
+   "cam": [
+    [
+     1.5,
+     3.4,
+     10.5
+    ],
+    [
+     0,
+     6,
+     17
+    ]
+   ],
+   "look": [
+    [
+     0,
+     1.0,
+     0
+    ],
+    [
+     0,
+     3.5,
+     0
+    ]
+   ],
+   "lines": [
+    "Now watch",
+    "compounding"
+   ],
+   "highlight": 1
+  },
+  {
+   "say": "At sixty, Riya has about one point nine crore. Aman has about sixty seven lakh.",
+   "values": {
+    "riya": 19141384,
+    "aman": 6689452
+   },
+   "grow": [
+    0.05,
+    0.85
+   ],
+   "values_shown": true,
+   "cam": [
+    [
+     0,
+     6,
+     17
+    ],
+    [
+     -3,
+     9,
+     19
+    ]
+   ],
+   "look": [
+    [
+     0,
+     3.5,
+     0
+    ],
+    [
+     0,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "say": "Those extra ten years made the biggest difference, because her earnings kept earning too.",
+   "values_shown": true,
+   "cam": [
+    [
+     -3,
+     9,
+     19
+    ],
+    [
+     -6,
+     13,
+     9
+    ]
+   ],
+   "look": [
+    [
+     0,
+     5.5,
+     0
+    ],
+    [
+     -1.25,
+     8.6,
+     0
+    ]
+   ],
+   "lines": [
+    "Earnings",
+    "on earnings"
+   ],
+   "highlight": 1
+  },
+  {
+   "say": "So start small. But start early.",
+   "labels": false,
+   "cam": [
+    [
+     -6,
+     13,
+     9
+    ],
+    [
+     7,
+     7,
+     19
+    ]
+   ],
+   "look": [
+    [
+     -1.25,
+     8.6,
+     0
+    ],
+    [
+     0,
+     5,
+     0
+    ]
+   ],
+   "lines": [
+    "Start small.",
+    "Start early."
+   ],
+   "highlight": 1
+  },
+  {
+   "say": "Follow Paisa Simple for more money lessons like this.",
+   "labels": false,
+   "cam": [
+    [
+     7,
+     7,
+     19
+    ],
+    [
+     9,
+     5,
+     17
+    ]
+   ],
+   "look": [
+    [
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ],
+   "lines": [
+    "Follow",
+    "Paisa Simple"
+   ],
+   "highlight": 1
+  }
+ ]
+}

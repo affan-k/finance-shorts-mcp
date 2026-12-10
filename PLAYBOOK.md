@@ -49,6 +49,11 @@ Check the vidIQ credit balance (`vidiq_balance`, free) before spending any credi
   swash, the camera slides to each new page and slowly pushes in. In the description's footage credits add:
   "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/".
 
+- **3D style** (`"style": "3d"`): glossy 3D coin stacks (gold/silver) on a glowing grid floor, floating particles,
+  one continuous camera that flies between shots, coins raining onto growing stacks and counters on top.
+  Best for comparisons and compounding (two people, two choices, before/after). Spec format: see the top of
+  `threed.py` and `examples/spec_3d_start_early.json`. No footage needed.
+
 ## 3. Footage (vidIQ `vidiq_find_broll`, 1 credit per search, free Pexels clips)
 - Shorts: `orientation: portrait`. Long videos: `orientation: landscape`.
 - 3–5 searches per Short, 6–10 per long video; reuse clips across scenes where it fits.
