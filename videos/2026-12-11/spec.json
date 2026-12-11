@@ -1,0 +1,34 @@
+{
+ "tag": "ADVANCE TAX",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Earn rent, freelance money or F D interest? You may owe tax by December fifteenth.",
+   "type": "headline", "lines": ["Tax due", "by Dec 15?"], "highlight": 1, "icon": "calendar"},
+  {"say": "It's called advance tax. You pay your income tax during the year, not all at the end.",
+   "type": "headline", "lines": ["Advance tax", "pay as you earn"], "highlight": 0, "icon": "clock"},
+  {"say": "Stay till the end for a two minute check you can do tonight.",
+   "type": "headline", "lines": ["2-minute", "check", "at the end"], "highlight": 0, "icon": "bulb"},
+  {"say": "The rule. If your tax for the year, after T D S, is ten thousand rupees or more, you pay it in instalments.",
+   "type": "counter", "label": "Tax after TDS", "value": 10000, "suffix": "or more = advance tax", "icon": "document"},
+  {"say": "Salaried? Your T D S may not cover rent, interest, or capital gains. That extra tax counts.",
+   "type": "list", "title": "Not covered by TDS?", "items": ["Rent", "FD interest", "Capital gains"]},
+  {"say": "By December fifteenth, at least seventy five percent of the year's tax should be paid.",
+   "type": "headline", "lines": ["By Dec 15", "75%", "of the year's tax"], "highlight": 1, "icon": "calendar"},
+  {"say": "Say that tax is forty thousand rupees. You should have paid thirty thousand by then.",
+   "type": "counter", "label": "Paid by Dec 15", "value": 30000, "suffix": "75% of ₹40,000", "icon": "wallet"},
+  {"say": "Pay nothing, and you owe one percent interest a month for three months. That's nine hundred rupees extra.",
+   "type": "counter", "label": "Interest", "value": 900, "suffix": "1% a month x 3 months", "icon": "warning"},
+  {"say": "The check. Add up your income outside salary, estimate the tax, and pay through e Pay Tax on the income tax portal.",
+   "type": "list", "title": "Your 2-minute check", "items": ["Add other income", "Estimate the tax", "Pay via e-Pay Tax"]},
+  {"say": "Follow Paisa Simple, for money rules made simple.",
+   "type": "cta", "lines": ["Follow for", "money rules, simple"]}
+ ]
+}
