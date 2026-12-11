@@ -386,7 +386,7 @@ def sketch_frames(spec, idx, dur, n):
     sc = spec["scenes"][idx]
     land = spec.get("format") == "landscape"
     size = (LW, LH) if land else (W, H)
-    box = (650, 90, 1270, 840) if land else (70, 230, 1010, 1440)
+    box = (120, 120, 1800, 830) if land else (70, 230, 1010, 1440)
     drawer = sketch.SceneDrawer(sc, spec, size, box, dur, first=idx == 0)
     fw, fh = size
     paper_img = Image.fromarray(sketch.paper(size))

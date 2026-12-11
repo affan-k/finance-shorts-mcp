@@ -1,0 +1,309 @@
+{
+ "style": "sketch",
+ "format": "landscape",
+ "tag": "7 MONEY MISTAKES",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_style": "upbeat",
+ "music_volume": 0.07,
+ "scenes": [
+  {
+   "say": "Most people in India make the same seven money mistakes in their twenties. And the last one is the one nobody thinks about, until it's too late.",
+   "type": "headline",
+   "lines": [
+    "7 money mistakes",
+    "in your 20s",
+    "and how to fix them"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "If you fix even three of these, you could be lakhs of rupees richer by the time you're forty. Let's go.",
+   "type": "headline",
+   "lines": [
+    "Fix just 3",
+    "= lakhs richer",
+    "by 40"
+   ],
+   "highlight": 1,
+   "icon": "arrow_up"
+  },
+  {
+   "say": "Mistake number one. Not knowing where your salary goes.",
+   "type": "headline",
+   "lines": [
+    "Mistake #1",
+    "No budget"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "Salary comes on the first, and by the twentieth it's gone. Rent, food, apps, online orders. Small leaks add up.",
+   "type": "list",
+   "title": "Where it leaks",
+   "items": [
+    "Food delivery",
+    "Subscriptions",
+    "Impulse shopping"
+   ]
+  },
+  {
+   "say": "The fix is simple. Try the fifty, thirty, twenty rule. On a forty thousand rupee salary, half goes to needs, thirty percent to wants, and twenty percent to savings.",
+   "type": "split",
+   "total": 40000,
+   "active": 2,
+   "segments": [
+    {
+     "pct": 50,
+     "name": "NEEDS"
+    },
+    {
+     "pct": 30,
+     "name": "WANTS"
+    },
+    {
+     "pct": 20,
+     "name": "SAVINGS",
+     "sub": "Save it first",
+     "items": [
+      "Savings",
+      "Investing"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mistake number two. Keeping all your savings in a savings account.",
+   "type": "headline",
+   "lines": [
+    "Mistake #2",
+    "All money in savings A/C"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "Big banks like SBI and HDFC pay around two and a half percent a year on savings accounts.",
+   "type": "headline",
+   "lines": [
+    "Savings account",
+    "2.5% a year",
+    "SBI, HDFC"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "But prices of everyday things usually rise faster than that over the years. So money sitting there slowly buys less and less.",
+   "type": "headline",
+   "lines": [
+    "Prices rise faster",
+    "= money buys less"
+   ],
+   "highlight": 1,
+   "icon": "arrow_down"
+  },
+  {
+   "say": "The fix: keep only what you need for the month there. Move the rest into better options like a fixed deposit, after you've built an emergency fund.",
+   "type": "list",
+   "title": "The fix",
+   "items": [
+    "Monthly money: savings A/C",
+    "Extra money: FD and more",
+    "Emergency fund first"
+   ]
+  },
+  {
+   "say": "Mistake number three. Paying only the minimum due on your credit card. This one costs people the most.",
+   "type": "headline",
+   "lines": [
+    "Mistake #3",
+    "Paying minimum due"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "Credit cards in India usually charge three to four percent interest every month. That's about thirty six to forty eight percent a year.",
+   "type": "headline",
+   "lines": [
+    "3 to 4% a month",
+    "36 to 48% a year"
+   ],
+   "highlight": 1,
+   "icon": "arrow_up"
+  },
+  {
+   "say": "Leave fifty thousand rupees unpaid at three and a half percent a month, and you pay about one thousand seven hundred and fifty rupees in interest in just one month. Plus GST.",
+   "type": "counter",
+   "label": "Interest on ₹50,000 in 1 month",
+   "value": 1750,
+   "suffix": "at 3.5% a month, plus GST",
+   "icon": "warning"
+  },
+  {
+   "say": "The fix: always pay the full bill. If you can't, stop using the card until it's cleared.",
+   "type": "list",
+   "title": "The fix",
+   "items": [
+    "Pay the FULL bill",
+    "Can't? Pause the card",
+    "Set an auto-pay"
+   ]
+  },
+  {
+   "say": "Mistake number four. No emergency fund.",
+   "type": "headline",
+   "lines": [
+    "Mistake #4",
+    "No emergency fund"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "Job loss, a medical bill, a family need. Without a cushion, people break their investments or borrow on a credit card.",
+   "type": "list",
+   "title": "Life happens",
+   "items": [
+    "Job loss",
+    "Medical bills",
+    "Family needs"
+   ]
+  },
+  {
+   "say": "Many planners suggest keeping three to six months of expenses aside. If you spend twenty five thousand a month, that's seventy five thousand to one and a half lakh rupees.",
+   "type": "counter",
+   "label": "6 months of ₹25,000 expenses",
+   "value": 150000,
+   "suffix": "start with 3 months: ₹75,000",
+   "icon": "piggy"
+  },
+  {
+   "say": "Mistake number five. Spending every raise.",
+   "type": "headline",
+   "lines": [
+    "Mistake #5",
+    "Spending every raise"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "Salary goes up, and so does the phone, the bike, the EMIs. Your savings stay exactly the same.",
+   "type": "headline",
+   "lines": [
+    "Salary up",
+    "EMIs up",
+    "Savings: same"
+   ],
+   "highlight": 2,
+   "icon": "phone"
+  },
+  {
+   "say": "A simple habit: every time you get a raise, save at least half of it before you get used to it.",
+   "type": "headline",
+   "lines": [
+    "Every raise:",
+    "save half"
+   ],
+   "highlight": 1,
+   "icon": "piggy"
+  },
+  {
+   "say": "Mistake number six. Waiting to start investing.",
+   "type": "headline",
+   "lines": [
+    "Mistake #6",
+    "Starting late"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "Two friends invest five thousand rupees a month until sixty, at an assumed ten percent a year. Riya starts at twenty five, Aman at thirty five.",
+   "type": "list",
+   "title": "₹5,000 a month till 60",
+   "items": [
+    "Riya starts at 25",
+    "Aman starts at 35",
+    "Assumed 10% a year"
+   ]
+  },
+  {
+   "say": "Riya ends up with about one point nine crore. Aman, about sixty seven lakh. Nearly three times less, just for starting ten years late.",
+   "type": "headline",
+   "lines": [
+    "Riya: ₹1.9 crore",
+    "Aman: ₹67 lakh",
+    "10 years late = 3x less"
+   ],
+   "highlight": 0,
+   "icon": "chart"
+  },
+  {
+   "say": "And mistake number seven, the one nobody thinks about. No health insurance of your own.",
+   "type": "headline",
+   "lines": [
+    "Mistake #7",
+    "No health insurance"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Your office cover usually stops when you leave the job. One hospital stay can wipe out years of savings.",
+   "type": "headline",
+   "lines": [
+    "Office cover",
+    "ends with the job"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "The fix: buy a basic health policy of your own while you're young and healthy, when it usually costs less.",
+   "type": "headline",
+   "lines": [
+    "Get your own",
+    "health cover",
+    "while young"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Quick recap of the seven fixes.",
+   "type": "list",
+   "title": "7 fixes",
+   "items": [
+    "Budget: 50/30/20",
+    "Beat inflation",
+    "Pay the full card bill",
+    "Emergency fund"
+   ]
+  },
+  {
+   "say": "Save half of every raise, start investing early, and get your own health cover.",
+   "type": "list",
+   "title": "and...",
+   "items": [
+    "Save half of every raise",
+    "Start early",
+    "Own health cover"
+   ]
+  },
+  {
+   "say": "Which mistake are you making right now? Tell me in the comments. And subscribe to Paisa Simple for money lessons, made simple.",
+   "type": "cta",
+   "lines": [
+    "Which one are you",
+    "making right now?"
+   ],
+   "button": "SUBSCRIBE"
+  }
+ ]
+}

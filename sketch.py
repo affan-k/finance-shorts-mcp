@@ -264,11 +264,40 @@ def build(sc, spec, box):
     """Turns a scene into drawing items inside box=(x0, y0, x1, y1)."""
     bx0, by0, bx1, by1 = box
     cx, bw = (bx0 + bx1) / 2, bx1 - bx0
-    u = bw / 1000.0  # unit scale
+    bh = by1 - by0
+    u = min(bw / 1000.0, bh / 1150.0)  # unit scale (fits tall layouts into wide screens too)
+    wide = bw > 1.5 * bh
     b = Board(abs(hash(sc.get("say", ""))) % (2 ** 31))
     w = b.w
     kind = sc.get("type", "headline")
     cur = spec.get("currency", "₹")
+
+    if kind == "headline" and wide:
+        lines = sc.get("lines", [])
+        hi = sc.get("highlight", len(lines) - 1)
+        name = sc.get("icon") or auto_icon(sc.get("say", "") + " " + " ".join(lines))
+        icx, tcx = bx0 + bw * 0.24, bx0 + bw * 0.64
+        su = bh / 760.0
+        draw_icon(b, name, icx, (by0 + by1) / 2, 190 * su, 9 * su + 1)
+        tw_max = bw * 0.56
+        probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+        heights = [(140 if i == hi else 86) * su for i in range(len(lines))]
+        y = (by0 + by1) / 2 - (sum(heights) * 1.3) / 2
+        for i, line in enumerate(lines):
+            big = i == hi
+            size = (140 if big else 86) * su
+            if big:
+                f = kfont(size)
+                while probe.textlength(line, font=f) > tw_max and f.size > 24:
+                    f = kfont(f.size - 4)
+                tw0 = probe.textlength(line, font=f)
+                asc, desc = f.getmetrics()
+                b.swash(tcx - tw0 / 2 - 10, y + asc * 0.45, tcx + tw0 / 2 + 10, y + asc + desc * 0.5)
+            x, yy, tw, th = b.text(line, tcx, y, size, RED if big else INK, tw_max)
+            if big:
+                b.stroke(w.line([(x + 20, yy + th + 4), (x + tw - 20, yy + th - 4)], amp=3), RED, 9 * su + 1)
+            y += th + (30 if big else 12) * su
+        return b
 
     if kind == "headline":
         lines = sc.get("lines", [])
