@@ -1,0 +1,120 @@
+{
+ "tag": "FD LADDER",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "FD rates just went up. Should you lock all your money into one FD?",
+   "type": "headline",
+   "lines": [
+    "FD rates UP.",
+    "Lock it all in?"
+   ],
+   "highlight": 0,
+   "icon": "arrow_up"
+  },
+  {
+   "say": "After the RBI's hike on December fourth, banks like ICICI raised FD rates.",
+   "type": "headline",
+   "lines": [
+    "Repo hike",
+    "Dec 4",
+    "FD rates rise"
+   ],
+   "highlight": 2,
+   "icon": "bank"
+  },
+  {
+   "say": "Stay till the end for the five lakh rupee limit every saver should know.",
+   "type": "headline",
+   "lines": [
+    "₹5 lakh",
+    "limit",
+    "at the end"
+   ],
+   "highlight": 0,
+   "icon": "warning"
+  },
+  {
+   "say": "Your old FD usually keeps its old rate. Only new FDs and renewals get the new one.",
+   "type": "headline",
+   "lines": [
+    "Old FD: old rate",
+    "New FD: new rate"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Try an FD ladder. Split one lakh rupees into four FDs of twenty five thousand.",
+   "type": "counter",
+   "label": "Each FD",
+   "value": 25000,
+   "suffix": "₹1 lakh split 4 ways",
+   "icon": "coin"
+  },
+  {
+   "say": "Make them one, two, three and four years long.",
+   "type": "headline",
+   "lines": [
+    "4 FDs",
+    "1, 2, 3, 4 years"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "Now one FD matures every year. Need cash? Use it. If not, reinvest at that year's rate.",
+   "type": "headline",
+   "lines": [
+    "1 FD matures",
+    "every year"
+   ],
+   "highlight": 0,
+   "icon": "clock"
+  },
+  {
+   "say": "You're never fully stuck at an old rate, and you're less likely to break an FD early.",
+   "type": "list",
+   "title": "Why it works",
+   "items": [
+    "Cash every year",
+    "Catch new rates",
+    "Fewer early-exit fees"
+   ]
+  },
+  {
+   "say": "Now the limit. Deposit insurance covers up to five lakh rupees per person, per bank.",
+   "type": "counter",
+   "label": "Insured per bank",
+   "value": 500000,
+   "suffix": "principal + interest (DICGC)",
+   "icon": "bank"
+  },
+  {
+   "say": "Saving more than that? Spread it across banks.",
+   "type": "headline",
+   "lines": [
+    "More than ₹5 lakh?",
+    "Use 2+ banks"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "Follow Paisa Simple, for money moves made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money moves, simple"
+   ]
+  }
+ ]
+}
