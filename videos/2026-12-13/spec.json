@@ -1,0 +1,32 @@
+{
+ "tag": "SCAM REFUND RULE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Lost money to an online scam? From January first, you could get up to twenty five thousand rupees back.",
+   "type": "headline", "lines": ["Scammed online?", "Get up to ₹25,000 back"], "highlight": 1, "icon": "warning"},
+  {"say": "It's a new RBI rule for UPI, card and net banking fraud, from January first, twenty twenty seven.",
+   "type": "headline", "lines": ["New RBI rule", "from 1 Jan 2027"], "highlight": 1, "icon": "bank"},
+  {"say": "But one deadline decides if you get it. I'll tell you at the end.",
+   "type": "headline", "lines": ["1 deadline", "decides it all"], "highlight": 0, "icon": "clock"},
+  {"say": "You get eighty five percent of your loss, up to twenty five thousand rupees.",
+   "type": "counter", "label": "Most you get back", "value": 25000, "suffix": "85% of your loss", "icon": "coin"},
+  {"say": "Lose twenty thousand? You get seventeen thousand back.",
+   "type": "counter", "label": "Lose ₹20,000?", "value": 17000, "suffix": "you get back (85%)", "icon": "wallet"},
+  {"say": "It's for losses up to fifty thousand rupees, and you can claim it only once in your life.",
+   "type": "headline", "lines": ["Losses up to ₹50,000", "Once in a lifetime"], "highlight": 1, "icon": "person"},
+  {"say": "Banks must also send you an SMS for every payment above five hundred rupees.",
+   "type": "headline", "lines": ["SMS alert", "above ₹500"], "highlight": 1, "icon": "phone"},
+  {"say": "Now the deadline. Report within five days, to your bank and to the cyber crime helpline, one nine three zero.",
+   "type": "list", "title": "Report in 5 days", "items": ["Tell your bank", "Call 1930", "cybercrime.gov.in"]},
+  {"say": "Miss it, and you could lose this help. Follow Paisa Simple, and share this with your parents.",
+   "type": "cta", "lines": ["Share this with", "your parents"]}
+ ]
+}
