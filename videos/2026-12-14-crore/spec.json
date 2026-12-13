@@ -1,0 +1,13 @@
+{"style":"sketch","tag":"₹1 CRORE MATH","currency":"₹","voice":"am_michael","speed":1.1,"music_style":"upbeat",
+ "credits":["Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"],
+ "scenes":[
+  {"say":"How much do you need to save every month to make one crore rupees?","type":"headline","lines":["₹1 crore","how much a month?"],"highlight":0,"icon":"piggy"},
+  {"say":"The answer depends on one thing. When you start. And stay for the catch at the end.","type":"headline","lines":["It depends on","WHEN you start"],"highlight":1,"icon":"clock"},
+  {"say":"Start thirty years early, and you need just about four thousand four hundred rupees a month.","type":"counter","label":"Every month, for 30 years","value":4400,"suffix":"to reach ₹1 crore","icon":"calendar"},
+  {"say":"Twenty years? About thirteen thousand a month.","type":"counter","label":"Every month, for 20 years","value":13000,"suffix":"to reach ₹1 crore","icon":"calendar"},
+  {"say":"Only ten years? Around forty eight thousand rupees every single month.","type":"counter","label":"Every month, for 10 years","value":48400,"suffix":"to reach ₹1 crore","icon":"warning"},
+  {"say":"See that? Waiting ten more years can make the monthly amount three times bigger.","type":"headline","lines":["Wait 10 years","pay 3x more"],"highlight":1,"icon":"arrow_up"},
+  {"say":"These numbers assume a ten percent return every year. Real returns can be lower, and are never guaranteed.","type":"headline","lines":["Assumed 10% a year","not guaranteed"],"highlight":1,"icon":"document"},
+  {"say":"Now the catch. If prices rise six percent a year, one crore after twenty five years will buy only what about twenty three lakh buys today.","type":"headline","lines":["₹1 crore in 25 years","≈ ₹23 lakh today"],"highlight":1,"icon":"arrow_down"},
+  {"say":"So start early, and aim higher than one crore. Follow Paisa Simple for money, made simple.","type":"cta","lines":["Start early.","Aim higher."],"button":"FOLLOW"}
+ ]}
