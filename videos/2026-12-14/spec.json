@@ -1,0 +1,101 @@
+{
+ "style": "sketch",
+ "tag": "LOAN RATE RULE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "Same home loan, different interest rate. Is your bank charging you more?",
+   "type": "headline",
+   "lines": [
+    "Same loan,",
+    "higher rate?"
+   ],
+   "highlight": 1,
+   "icon": "house"
+  },
+  {
+   "say": "RBI wants to fix that. Stay till the end for the one number to ask your bank about.",
+   "type": "headline",
+   "lines": [
+    "RBI's new",
+    "loan rate rule"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "In a December eighth draft, RBI proposed that lenders show their real loan rates on websites and apps.",
+   "type": "headline",
+   "lines": [
+    "Draft: 8 Dec 2026",
+    "real rates online"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "That means the lowest, highest and average rate they actually charged last quarter.",
+   "type": "list",
+   "title": "Banks would show",
+   "items": [
+    "Lowest rate",
+    "Highest rate",
+    "Average rate charged"
+   ],
+   "icon": "chart"
+  },
+  {
+   "say": "And for floating rate loans, your sanction letter must state three things. The benchmark, the spread, and how often the rate resets.",
+   "type": "list",
+   "title": "On your loan letter",
+   "items": [
+    "Benchmark",
+    "Spread",
+    "Reset frequency"
+   ],
+   "icon": "document"
+  },
+  {
+   "say": "Why it matters: on a thirty lakh, twenty year home loan, half a percent more costs about nine hundred fifty rupees extra a month.",
+   "type": "counter",
+   "label": "Extra EMI for +0.5%",
+   "value": 957,
+   "suffix": "₹30 lakh, 20 yrs: 8.5% vs 9%",
+   "icon": "arrow_up"
+  },
+  {
+   "say": "That's about two point three lakh rupees over the full loan.",
+   "type": "counter",
+   "label": "Extra over 20 years",
+   "value": 229680,
+   "suffix": "same loan, +0.5% rate",
+   "icon": "warning"
+  },
+  {
+   "say": "So, the one number to ask about? The spread. It's what your bank adds on top of the benchmark, so compare it before you sign.",
+   "type": "headline",
+   "lines": [
+    "Ask for",
+    "the SPREAD"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "It's still a draft, planned from April first, twenty twenty seven. Follow Paisa Simple for money news, made simple.",
+   "type": "cta",
+   "lines": [
+    "Draft rule,",
+    "from Apr 2027"
+   ],
+   "button": "FOLLOW"
+  }
+ ]
+}
