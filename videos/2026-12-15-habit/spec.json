@@ -1,0 +1,13 @@
+{"style":"sketch","tag":"THE ₹100 HABIT","currency":"₹","voice":"am_michael","speed":1.1,"music_style":"upbeat",
+ "credits":["Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"],
+ "scenes":[
+  {"say":"This hundred rupee daily habit could be costing you over twenty lakh rupees.","type":"headline","lines":["₹100 a day","= ₹20 lakh+?"],"highlight":1,"icon":"coin"},
+  {"say":"Chai, cold drinks, delivery fees. Just a hundred rupees a day. Watch what it really becomes.","type":"list","title":"Just ₹100 a day","items":["Chai & snacks","Cold drinks","Delivery fees"]},
+  {"say":"That's about three thousand rupees every month.","type":"counter","label":"₹100 a day is about","value":3000,"suffix":"every month","icon":"calendar"},
+  {"say":"In twenty years, that's seven lakh twenty thousand rupees. Spent, and gone.","type":"counter","label":"Spent in 20 years","value":720000,"suffix":"gone forever","icon":"arrow_down"},
+  {"say":"But invest that same three thousand a month, at an assumed ten percent a year, and it could grow to about twenty three lakh.","type":"counter","label":"Invested for 20 years","value":2300000,"suffix":"assumed 10% a year","icon":"chart"},
+  {"say":"Give it thirty years? Close to sixty eight lakh rupees.","type":"counter","label":"Invested for 30 years","value":6800000,"suffix":"from just ₹100 a day","icon":"arrow_up"},
+  {"say":"Returns are never guaranteed. But the habit is real.","type":"headline","lines":["Returns: not guaranteed","The habit: real"],"highlight":1,"icon":"document"},
+  {"say":"You don't have to quit chai. Just cut half, and invest the rest, every month.","type":"headline","lines":["Don't quit chai","invest half"],"highlight":1,"icon":"piggy"},
+  {"say":"What's your hundred rupee habit? Tell me in the comments. And follow Paisa Simple.","type":"cta","lines":["Your ₹100 habit?","Comment below"],"button":"FOLLOW"}
+ ]}
