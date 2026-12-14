@@ -372,6 +372,11 @@ def build(sc, spec, box):
             b.text(sc["tagline"], cx, y + th + 10 * u, 70 * u, RED, bw - 40)
 
     elif kind == "list":
+        lx0, lw = bx0, bw
+        if wide:  # bigger text in a centred column on 16:9
+            u = bh / 820.0
+            lw = min(bw, 1150 * u)
+            lx0 = cx - lw / 2
         probe = ImageDraw.Draw(Image.new("L", (1, 1)))
         tw0 = min(probe.textlength(sc.get("title", ""), font=kfont(100 * u)), bw - 40)
         b.swash(cx - tw0 / 2 - 10, by0 + 40 * u + 60 * u, cx + tw0 / 2 + 10, by0 + 40 * u + 125 * u)
@@ -381,13 +386,13 @@ def build(sc, spec, box):
         step = min(170 * u, (by1 - yy - 40 * u) / max(1, len(items)))
         for j, item in enumerate(items):
             col = SEG_COLORS[j % len(SEG_COLORS)]
-            bx = bx0 + 50 * u
+            bx = lx0 + 50 * u
             b.stroke(w.rect(bx, yy + 10 * u, bx + 70 * u, yy + 80 * u), INK, 6 * u + 1)
             b.stroke(w.line([(bx + 12 * u, yy + 45 * u), (bx + 32 * u, yy + 70 * u), (bx + 85 * u, yy - 5 * u)], amp=1.5), col, 9 * u + 1)
             f_size = 68 * u
             probe = ImageDraw.Draw(Image.new("L", (1, 1)))
             tw2 = probe.textlength(item, font=kfont(f_size))
-            maxw2 = bw - 200 * u
+            maxw2 = lw - 200 * u
             b.text(item, bx + 120 * u + min(tw2, maxw2) / 2 + 6, yy, f_size, INK, maxw2)
             yy += step
 

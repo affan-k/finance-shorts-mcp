@@ -1,0 +1,607 @@
+{
+ "style": "sketch",
+ "format": "landscape",
+ "tag": "10 MONEY HABITS",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "music_style": "calm",
+ "music_volume": 0.06,
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "Ten small habits could be quietly costing you more than one point six crore rupees. And the scary part? Most of us do at least five of them, every single month.",
+   "type": "headline",
+   "lines": [
+    "10 small habits",
+    "₹1.6 crore",
+    "quietly gone"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "None of these habits feel expensive. That's exactly why they're dangerous. A hundred rupees here, five hundred there. It never feels like a big decision.",
+   "type": "headline",
+   "lines": [
+    "They never feel",
+    "expensive"
+   ],
+   "highlight": 1,
+   "icon": "coin"
+  },
+  {
+   "say": "In this video, we'll go through all ten, one by one. For each one, you'll see what it really costs, and one simple fix. And stay till the end, because when we add all ten together, the final number is honestly shocking.",
+   "type": "headline",
+   "lines": [
+    "10 habits",
+    "10 simple fixes"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "First, one quick rule. For every habit, we'll ask a simple question. What if that money was invested every month for twenty years instead, at an assumed ten percent a year? That's how we find the real cost.",
+   "type": "list",
+   "title": "The rule for every habit",
+   "items": [
+    "Monthly cost",
+    "Invested for 20 years",
+    "Assumed 10% a year"
+   ]
+  },
+  {
+   "say": "And remember, ten percent is just an example. Real returns can be lower, and they are never guaranteed. Okay. Let's start with the one almost everyone has.",
+   "type": "headline",
+   "lines": [
+    "10% is an example",
+    "not a promise"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Habit number 1. The daily hundred rupees.",
+   "type": "headline",
+   "lines": [
+    "Habit #1",
+    "The daily ₹100"
+   ],
+   "highlight": 1,
+   "icon": "coin"
+  },
+  {
+   "say": "Morning chai, an evening snack, a cold drink after lunch. Each one is twenty or thirty rupees. Nobody thinks twice. But together they easily cross a hundred rupees a day.",
+   "type": "list",
+   "title": "Just ₹100 a day",
+   "items": [
+    "Chai & snacks",
+    "Cold drinks",
+    "Biscuits & chips"
+   ]
+  },
+  {
+   "say": "A hundred rupees a day is about three thousand rupees every month.",
+   "type": "counter",
+   "label": "₹100 a day is about",
+   "value": 3000,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Invest that for twenty years, and it could grow to about twenty three lakh rupees.",
+   "type": "counter",
+   "label": "Habit #1, invested for 20 years",
+   "value": 2300000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix is not to quit chai. Life should be enjoyed. Just cut it in half. Carry a snack from home, and invest the fifteen hundred you save.",
+   "type": "headline",
+   "lines": [
+    "Don't quit chai",
+    "cut it in half"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 2. Ordering food when you could cook.",
+   "type": "headline",
+   "lines": [
+    "Habit #2",
+    "Food delivery"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "Delivery feels cheap, but look closely. There's a delivery fee, a platform fee, and menu prices are often higher on the app than in the restaurant. Say each order costs about one hundred fifty rupees more than cooking the same meal at home.",
+   "type": "list",
+   "title": "The hidden extra",
+   "items": [
+    "Delivery fee",
+    "Platform fee",
+    "Higher menu prices"
+   ]
+  },
+  {
+   "say": "Order just eight times a month, and that's twelve hundred rupees extra, every month.",
+   "type": "counter",
+   "label": "Extra on 8 orders a month",
+   "value": 1200,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about nine lakh rupees.",
+   "type": "counter",
+   "label": "Habit #2, invested for 20 years",
+   "value": 920000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: keep delivery as a weekend treat, and cook on weekdays. Even simple dal rice saves real money.",
+   "type": "headline",
+   "lines": [
+    "Delivery: weekends",
+    "Cook: weekdays"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 3. Subscriptions you forgot about.",
+   "type": "headline",
+   "lines": [
+    "Habit #3",
+    "Forgotten subscriptions"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "A streaming app you signed up for one show. A music app. A gym membership you stopped using in February. These apps are designed so you forget them, because the money leaves quietly.",
+   "type": "list",
+   "title": "Still paying for?",
+   "items": [
+    "Streaming apps",
+    "Music apps",
+    "That unused gym"
+   ]
+  },
+  {
+   "say": "Three of them at two hundred rupees each is six hundred rupees a month.",
+   "type": "counter",
+   "label": "3 apps at ₹200 each",
+   "value": 600,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's more than four and a half lakh rupees.",
+   "type": "counter",
+   "label": "Habit #3, invested for 20 years",
+   "value": 460000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: open your bank statement today. Cancel anything you didn't use last month. You can always join again later.",
+   "type": "headline",
+   "lines": [
+    "Check your statement",
+    "cancel the unused"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 4. Sale shopping.",
+   "type": "headline",
+   "lines": [
+    "Habit #4",
+    "Sale shopping"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "Seventy percent off. Flash sale. Only two left. These words are designed to make you act fast. But if you didn't need it, you didn't save seventy percent. You spent thirty percent on something you didn't need.",
+   "type": "list",
+   "title": "70% off",
+   "items": "is still spending"
+  },
+  {
+   "say": "Two thousand rupees a month on impulse buys adds up fast.",
+   "type": "counter",
+   "label": "Impulse buys a month",
+   "value": 2000,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about fifteen lakh rupees.",
+   "type": "counter",
+   "label": "Habit #4, invested for 20 years",
+   "value": 1530000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: the forty eight hour rule. Put it in the cart, and wait two days. If you still want it, buy it. Most times, you won't.",
+   "type": "headline",
+   "lines": [
+    "48-hour rule",
+    "then decide"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 5. A new phone every year.",
+   "type": "headline",
+   "lines": [
+    "Habit #5",
+    "New phone every year"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "A new model comes out, and suddenly your phone feels old. But it still works perfectly. Upgrading every year instead of every three years is one of the most expensive habits on this list.",
+   "type": "list",
+   "title": "Every year vs every 3",
+   "items": [
+    "₹60,000 phone",
+    "₹40,000 extra a year",
+    "Same apps, same calls"
+   ]
+  },
+  {
+   "say": "That extra forty thousand rupees a year is about three thousand three hundred rupees a month.",
+   "type": "counter",
+   "label": "Extra cost per month",
+   "value": 3300,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about twenty five lakh rupees.",
+   "type": "counter",
+   "label": "Habit #5, invested for 20 years",
+   "value": 2550000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: keep your phone for three years. A good phone easily lasts that long. Change the battery if you need to.",
+   "type": "headline",
+   "lines": [
+    "Keep your phone",
+    "3 years"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 6. No cost EMI on things you don't need.",
+   "type": "headline",
+   "lines": [
+    "Habit #6",
+    "\"No-cost\" EMI"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "No cost EMI sounds free. But it makes a fifty thousand rupee gadget feel like just two thousand rupees. So you buy things you would never pay for in one go. And there can be processing fees too.",
+   "type": "list",
+   "title": "\"No-cost\" EMI",
+   "items": "feels free"
+  },
+  {
+   "say": "Say fifteen hundred rupees a month always goes to EMIs for gadgets you didn't really need.",
+   "type": "counter",
+   "label": "EMIs on wants a month",
+   "value": 1500,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about eleven and a half lakh rupees.",
+   "type": "counter",
+   "label": "Habit #6, invested for 20 years",
+   "value": 1150000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: if you can't buy it in one go, you probably can't afford it yet. Save first, then buy.",
+   "type": "headline",
+   "lines": [
+    "Save first",
+    "then buy"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 7. Cabs for short trips.",
+   "type": "headline",
+   "lines": [
+    "Habit #7",
+    "Cabs for short trips"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "Running late? Book a cab. Hot outside? Book an auto on the app. For short trips where a metro, bus or a walk would work, each ride costs maybe eighty rupees more.",
+   "type": "list",
+   "title": "The easy ride",
+   "items": [
+    "Running late",
+    "Too hot",
+    "Just lazy"
+   ]
+  },
+  {
+   "say": "Twenty such trips a month is sixteen hundred rupees.",
+   "type": "counter",
+   "label": "20 short trips a month",
+   "value": 1600,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about twelve lakh rupees.",
+   "type": "counter",
+   "label": "Habit #7, invested for 20 years",
+   "value": 1220000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: leave ten minutes early, and take the metro or bus for short trips. It's also good exercise.",
+   "type": "headline",
+   "lines": [
+    "Leave 10 min early",
+    "take the metro"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 8. Keeping up with friends.",
+   "type": "headline",
+   "lines": [
+    "Habit #8",
+    "Keeping up with friends"
+   ],
+   "highlight": 1,
+   "icon": "person"
+  },
+  {
+   "say": "A friend's birthday at a fancy cafe. A weekend trip you couldn't really afford. Matching outfits for every function. Saying no feels awkward, so we say yes, again and again.",
+   "type": "list",
+   "title": "Hard to say no",
+   "items": [
+    "Fancy cafes",
+    "Weekend trips",
+    "New outfits"
+   ]
+  },
+  {
+   "say": "Two and a half thousand rupees a month spent just to fit in is very common.",
+   "type": "counter",
+   "label": "Spent to fit in a month",
+   "value": 2500,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about nineteen lakh rupees.",
+   "type": "counter",
+   "label": "Habit #8, invested for 20 years",
+   "value": 1910000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: suggest cheaper plans. A home dinner or a picnic is still fun. Real friends won't mind.",
+   "type": "headline",
+   "lines": [
+    "Suggest cheaper plans",
+    "real friends stay"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 9. Fees and fines you didn't need to pay.",
+   "type": "headline",
+   "lines": [
+    "Habit #9",
+    "Avoidable fees"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "Minimum balance charges. Late fees on a card bill. A late fee on the electricity bill. Each one is small, so we ignore it. But they come back every month.",
+   "type": "list",
+   "title": "Small fines",
+   "items": [
+    "Minimum balance",
+    "Late card fees",
+    "Late bill fees"
+   ]
+  },
+  {
+   "say": "Even three hundred rupees a month in avoidable fees adds up.",
+   "type": "counter",
+   "label": "Avoidable fees a month",
+   "value": 300,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's more than two lakh rupees, paid for nothing.",
+   "type": "counter",
+   "label": "Habit #9, invested for 20 years",
+   "value": 230000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: turn on auto pay for every bill, and keep the minimum balance. Free money, saved.",
+   "type": "headline",
+   "lines": [
+    "Turn on auto-pay",
+    "keep minimum balance"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Habit number 10. Renting more than you need.",
+   "type": "headline",
+   "lines": [
+    "Habit #10",
+    "Too much rent"
+   ],
+   "highlight": 1,
+   "icon": "house"
+  },
+  {
+   "say": "This is the biggest one. When salary goes up, the first thing many of us upgrade is the flat. A bigger room, a better building, a fancier area. Rent is paid every month for years.",
+   "type": "list",
+   "title": "Salary up",
+   "items": "rent up"
+  },
+  {
+   "say": "Paying just five thousand rupees more rent than you really need, every month.",
+   "type": "counter",
+   "label": "Extra rent a month",
+   "value": 5000,
+   "suffix": "every month",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, invested, that's about thirty eight lakh rupees. The most expensive habit of all.",
+   "type": "counter",
+   "label": "Habit #10, invested for 20 years",
+   "value": 3830000,
+   "suffix": "assumed 10% a year",
+   "icon": "chart"
+  },
+  {
+   "say": "The fix: keep rent to a comfortable share of your salary. A slightly smaller flat now can mean a much bigger future.",
+   "type": "headline",
+   "lines": [
+    "Rent smaller",
+    "build bigger"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Okay. Now the moment you waited for. Let's add up all ten habits.",
+   "type": "headline",
+   "lines": [
+    "The final",
+    "total"
+   ],
+   "highlight": 1,
+   "icon": "chart"
+  },
+  {
+   "say": "Together, these ten habits cost about twenty one thousand rupees every month.",
+   "type": "counter",
+   "label": "All 10 habits together",
+   "value": 21000,
+   "suffix": "every month",
+   "icon": "wallet"
+  },
+  {
+   "say": "Spent for twenty years, that's over fifty lakh rupees. Gone, with nothing to show for it.",
+   "type": "counter",
+   "label": "Spent in 20 years",
+   "value": 5050000,
+   "suffix": "gone",
+   "icon": "arrow_down"
+  },
+  {
+   "say": "But invested every month for twenty years, at an assumed ten percent, it could grow to about one point six crore rupees.",
+   "type": "counter",
+   "label": "Invested for 20 years",
+   "value": 16100000,
+   "suffix": "the real cost of small habits",
+   "icon": "chart"
+  },
+  {
+   "say": "That's the real cost of small habits. Not the hundred rupees today. The one point six crore you could have had tomorrow.",
+   "type": "headline",
+   "lines": [
+    "Not ₹100 today",
+    "₹1.6 crore tomorrow"
+   ],
+   "highlight": 1,
+   "icon": "arrow_up"
+  },
+  {
+   "say": "Now, don't panic. You don't need to fix all ten. Nobody does that. Trying to be perfect is the fastest way to give up.",
+   "type": "headline",
+   "lines": [
+    "Don't fix all 10",
+    "fix a few"
+   ],
+   "highlight": 0,
+   "icon": "bulb"
+  },
+  {
+   "say": "Here's a simple plan. This week, pick the two habits that hurt you the most. Fix just those two this month. And the day your salary comes, move the money you saved into investing first, before you can spend it.",
+   "type": "list",
+   "title": "Your 3-step plan",
+   "items": [
+    "Pick your 2 worst habits",
+    "Fix them this month",
+    "Invest the savings first"
+   ]
+  },
+  {
+   "say": "Even fixing two habits, worth about five thousand rupees a month, could make a life changing difference over time.",
+   "type": "headline",
+   "lines": [
+    "Fix just 2",
+    "change your future"
+   ],
+   "highlight": 1,
+   "icon": "piggy"
+  },
+  {
+   "say": "Remember, returns are never guaranteed, and markets go up and down. But your habits are fully in your control.",
+   "type": "headline",
+   "lines": [
+    "Returns: not guaranteed",
+    "Habits: your control"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "So tell me in the comments, which habit number is costing you the most? And if this video helped, subscribe to Paisa Simple, for money lessons, made simple.",
+   "type": "cta",
+   "lines": [
+    "Which habit number",
+    "is costing you most?"
+   ],
+   "button": "SUBSCRIBE"
+  }
+ ]
+}
