@@ -1,0 +1,39 @@
+{"style":"sketch","format":"landscape","tag":"5 SMALL HABITS","currency":"₹","voice":"am_michael","speed":1.05,"music_style":"upbeat","music_volume":0.07,
+ "credits":["Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"],
+ "scenes":[
+  {"say":"Five tiny daily habits could be quietly costing you over seventy lakh rupees. And most people do at least three of them.","type":"headline","lines":["5 tiny habits","₹70 lakh+","quietly gone"],"highlight":1,"icon":"warning"},
+  {"say":"Stay till the end, because when we add them all up, the final number is shocking.","type":"headline","lines":["Wait for","the final total"],"highlight":1,"icon":"chart"},
+  {"say":"One quick rule first. For every habit, we'll ask: what if that money was invested for twenty years instead, at an assumed ten percent a year?","type":"list","title":"The rule for every habit","items":["Monthly cost","Invested for 20 years","Assumed 10% a year"]},
+
+  {"say":"Habit number one. The daily hundred rupees.","type":"headline","lines":["Habit #1","The daily ₹100"],"highlight":1,"icon":"coin"},
+  {"say":"Chai, snacks, a cold drink. It feels like nothing. But it's about three thousand rupees every month.","type":"counter","label":"₹100 a day is about","value":3000,"suffix":"every month","icon":"calendar"},
+  {"say":"Invested for twenty years, that could become about twenty three lakh rupees.","type":"counter","label":"Habit #1, invested for 20 years","value":2300000,"suffix":"assumed 10% a year","icon":"chart"},
+  {"say":"The fix: you don't have to quit chai. Just cut it in half.","type":"headline","lines":["Don't quit chai","cut it in half"],"highlight":1,"icon":"piggy"},
+
+  {"say":"Habit number two. Ordering food when you could cook.","type":"headline","lines":["Habit #2","Food delivery"],"highlight":1,"icon":"phone"},
+  {"say":"Say each order costs about one hundred fifty rupees more than cooking the same meal at home, with delivery and platform fees and higher menu prices. Order eight times a month, and that's twelve hundred rupees extra.","type":"list","title":"The hidden extra","items":["Delivery fee","Platform fee","Higher menu prices"]},
+  {"say":"Over twenty years, invested, that's about nine lakh rupees.","type":"counter","label":"Habit #2, invested for 20 years","value":920000,"suffix":"from ₹1,200 a month","icon":"chart"},
+  {"say":"The fix: keep delivery for weekends, and cook on weekdays.","type":"headline","lines":["Delivery: weekends","Cook: weekdays"],"highlight":1,"icon":"house"},
+
+  {"say":"Habit number three. Subscriptions you forgot about.","type":"headline","lines":["Habit #3","Forgotten subscriptions"],"highlight":1,"icon":"document"},
+  {"say":"A streaming app, a music app, a gym you stopped going to. Three apps at two hundred rupees each is six hundred a month.","type":"list","title":"Still paying for?","items":["Streaming apps","Music apps","That unused gym"]},
+  {"say":"Over twenty years, invested, that's more than four and a half lakh rupees.","type":"counter","label":"Habit #3, invested for 20 years","value":460000,"suffix":"from ₹600 a month","icon":"chart"},
+  {"say":"The fix: open your bank statement today, and cancel anything you didn't use last month.","type":"headline","lines":["Check your statement","cancel the unused"],"highlight":1,"icon":"document"},
+
+  {"say":"Habit number four. Sale shopping.","type":"headline","lines":["Habit #4","Sale shopping"],"highlight":1,"icon":"wallet"},
+  {"say":"Seventy percent off feels like saving. But if you didn't need it, you didn't save anything. You spent. Two thousand rupees a month of impulse buys adds up fast.","type":"headline","lines":["70% off","is still spending"],"highlight":1,"icon":"warning"},
+  {"say":"Over twenty years, invested, that's about fifteen lakh rupees.","type":"counter","label":"Habit #4, invested for 20 years","value":1530000,"suffix":"from ₹2,000 a month","icon":"chart"},
+  {"say":"The fix: the forty eight hour rule. Leave it in the cart for two days. If you still want it, then buy it.","type":"headline","lines":["48-hour rule","then decide"],"highlight":0,"icon":"clock"},
+
+  {"say":"Habit number five. A new phone every year.","type":"headline","lines":["Habit #5","New phone every year"],"highlight":1,"icon":"phone"},
+  {"say":"Buy a sixty thousand rupee phone every year instead of every three years, and you spend about forty thousand rupees more each year. That's about three thousand three hundred a month.","type":"list","title":"Every year vs every 3 years","items":["₹60,000 phone","₹40,000 extra a year","≈ ₹3,300 a month"]},
+  {"say":"Over twenty years, invested, that's about twenty five lakh rupees. The most expensive habit on this list.","type":"counter","label":"Habit #5, invested for 20 years","value":2550000,"suffix":"the biggest one","icon":"arrow_up"},
+  {"say":"The fix: keep your phone for three years. A good phone lasts that long.","type":"headline","lines":["Keep your phone","3 years"],"highlight":1,"icon":"phone"},
+
+  {"say":"Now the total. All five habits together are about ten thousand rupees a month.","type":"counter","label":"All 5 habits together","value":10100,"suffix":"every month","icon":"wallet"},
+  {"say":"Spent for twenty years, that's over twenty four lakh rupees. Gone.","type":"counter","label":"Spent in 20 years","value":2430000,"suffix":"gone","icon":"arrow_down"},
+  {"say":"But invested, it could grow to about seventy eight lakh rupees. That's the real cost of small habits.","type":"counter","label":"Invested for 20 years","value":7760000,"suffix":"the real cost of small habits","icon":"chart"},
+  {"say":"Remember, returns are never guaranteed. Markets go up and down. But every rupee you don't waste is a rupee that can work for you.","type":"headline","lines":["Returns: not guaranteed","Habits: in your control"],"highlight":1,"icon":"bulb"},
+  {"say":"You don't have to fix all five. Pick just one this month, and invest what you save.","type":"headline","lines":["Fix just one","this month"],"highlight":0,"icon":"bulb"},
+  {"say":"Which habit is costing you the most? Tell me in the comments. And subscribe to Paisa Simple, for money lessons, made simple.","type":"cta","lines":["Which habit is","costing you most?"],"button":"SUBSCRIBE"}
+ ]}
