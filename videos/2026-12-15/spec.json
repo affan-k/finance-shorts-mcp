@@ -1,0 +1,105 @@
+{
+ "style": "sketch",
+ "tag": "MOTOR INSURANCE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "Buying car or bike insurance? From today, your policy comes in four parts.",
+   "type": "headline",
+   "lines": [
+    "Car or bike",
+    "insurance?",
+    "Now 4 parts"
+   ],
+   "highlight": 2,
+   "icon": "warning"
+  },
+  {
+   "say": "It's a new IRDAI rule from December fifteenth. Stay till the end for the one box many riders miss.",
+   "type": "headline",
+   "lines": [
+    "New IRDAI rule",
+    "from 15 Dec 2026"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "Part one, third party liability. Part two, liability to your passengers or pillion rider.",
+   "type": "list",
+   "title": "The 4 parts",
+   "items": [
+    "1. Third party",
+    "2. Passengers / pillion"
+   ],
+   "icon": "document"
+  },
+  {
+   "say": "Part three, personal accident cover. Part four, damage to your own vehicle.",
+   "type": "list",
+   "title": "The 4 parts",
+   "items": [
+    "3. Personal accident",
+    "4. Own damage"
+   ],
+   "icon": "document"
+  },
+  {
+   "say": "Third party cover is compulsory by law. So is owner accident cover, with some exceptions.",
+   "type": "headline",
+   "lines": [
+    "Must have:",
+    "Third party",
+    "+ owner PA cover"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "The rest is your choice. You tick it on a customer option form, and every policy needs one.",
+   "type": "headline",
+   "lines": [
+    "Tick your covers",
+    "on the option form"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "The premium for each part is shown separately, so you see exactly what you pay for.",
+   "type": "headline",
+   "lines": [
+    "Premium shown",
+    "part by part"
+   ],
+   "highlight": 1,
+   "icon": "coin"
+  },
+  {
+   "say": "Now, that box. Part two, cover for passengers or a pillion rider, is optional. Skip it, and that liability isn't covered.",
+   "type": "headline",
+   "lines": [
+    "Pillion rider?",
+    "Check Part 2"
+   ],
+   "highlight": 1,
+   "icon": "person"
+  },
+  {
+   "say": "Already insured? Add it mid-term from the same insurer. Follow Paisa Simple for money news, made simple.",
+   "type": "cta",
+   "lines": [
+    "Read the form",
+    "before you sign"
+   ],
+   "button": "FOLLOW"
+  }
+ ]
+}
