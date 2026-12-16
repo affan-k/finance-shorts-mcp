@@ -1,0 +1,110 @@
+{
+ "title": "Bank Forcing Insurance With Your Loan? New RBI Rule From Jan 1",
+ "tag": "NEW RBI RULE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [],
+ "scenes": [
+  {
+   "say": "Your bank made you buy insurance just to get a loan? From January first, that's not allowed.",
+   "type": "headline",
+   "lines": [
+    "Forced to buy",
+    "insurance",
+    "with your loan?"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "It's a new RBI rule. Stay till the end for the part that gets your money back.",
+   "type": "headline",
+   "lines": [
+    "New RBI rule",
+    "Jan 1, 2027"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "Banks can't force you to buy insurance or an investment to get a loan.",
+   "type": "headline",
+   "lines": [
+    "No more",
+    "forced bundling"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "If your loan needs cover, you can buy it from any company you choose.",
+   "type": "headline",
+   "lines": [
+    "Need cover?",
+    "Buy it from",
+    "ANY company"
+   ],
+   "highlight": 2,
+   "icon": "house"
+  },
+  {
+   "say": "And nothing can be paid from your loan without your clear yes.",
+   "type": "headline",
+   "lines": [
+    "Not from your loan",
+    "without your YES"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Bank apps can't use trick designs either.",
+   "type": "headline",
+   "lines": [
+    "No trick designs",
+    "in bank apps"
+   ],
+   "highlight": 0,
+   "icon": "phone"
+  },
+  {
+   "say": "Now the money part. If a product was mis-sold to you, the bank must refund the full amount, plus compensation as per its policy.",
+   "type": "headline",
+   "lines": [
+    "Mis-sold?",
+    "FULL refund",
+    "+ compensation"
+   ],
+   "highlight": 1,
+   "icon": "coin"
+  },
+  {
+   "say": "Pushed into a forty thousand rupee policy? All forty thousand comes back.",
+   "type": "counter",
+   "label": "Example refund",
+   "value": 40000,
+   "suffix": "if mis-selling is proven"
+  },
+  {
+   "say": "So read every form, and say no to add-ons you don't want.",
+   "type": "list",
+   "title": "What you can do",
+   "items": [
+    "Read every form",
+    "Say no to add-ons"
+   ]
+  },
+  {
+   "say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money news, simple"
+   ]
+  }
+ ]
+}
