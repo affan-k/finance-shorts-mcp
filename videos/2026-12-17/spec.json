@@ -1,0 +1,114 @@
+{
+ "title": "No SMS for UPI Payments Under ₹500? Bank Rule Change From Jan 2027",
+ "tag": "SMS ALERT CHANGE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "Paid two hundred rupees on UPI, and no SMS? From January, that's normal.",
+   "type": "headline",
+   "lines": [
+    "No SMS",
+    "for small payments?"
+   ],
+   "highlight": 0,
+   "icon": "phone"
+  },
+  {
+   "say": "Big banks are stopping SMS alerts for payments up to five hundred rupees.",
+   "type": "headline",
+   "lines": [
+    "SMS alerts",
+    "stop at ₹500"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "Stay till the end for the one setting that keeps you safe.",
+   "type": "headline",
+   "lines": [
+    "1 setting",
+    "keeps you safe"
+   ],
+   "highlight": 0,
+   "icon": "bulb"
+  },
+  {
+   "say": "H D F C Bank, for UPI, from January first.",
+   "type": "headline",
+   "lines": [
+    "HDFC Bank",
+    "UPI up to ₹500",
+    "from Jan 1"
+   ],
+   "highlight": 2,
+   "icon": "calendar"
+  },
+  {
+   "say": "I C I C I Bank, for all online payments, from January seventh.",
+   "type": "headline",
+   "lines": [
+    "ICICI Bank",
+    "up to ₹500",
+    "from Jan 7"
+   ],
+   "highlight": 2,
+   "icon": "calendar"
+  },
+  {
+   "say": "R B I rules make SMS compulsory only above five hundred. Below that, banks can choose.",
+   "type": "headline",
+   "lines": [
+    "RBI rule",
+    "SMS must above ₹500",
+    "below: bank's choice"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "The risk? Ten payments of four ninety nine. Almost five thousand gone, with no SMS.",
+   "type": "counter",
+   "label": "10 × ₹499",
+   "value": 4990,
+   "suffix": "and no SMS",
+   "icon": "warning"
+  },
+  {
+   "say": "The fix: update your email I D, because email alerts continue for every amount. And turn on app alerts.",
+   "type": "list",
+   "title": "The fix",
+   "items": [
+    "Update email ID",
+    "Turn on app alerts",
+    "Check statement weekly"
+   ]
+  },
+  {
+   "say": "Payment you didn't make? Tell your bank and call one nine three zero, fast.",
+   "type": "headline",
+   "lines": [
+    "Unknown debit?",
+    "Call 1930"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "Follow Paisa Simple for money rules made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money rules, simple"
+   ]
+  }
+ ]
+}
