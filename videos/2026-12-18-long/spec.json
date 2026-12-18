@@ -1,0 +1,501 @@
+{
+ "style": "sketch",
+ "format": "landscape",
+ "tag": "CREDIT SCORE",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "music_style": "calm",
+ "music_volume": 0.06,
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "One three digit number could cost you three and a half lakh rupees. And most people in India have never even checked theirs.",
+   "type": "headline",
+   "lines": [
+    "One 3-digit number",
+    "₹3.5 lakh"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "It's your credit score. Some people call it the CIBIL score. And it quietly decides whether a bank says yes to your loan, and how much interest you pay.",
+   "type": "headline",
+   "lines": [
+    "Your credit score",
+    "CIBIL score"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "In this video, you'll learn what it is, how it's calculated, and seven simple ways to raise it. And stay for tip number five, because it's something many people do thinking it helps, but it can actually hurt.",
+   "type": "headline",
+   "lines": [
+    "7 ways to raise it",
+    "+ 1 common mistake"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "So, what is a credit score? It's a number between three hundred and nine hundred.",
+   "type": "headline",
+   "lines": [
+    "Credit score",
+    "300 to 900"
+   ],
+   "highlight": 1,
+   "icon": "chart"
+  },
+  {
+   "say": "It's like a report card for how you handle loans and credit cards. Every bank and lender sends your loan and card details to credit bureaus, like CIBIL. They use it to give you a score.",
+   "type": "headline",
+   "lines": [
+    "A report card",
+    "for your borrowing"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "The higher the score, the more a bank trusts you. Many lenders look for a score of around seven fifty or above. A low score can mean a rejected loan, or a higher interest rate.",
+   "type": "list",
+   "title": "What your score decides",
+   "items": [
+    "Loan: yes or no",
+    "Your interest rate",
+    "Credit card limits"
+   ]
+  },
+  {
+   "say": "Now, why does this matter so much? Let's take an example.",
+   "type": "headline",
+   "lines": [
+    "Why it",
+    "matters"
+   ],
+   "highlight": 1,
+   "icon": "house"
+  },
+  {
+   "say": "Two friends each take a thirty lakh rupee home loan for twenty years. Riya has a strong score and gets eight and a half percent. Aman has a weaker score and gets nine point two five percent. Just an example.",
+   "type": "list",
+   "title": "Same ₹30 lakh loan, 20 years",
+   "items": [
+    "Riya: 8.5% (strong score)",
+    "Aman: 9.25% (weaker score)",
+    "Rates are just examples"
+   ]
+  },
+  {
+   "say": "Riya's EMI is about twenty six thousand rupees a month. Aman pays about fourteen hundred rupees more, every single month.",
+   "type": "counter",
+   "label": "Aman pays extra every month",
+   "value": 1440,
+   "suffix": "for 20 years",
+   "icon": "calendar"
+  },
+  {
+   "say": "Over twenty years, Aman pays about three and a half lakh rupees more in interest. For the same house. Just because of a number.",
+   "type": "counter",
+   "label": "Extra interest Aman pays",
+   "value": 346000,
+   "suffix": "same loan, same house",
+   "icon": "arrow_up"
+  },
+  {
+   "say": "Before we go further, here's how to check your score for free. It takes about two minutes.",
+   "type": "headline",
+   "lines": [
+    "Check your score",
+    "free, in 2 minutes"
+   ],
+   "highlight": 0,
+   "icon": "phone"
+  },
+  {
+   "say": "Go to the official website of a credit bureau, like CIBIL. Choose the free score option. Enter your PAN and mobile number, and verify with an OTP. That's it. Many banking and payment apps also show your score for free.",
+   "type": "list",
+   "title": "How to check",
+   "items": [
+    "Open a credit bureau's site",
+    "Enter PAN and mobile",
+    "Verify with OTP"
+   ]
+  },
+  {
+   "say": "Write your score down today. In six months, check again. That's how you'll know if these tips are working.",
+   "type": "headline",
+   "lines": [
+    "Write it down",
+    "check in 6 months"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "So how is this number calculated? It mainly looks at four things.",
+   "type": "headline",
+   "lines": [
+    "How it's",
+    "calculated"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "First, your payment history. Do you pay your EMIs and card bills on time? This matters the most. Second, how much of your credit you use. Third, the mix and age of your credit. And fourth, how often you apply for new loans.",
+   "type": "list",
+   "title": "The 4 big factors",
+   "items": [
+    "Payment history (most important)",
+    "How much credit you use",
+    "Credit mix and age",
+    "New loan applications"
+   ]
+  },
+  {
+   "say": "Different bureaus give these slightly different weights. But payment history is always at the top.",
+   "type": "headline",
+   "lines": [
+    "Payment history",
+    "always #1"
+   ],
+   "highlight": 1,
+   "icon": "chart"
+  },
+  {
+   "say": "Now, seven simple ways to raise your score. Tip number one. Never miss a payment.",
+   "type": "headline",
+   "lines": [
+    "Tip #1",
+    "Never miss a payment"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "Even one payment that's thirty days late can drop your score by around eighty to a hundred points. And it can stay on your report for years.",
+   "type": "headline",
+   "lines": [
+    "30 days late",
+    "−80 to 100 points"
+   ],
+   "highlight": 1,
+   "icon": "arrow_down"
+  },
+  {
+   "say": "The fix: turn on auto pay for every EMI and card bill. At least the minimum amount. That way, you never miss a date, even when you forget.",
+   "type": "headline",
+   "lines": [
+    "Turn on",
+    "auto-pay"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "Tip number two. Use less than thirty percent of your credit limit.",
+   "type": "headline",
+   "lines": [
+    "Tip #2",
+    "Use under 30%"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "If your card limit is one lakh rupees, try to keep your spending under thirty thousand. Using most of your limit tells banks you depend too much on credit.",
+   "type": "counter",
+   "label": "Card limit ₹1 lakh → spend under",
+   "value": 30000,
+   "suffix": "keep usage below 30%",
+   "icon": "wallet"
+  },
+  {
+   "say": "The fix: if you spend more, split it across two cards, or ask your bank for a higher limit. But only if you won't spend more because of it.",
+   "type": "headline",
+   "lines": [
+    "Spread it out",
+    "or raise the limit"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Tip number three. Pay before the statement date, not just the due date.",
+   "type": "headline",
+   "lines": [
+    "Tip #3",
+    "Pay before the statement"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "Here's a trick most people don't know. The amount often reported is the balance on your statement. So if you pay most of it before the statement is made, your card looks less used, even if you spend the same.",
+   "type": "headline",
+   "lines": [
+    "Lower statement",
+    "lower usage"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Tip number four. Don't apply for many loans or cards at once.",
+   "type": "headline",
+   "lines": [
+    "Tip #4",
+    "Don't apply too much"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "Every time you apply, the lender checks your report. This is called a hard enquiry. Many enquiries in a short time make you look desperate for money, and can pull your score down.",
+   "type": "list",
+   "title": "Watch out for",
+   "items": [
+    "Many loan apps at once",
+    "Lots of card offers",
+    "\"Pre-approved\" clicks"
+   ]
+  },
+  {
+   "say": "The fix: apply only when you really need it, and space out your applications by a few months.",
+   "type": "headline",
+   "lines": [
+    "Apply less",
+    "space it out"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "Tip number five. And this is the one many people get wrong. Don't close your oldest credit card.",
+   "type": "headline",
+   "lines": [
+    "Tip #5",
+    "Don't close your oldest card"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "People think closing cards looks responsible. But your oldest card shows a long history. Close it, and your credit age can drop. You also lose its limit, so your usage percentage goes up. Two hits at once.",
+   "type": "headline",
+   "lines": [
+    "Close old card",
+    "2 hits to your score"
+   ],
+   "highlight": 1,
+   "icon": "arrow_down"
+  },
+  {
+   "say": "The fix: keep it open. Use it for one small payment every few months, and pay it off in full. Of course, if it has a high yearly fee you can't justify, that's a different decision.",
+   "type": "headline",
+   "lines": [
+    "Keep it open",
+    "use it lightly"
+   ],
+   "highlight": 1,
+   "icon": "wallet"
+  },
+  {
+   "say": "Tip number six. Check your report for mistakes.",
+   "type": "headline",
+   "lines": [
+    "Tip #6",
+    "Check for mistakes"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Reports can have errors. A loan you already closed, still showing open. A loan that isn't even yours. A wrong late payment. Mistakes like these can pull your score down by fifty to a hundred points.",
+   "type": "list",
+   "title": "Common mistakes",
+   "items": [
+    "Closed loan still open",
+    "A loan that isn't yours",
+    "Wrong late payment"
+   ]
+  },
+  {
+   "say": "The fix: check your full credit report at least once a year. You can get a free report once a year from each credit bureau. If you find an error, raise a dispute on the bureau's website.",
+   "type": "headline",
+   "lines": [
+    "Check once a year",
+    "dispute errors"
+   ],
+   "highlight": 1,
+   "icon": "bulb"
+  },
+  {
+   "say": "Tip number seven. If you have no credit history, start small.",
+   "type": "headline",
+   "lines": [
+    "Tip #7",
+    "No history? Start small"
+   ],
+   "highlight": 1,
+   "icon": "piggy"
+  },
+  {
+   "say": "No loans and no cards doesn't mean a great score. It often means no score at all. And banks don't like lending to someone they know nothing about.",
+   "type": "headline",
+   "lines": [
+    "No history",
+    "≠ good score"
+   ],
+   "highlight": 1,
+   "icon": "person"
+  },
+  {
+   "say": "The fix: many banks offer a secured credit card against a fixed deposit. Use it a little every month, pay it in full, and you start building a history safely.",
+   "type": "headline",
+   "lines": [
+    "Secured card",
+    "against an FD"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "Quick myth buster. Checking your own score does not reduce it. That's a soft check. Only lenders' checks, when you apply, count as hard enquiries.",
+   "type": "headline",
+   "lines": [
+    "Checking your own score",
+    "doesn't hurt"
+   ],
+   "highlight": 0,
+   "icon": "bulb"
+  },
+  {
+   "say": "And here are a few things that surprise people, because they do not affect your score at all. Your salary. Your savings account balance. Using your debit card. Or how much you have in fixed deposits. The score only looks at how you handle borrowed money.",
+   "type": "list",
+   "title": "These don't affect it",
+   "items": [
+    "Your salary",
+    "Savings balance",
+    "Debit card use",
+    "Your FDs"
+   ]
+  },
+  {
+   "say": "So someone earning fifty thousand a month can have a better score than someone earning five lakh. It's about habits, not income.",
+   "type": "headline",
+   "lines": [
+    "Habits",
+    "beat income"
+   ],
+   "highlight": 0,
+   "icon": "bulb"
+  },
+  {
+   "say": "And how fast does it change? Since January twenty twenty five, lenders report data to bureaus every fifteen days. So good habits start showing up in weeks, not years.",
+   "type": "headline",
+   "lines": [
+    "Lenders report",
+    "every 15 days"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "But be patient with big damage. A serious default can take many months of good behaviour to fix. Consistency wins.",
+   "type": "headline",
+   "lines": [
+    "Big damage",
+    "needs time"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "Now, let's go back to Aman, with the weaker score. What should he do?",
+   "type": "headline",
+   "lines": [
+    "Aman's",
+    "6-month plan"
+   ],
+   "highlight": 1,
+   "icon": "person"
+  },
+  {
+   "say": "Month one: check his full report and fix any errors. Turn on auto pay for every bill. Month two onwards: keep card usage under thirty percent, and pay before the statement date.",
+   "type": "list",
+   "title": "Months 1 and 2",
+   "items": [
+    "Check report, fix errors",
+    "Turn on auto-pay",
+    "Keep usage under 30%"
+   ]
+  },
+  {
+   "say": "For the next few months, no new loan or card applications. Keep his oldest card open. And just stay consistent, payment after payment.",
+   "type": "list",
+   "title": "Months 3 to 6",
+   "items": [
+    "No new applications",
+    "Keep the oldest card",
+    "Stay consistent"
+   ]
+  },
+  {
+   "say": "Then, when his score improves, he can ask his bank for a lower rate, or compare offers from other lenders. Even a small cut in the rate can save lakhs on a big loan.",
+   "type": "headline",
+   "lines": [
+    "Better score",
+    "ask for a lower rate"
+   ],
+   "highlight": 1,
+   "icon": "arrow_down"
+  },
+  {
+   "say": "Quick recap. One, never miss a payment. Two, use under thirty percent. Three, pay before the statement date. Four, don't apply for many loans at once.",
+   "type": "list",
+   "title": "Recap",
+   "items": [
+    "Never miss a payment",
+    "Use under 30%",
+    "Pay before statement date",
+    "Don't apply too much"
+   ]
+  },
+  {
+   "say": "Five, don't close your oldest card. Six, check your report for mistakes. Seven, if you're new, start small with a secured card.",
+   "type": "list",
+   "title": "Recap continued",
+   "items": [
+    "Keep your oldest card",
+    "Check for mistakes",
+    "Start small if new"
+   ]
+  },
+  {
+   "say": "Remember: this is general education. Every bank has its own rules, and your situation is unique.",
+   "type": "headline",
+   "lines": [
+    "General education",
+    "not advice"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "So, what's your credit score right now? Tell me in the comments, and subscribe to Paisa Simple, for money lessons, made simple.",
+   "type": "cta",
+   "lines": [
+    "What's your",
+    "credit score?"
+   ],
+   "button": "SUBSCRIBE"
+  }
+ ]
+}
