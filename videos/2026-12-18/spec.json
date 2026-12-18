@@ -1,0 +1,24 @@
+{
+ "title": "How Much Emergency Fund Do You Need? The 6-Month Rule",
+ "tag": "EMERGENCY FUND",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Lost your job tomorrow? How many months could you pay your bills?", "type": "headline", "lines": ["Job gone", "tomorrow?"], "highlight": 1, "icon": "warning"},
+  {"say": "One survey found three in four Indians have no emergency fund at all.", "type": "headline", "lines": ["3 in 4 Indians", "no emergency fund"], "highlight": 1, "icon": "person"},
+  {"say": "Stay till the end, I'll show you exactly where to keep this money.", "type": "headline", "lines": ["Where to keep it?", "wait for it"], "highlight": 0, "icon": "bulb"},
+  {"say": "The rule: save six months of your essential expenses. Rent, food, E M I s and bills.", "type": "headline", "lines": ["6 months", "of essentials"], "highlight": 0, "icon": "calendar"},
+  {"say": "Spend thirty thousand a month on essentials? Your target is one point eight lakh rupees.", "type": "counter", "label": "₹30,000 × 6", "value": 180000, "suffix": "your target", "icon": "wallet"},
+  {"say": "Single income, or a shaky job? Aim for nine to twelve months.", "type": "headline", "lines": ["Single income?", "9 to 12 months"], "highlight": 1, "icon": "house"},
+  {"say": "Feels too big? Put aside five thousand from every salary. In a year, that's sixty thousand.", "type": "growth", "monthly": 5000, "months": 12, "tagline": "₹5,000 a month"},
+  {"say": "Now, where to keep it. A savings account or a sweep-in F D. Easy to reach, and never in stocks.", "type": "list", "title": "Keep it here", "items": ["Savings account", "Sweep-in FD", "Instant access"]},
+  {"say": "Follow Paisa Simple for money made simple.", "type": "cta", "lines": ["Follow for", "money, made simple"]}
+ ]
+}
