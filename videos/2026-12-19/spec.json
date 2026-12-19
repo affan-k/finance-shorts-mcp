@@ -1,0 +1,102 @@
+{
+ "title": "Network Down for a Day? New TRAI Rule Gives You Extra Validity",
+ "tag": "TRAI NEW RULE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "No mobile network for a whole day? From January, your telecom company may owe you.",
+   "type": "headline",
+   "lines": [
+    "No network",
+    "all day?"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "A new TRAI rule starts on January first, twenty twenty seven. Stay till the end for the one thing you must do.",
+   "type": "headline",
+   "lines": [
+    "New TRAI rule",
+    "Jan 1, 2027"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "If a major outage lasts over twenty four hours, Jio, Airtel, Vi and BSNL must compensate you.",
+   "type": "headline",
+   "lines": [
+    "Outage over",
+    "24 hours",
+    "= compensation"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "On prepaid, your plan validity is extended by the days you lost.",
+   "type": "headline",
+   "lines": [
+    "Prepaid",
+    "+ extra days"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "And more than twelve hours down in a day counts as a full day.",
+   "type": "headline",
+   "lines": [
+    "12+ hours down",
+    "= 1 full day"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "On postpaid, you get a cut in your next bill. A six hundred rupee plan, three days down? About sixty rupees back.",
+   "type": "counter",
+   "label": "₹600 bill, 3 days",
+   "value": 60,
+   "suffix": "off your next bill",
+   "icon": "document"
+  },
+  {
+   "say": "And more outages now count as major. Even if just ten percent of network cells in your circle go down.",
+   "type": "headline",
+   "lines": [
+    "10% of cells down?",
+    "now a major outage"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "So here's the one thing. Note the date and time of every outage, then check your validity or bill. Missing? Complain to your operator.",
+   "type": "list",
+   "title": "Do this",
+   "items": [
+    "Note outage date & time",
+    "Check validity or bill",
+    "Missing? Complain"
+   ]
+  },
+  {
+   "say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money news, simple"
+   ]
+  }
+ ]
+}
