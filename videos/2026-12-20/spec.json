@@ -1,0 +1,33 @@
+{
+ "title": "Bank Ignoring Your Complaint? RBI's New 30-Day Plan",
+ "tag": "RBI DRAFT RULES",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Bank ignoring your complaint for weeks? RBI wants to fix that.",
+   "type": "headline", "lines": ["Bank ignoring", "your complaint?"], "highlight": 1, "icon": "bank"},
+  {"say": "On December eleventh, RBI proposed new draft rules for banks and NBFCs. Stay till the end for what you can do today.",
+   "type": "headline", "lines": ["RBI draft rules", "Dec 11, 2026"], "highlight": 0, "icon": "document"},
+  {"say": "Every complaint would get a unique reference number. Online complaints, acknowledged instantly.",
+   "type": "headline", "lines": ["Every complaint", "gets a number"], "highlight": 1, "icon": "document"},
+  {"say": "And banks could no longer label your complaint as just a query or a service request.",
+   "type": "headline", "lines": ["Complaint", "is NOT a query"], "highlight": 1, "icon": "warning"},
+  {"say": "If no other timeline applies, it must be resolved within thirty days.",
+   "type": "headline", "lines": ["Resolved within", "30 days"], "highlight": 1, "icon": "calendar"},
+  {"say": "Branches would also hold a monthly grievance day. Meet senior staff, no appointment needed.",
+   "type": "headline", "lines": ["Monthly", "grievance day"], "highlight": 1, "icon": "person"},
+  {"say": "But it's still a draft. RBI is taking public comments until January first.",
+   "type": "headline", "lines": ["Still a draft", "comments till Jan 1"], "highlight": 0, "icon": "clock"},
+  {"say": "So here's what works today. No reply in thirty days, or unhappy with it? Complain free to the RBI Ombudsman at c m s dot r b i dot org dot in, or call one four four four eight.",
+   "type": "list", "title": "Do this today", "items": ["No reply in 30 days?", "cms.rbi.org.in (free)", "Call 14448"], "icon": "phone"},
+  {"say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta", "lines": ["Follow for", "money news, simple"]}
+ ]
+}
