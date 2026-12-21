@@ -433,7 +433,7 @@ def render_scene(spec, idx, dur, out):
     n = max(1, int(round(dur * FPS)))
     fw, fh = frame_size(spec)
     land = spec.get("format") == "landscape"
-    if spec.get("style") in ("sketch", "3d"):
+    if spec.get("style") in ("sketch", "3d", "mix"):
         tmp = out[:-4] + ".part.mp4"
         enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                                 "-s", f"{fw}x{fh}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "20",
@@ -441,6 +441,9 @@ def render_scene(spec, idx, dur, out):
         if spec.get("style") == "3d":
             import threed
             gen = threed.frames(spec, idx, dur, n)
+        elif spec.get("style") == "mix":
+            import mix
+            gen = mix.frames(spec, idx, dur, n)
         else:
             gen = sketch_frames(spec, idx, dur, n)
         for img in gen:
