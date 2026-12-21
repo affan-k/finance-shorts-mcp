@@ -1,0 +1,104 @@
+{
+ "title": "Recovery Agent Calling at 10 PM? New RBI Rules From Jan 1",
+ "tag": "RBI RECOVERY RULES",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "Recovery agent calling you at ten at night? From January first, that breaks the rules.",
+   "type": "headline",
+   "lines": [
+    "Recovery agent",
+    "calling at 10 PM?"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "RBI's new loan recovery rules for banks start on January first, twenty twenty seven.",
+   "type": "headline",
+   "lines": [
+    "New RBI rules",
+    "from Jan 1, 2027"
+   ],
+   "highlight": 1,
+   "icon": "bank"
+  },
+  {
+   "say": "And stay till the end, there's one rule about your phone that most people miss.",
+   "type": "headline",
+   "lines": [
+    "1 rule",
+    "about your phone"
+   ],
+   "highlight": 1,
+   "icon": "phone"
+  },
+  {
+   "say": "Agents can call or visit you only between eight in the morning and seven in the evening.",
+   "type": "headline",
+   "lines": [
+    "Calls & visits only",
+    "8 AM to 7 PM"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "No abuse, no threats, no anonymous calls, and no harassing your family or friends.",
+   "type": "headline",
+   "lines": [
+    "No threats",
+    "No anonymous calls",
+    "No harassing family"
+   ],
+   "highlight": 0,
+   "icon": "warning"
+  },
+  {
+   "say": "Agent calls must be recorded. And the bank must share the agency's details a day before the first visit.",
+   "type": "headline",
+   "lines": [
+    "Calls recorded",
+    "1 day notice",
+    "before a visit"
+   ],
+   "highlight": 0,
+   "icon": "document"
+  },
+  {
+   "say": "Now the phone rule. If a bank locks a phone it financed, it must unlock it within an hour of you paying, or pay you two hundred fifty rupees an hour.",
+   "type": "counter",
+   "label": "Late unlock?",
+   "value": 250,
+   "suffix": "per hour, paid to you",
+   "icon": "phone"
+  },
+  {
+   "say": "Your dues still stand. But if an agent crosses the line, complain to your bank's grievance officer.",
+   "type": "headline",
+   "lines": [
+    "Harassed?",
+    "Complain to",
+    "the bank"
+   ],
+   "highlight": 2,
+   "icon": "bank"
+  },
+  {
+   "say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money news, simple"
+   ]
+  }
+ ]
+}
