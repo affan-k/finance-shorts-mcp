@@ -1,0 +1,33 @@
+{
+ "title": "New Cash Penalty From Jan 1? No. But This ₹2 Lakh Rule Is Real",
+ "tag": "CASH LIMIT RULE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Heard there's a new penalty on cash from January first?", "type": "headline",
+   "lines": ["New cash penalty", "from Jan 1?"], "highlight": 1, "icon": "warning"},
+  {"say": "No such rule has been notified. But one old cash rule can cost you the full amount.", "type": "headline",
+   "lines": ["Not true.", "But 1 old rule", "is real"], "highlight": 2, "icon": "document"},
+  {"say": "And stay till the end, because even a wedding gift can break it.", "type": "headline",
+   "lines": ["Even a", "wedding gift", "can break it"], "highlight": 1, "icon": "person"},
+  {"say": "You cannot receive two lakh rupees or more in cash from one person in a single day.", "type": "headline",
+   "lines": ["₹2 lakh+ in cash", "from 1 person", "in 1 day"], "highlight": 0, "icon": "wallet"},
+  {"say": "Break it, and the penalty is one hundred percent of the cash. And the person who receives it pays.", "type": "counter",
+   "label": "Penalty on ₹2 lakh", "value": 200000, "suffix": "paid by the receiver", "icon": "warning"},
+  {"say": "Splitting it won't help. The limit also covers one deal or one event, even across many days.", "type": "headline",
+   "lines": ["Split it?", "1 deal or 1 event", "still counts"], "highlight": 1, "icon": "calendar"},
+  {"say": "Loans too. Taking or repaying a loan of twenty thousand rupees or more in cash can also mean a one hundred percent penalty.", "type": "headline",
+   "lines": ["Cash loan", "₹20,000+", "100% penalty"], "highlight": 2, "icon": "bank"},
+  {"say": "Now the wedding. If one relative hands you two lakh rupees in cash for your wedding, that's one person and one event. Ask for a bank transfer instead.", "type": "headline",
+   "lines": ["Wedding gift?", "₹2 lakh cash = risk", "Use bank transfer"], "highlight": 2, "icon": "phone"},
+  {"say": "Follow Paisa Simple, for money news made simple.", "type": "cta",
+   "lines": ["Follow for", "money news, simple"]}
+ ]
+}
