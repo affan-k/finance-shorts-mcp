@@ -1,0 +1,115 @@
+{
+ "title": "That 50% Off Sale Might Be Fake. New Rule From Jan 1",
+ "tag": "FAKE DISCOUNTS",
+ "currency": "₹",
+ "channel": "",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {
+   "say": "That fifty percent off sale? It might not be a real discount.",
+   "type": "headline",
+   "lines": [
+    "50% OFF?",
+    "Real or fake?"
+   ],
+   "highlight": 1,
+   "icon": "warning"
+  },
+  {
+   "say": "From January first, shopping apps in India must show the price history behind every discount.",
+   "type": "headline",
+   "lines": [
+    "From Jan 1",
+    "apps must show",
+    "the real price"
+   ],
+   "highlight": 2,
+   "icon": "phone"
+  },
+  {
+   "say": "And stay till the end, for a ten second check before you buy.",
+   "type": "headline",
+   "lines": [
+    "Stay till the end:",
+    "a 10-second check"
+   ],
+   "highlight": 1,
+   "icon": "clock"
+  },
+  {
+   "say": "Here's a fake discount. A jacket sells for two thousand rupees. Then it's marked four thousand, and called fifty percent off.",
+   "type": "headline",
+   "lines": [
+    "Was ₹2,000, now ₹4,000",
+    "then \"50% OFF\"",
+    "= ₹2,000 again"
+   ],
+   "highlight": 2,
+   "icon": "wallet"
+  },
+  {
+   "say": "The new rule: next to the sale price, the app must show the prior price. That's the lowest price in the last thirty days.",
+   "type": "headline",
+   "lines": [
+    "Prior price =",
+    "lowest price",
+    "in last 30 days"
+   ],
+   "highlight": 1,
+   "icon": "calendar"
+  },
+  {
+   "say": "So that jacket must show two thousand as its prior price. The real discount? Zero.",
+   "type": "counter",
+   "label": "Real discount",
+   "value": 0,
+   "suffix": "prior price was ₹2,000",
+   "icon": "coin"
+  },
+  {
+   "say": "Also from January first, ads must be clearly labelled, and apps must check themselves for tricks like false urgency.",
+   "type": "list",
+   "title": "Also from Jan 1",
+   "items": [
+    "Ads clearly labelled",
+    "No misleading search",
+    "Yearly dark-pattern audit"
+   ]
+  },
+  {
+   "say": "Now, the ten second check. Before you buy, compare the sale price with the prior price, not the M R P.",
+   "type": "headline",
+   "lines": [
+    "10-second check:",
+    "sale price vs",
+    "prior price"
+   ],
+   "highlight": 2,
+   "icon": "bulb"
+  },
+  {
+   "say": "No prior price shown? Report it to the National Consumer Helpline.",
+   "type": "headline",
+   "lines": [
+    "No prior price?",
+    "Report it"
+   ],
+   "highlight": 1,
+   "icon": "document"
+  },
+  {
+   "say": "Follow Paisa Simple, for money news made simple.",
+   "type": "cta",
+   "lines": [
+    "Follow for",
+    "money news, simple"
+   ]
+  }
+ ]
+}
