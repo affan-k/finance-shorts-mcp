@@ -1,0 +1,33 @@
+{
+ "title": "Mistake in Your ITR? Fix It Free Before Dec 31",
+ "tag": "REVISED ITR FEE",
+ "currency": "₹",
+ "channel": "",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "sketch",
+ "music_style": "upbeat",
+ "credits": [
+  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
+ ],
+ "scenes": [
+  {"say": "Made a mistake in your income tax return? Fixing it is free, but only till December thirty first.",
+   "type": "headline", "lines": ["Mistake in", "your ITR?", "Free fix till 31 Dec"], "highlight": 1, "icon": "document"},
+  {"say": "This year's Finance Act added a new fee for late corrections to your return.",
+   "type": "headline", "lines": ["New fee", "for late fixes"], "highlight": 1, "icon": "warning"},
+  {"say": "And stay till the end, for the one date after which you can't revise at all.",
+   "type": "headline", "lines": ["Stay till the end:", "the final date"], "highlight": 1, "icon": "calendar"},
+  {"say": "Revise from January first, and you pay a fee of one thousand rupees if your income is up to five lakh.",
+   "type": "counter", "label": "Fee from 1 Jan", "value": 1000, "suffix": "income up to ₹5 lakh"},
+  {"say": "Above five lakh, the fee is five thousand rupees.",
+   "type": "counter", "label": "Fee from 1 Jan", "value": 5000, "suffix": "income above ₹5 lakh"},
+  {"say": "Common mistakes? Missed F D or savings interest, a wrong deduction, or wrong bank details.",
+   "type": "list", "title": "Check for", "items": ["Missed FD / savings interest", "Wrong deduction", "Wrong bank details"]},
+  {"say": "To fix it, file your I T R again on the income tax portal, and choose revised return.",
+   "type": "headline", "lines": ["File again,", "choose", "\"Revised\""], "highlight": 2, "icon": "phone"},
+  {"say": "Now the final date. After March thirty first, twenty twenty seven, no revisions at all. Only an updated return, which costs more.",
+   "type": "headline", "lines": ["Last date to revise:", "31 March 2027", "after that, ITR-U only"], "highlight": 1, "icon": "clock"},
+  {"say": "Follow Paisa Simple, and share this with anyone who filed in a hurry.",
+   "type": "cta", "lines": ["Follow for", "money deadlines, simple"]}
+ ]
+}
