@@ -205,6 +205,14 @@ def prop(c, kind, x, y, s=1.0, t=0, label=None):
         for lx in (-50, 30): c.new_path(); rr(c, lx, 42, 22, 30, 6); fill_ol(c, "#F9A8D4", 4)
         cy = -90 - ((t * 120) % 60); a = clamp(1 - ((t * 120) % 60) / 60)
         c.save(); c.translate(0, cy + 30); prop(c, "coin", 0, 0, 0.6, t); c.restore()
+    elif kind == "document":
+        rr(c, -70, -92, 140, 184, 12); fill_ol(c, "#FFFFFF"); rgb(c, MUTED)
+        for i in range(5): c.new_path(); rr(c, -45, -60 + i * 28, 90 if i % 2 == 0 else 60, 10, 5); c.fill()
+        if label: c.save(); c.translate(30, 60); c.rotate(-0.25); c.new_path(); rr(c, -52, -26, 104, 52, 10); fill_ol(c, "#EF4444", 4); text(c, label, 0, 13, 32, "#FFFFFF"); c.restore()
+    elif kind == "laptop":
+        rr(c, -120, -95, 240, 150, 14); fill_ol(c, "#334155"); rgb(c, "#BAE6FD"); c.new_path(); rr(c, -104, -80, 208, 120, 8); c.fill()
+        text(c, label or "", 0, -10, 30, INK, maxw=190)
+        c.new_path(); c.move_to(-150, 55); c.line_to(150, 55); c.line_to(130, 80); c.line_to(-130, 80); c.close_path(); fill_ol(c, "#94A3B8")
     elif kind == "chat":
         c.set_font_size(38); w_ = max(180, tw(c, label or "", 38) + 60)
         rr(c, -w_ / 2, -50, w_, 92, 34); fill_ol(c, "#FFFFFF"); rgb(c, "#FFFFFF"); c.new_path(); c.move_to(-50, 40); c.line_to(-75, 78); c.line_to(-15, 40); c.close_path(); c.fill_preserve(); rgb(c, OL); c.set_line_width(5); c.stroke()
@@ -430,4 +438,204 @@ def frames(spec, idx, dur, n):
     for i in range(n):
         c = cairo.Context(s); draw(c, spec, idx, i / FPS, dur); s.flush()
         a = np.frombuffer(s.get_data(), np.uint8).reshape(H, W, 4)
+        yield RGBFrame(a[:, :, [2, 1, 0]].tobytes())
+
+# =================== PORTRAIT (9:16 Shorts) ===================
+PW, PH = 1080, 1920
+def p_background(c, t, pal, floor_y=None):
+    top, bot, accent = pal
+    g = cairo.LinearGradient(0, 0, 0, PH); g.add_color_stop_rgb(0, *hexc(top)); g.add_color_stop_rgb(1, *hexc(bot)); c.set_source(g); c.paint()
+    for i, (bx, by, br) in enumerate([(120, 300, 150), (980, 260, 190), (900, 1250, 120), (160, 1400, 100), (540, 1750, 160)]):
+        rgb(c, accent, 0.45); c.new_path(); c.arc(bx + math.sin(t * 0.5 + i) * 15, by + math.cos(t * 0.4 + i) * 12, br, 0, 7); c.fill()
+    for i in range(12):
+        px = (i * 137 + t * 12 * (1 + i % 3)) % (PW + 40) - 20; py = 160 + (i * 211) % 1400
+        rgb(c, "#FFFFFF", 0.7); c.new_path(); c.arc(px, py, 4 + i % 4, 0, 7); c.fill()
+    if floor_y:
+        rgb(c, accent, 0.9); c.new_path(); c.save(); c.translate(PW / 2, floor_y); c.scale(1, 0.13); c.arc(0, 0, 520, 0, 7); c.restore(); c.fill()
+
+def wrap(c, s, size, maxw, font="Poppins"):
+    words = s.split(); lines = []; cur = ""
+    for w in words:
+        t2 = (cur + " " + w).strip()
+        if tw(c, t2, size, font) <= maxw or not cur: cur = t2
+        else: lines.append(cur); cur = w
+    if cur: lines.append(cur)
+    return lines
+
+def p_captions(c, say, lt, dur):
+    wt = words_timed(say, dur); chunks = []; cur = []
+    for w in wt:
+        cur.append(w)
+        if len(cur) >= 4 or w[0][-1] in ".?!,": chunks.append(cur); cur = []
+    if cur: chunks.append(cur)
+    ch = next((k for k in chunks if lt < k[-1][2]), chunks[-1])
+    size = 54; c.select_font_face("Poppins", 0, 1); c.set_font_size(size)
+    widths = [c.text_extents(w[0] + " ")[4] for w in ch]; total = sum(widths)
+    while total > 900 and size > 30:
+        size -= 2; c.set_font_size(size); widths = [c.text_extents(w[0] + " ")[4] for w in ch]; total = sum(widths)
+    x = PW / 2 - total / 2; y = 1480
+    card(c, x - 26, y - size - 12, total + 40, size + 40, 26)
+    for (w, a, b), wd in zip(ch, widths):
+        if a <= lt < b:
+            rgb(c, YEL); c.new_path(); rr(c, x - 8, y - size + 2, wd - 4, size + 16, 12); c.fill(); text(c, w, x, y, size, "#FFFFFF", align="l")
+        else:
+            text(c, w, x, y, size, INK if a <= lt else MUTED, align="l")
+        x += wd
+
+def p_story(c, sc, lt, dur, idx):
+    floor = 1330; p_background(c, lt, PALETTES[idx % len(PALETTES)], floor)
+    figs = sc.get("figures", [{}]); n = len(figs)
+    xs = sc.get("xs") or {1: [540], 2: [330, 760], 3: [200, 540, 880]}[n]
+    if sc.get("caption"):
+        k = back((lt - 0.05) / 0.4)
+        if k > 0:
+            c.save(); c.translate(PW / 2, 300); c.scale(k, k)
+            ls = wrap(c, sc["caption"], 70, 900); hh = 88 * len(ls)
+            card(c, -480, -88, 960, hh + 50, 44)
+            for j, ln in enumerate(ls): text(c, ln, 0, j * 88, 70, sc.get("caption_color", INK), maxw=900)
+            c.restore()
+    hands = []
+    for i, f in enumerate(figs):
+        t0 = 0.1 + i * 0.25; x = xs[i]; s = f.get("scale", 1.2 if n == 1 else (0.95 if n == 2 else 0.72))
+        walk = f.get("walk", 0); k = ease((lt - t0) / (1.1 if walk else 0.45))
+        if k <= 0: hands.append(None); continue
+        ox = walk * (1 - k) if walk else 0
+        jump = -abs(math.sin((lt - t0) * 6)) * 45 if f.get("anim") == "jump" and k >= 1 else 0
+        sc_y = 1 if walk else back((lt - t0) / 0.45)
+        c.save(); c.translate(x + ox, floor); c.scale(sc_y, sc_y); c.translate(-(x + ox), -floor)
+        hand = character(c, x + ox, floor + jump, s, look_for(f, i), POSEMAP.get(f.get("arms", "down"), "down"), EXPR.get(f.get("face", "h"), "happy"),
+                         lt, walk=bool(walk) and k < 1, talk=bool(f.get("say")) and lt - t0 < 2.0, blink_off=i * 1.3, flip=f.get("flip", False))
+        c.restore(); hands.append(hand)
+        if f.get("name"):
+            a = ease((lt - t0 - 0.5) / 0.4)
+            if a > 0:
+                wdt = tw(c, f["name"], 42); card(c, x + ox - wdt / 2 - 22, floor + 40, wdt + 44, 64, 32, a=a); text(c, f["name"], x + ox, floor + 86, 42, col(f.get("color", INK)), a=a)
+    props = sc.get("props", []); ts = reveal_times(len(props), dur, 0.3, 0.75)
+    for j, p in enumerate(props):
+        kk = back((lt - ts[j]) / 0.35)
+        if kk <= 0: continue
+        px, py = p["x"], p["y"]
+        if p.get("in_hand") and hands and hands[0]: px, py = hands[0][0] + p.get("dx", 10), hands[0][1] + p.get("dy", -40)
+        fl = math.sin(lt * 3 + j) * 8 if p.get("float") else 0
+        if p.get("fall"):
+            ft = ease((lt - ts[j]) / 0.55); prop(c, p["kind"], px, -100 + (py + 100) * ft, p.get("s", 1.0), lt, p.get("label")); continue
+        prop(c, p["kind"], px, py + fl, p.get("s", 1.0) * kk, lt, p.get("label"))
+    if sc.get("tagline"):
+        k = back((lt - dur * 0.5) / 0.4)
+        if k > 0:
+            ty = 300 + 88 * max(1, len(wrap(c, sc.get("caption", "x"), 70, 900))) + 40 if sc.get("caption") else 330
+            c.save(); c.translate(PW / 2, ty); c.scale(k, k); c.rotate(-0.025)
+            fs = 54
+            while tw(c, sc["tagline"], fs) > 860 and fs > 30: fs -= 2
+            wdt = tw(c, sc["tagline"], fs)
+            rgb(c, sc.get("tag_color", RED)); c.new_path(); rr(c, -wdt / 2 - 34, -fs - 4, wdt + 68, fs + 30, (fs + 30) / 2); c.fill()
+            text(c, sc["tagline"], 0, 0, fs, "#FFFFFF"); c.restore()
+
+def p_title(c, sc, lt, dur, idx):
+    p_background(c, lt, PALETTES[(idx + 2) % len(PALETTES)])
+    lines = sc.get("lines", []); hi = sc.get("highlight", len(lines) - 1); color = col(sc.get("color", YEL))
+    ts = reveal_times(len(lines), dur, 0.05, 0.4)
+    sizes = [118 if i == hi else 78 for i in range(len(lines))]
+    gaps = [sizes[i] * 0.6 + sizes[i + 1] * 0.85 for i in range(len(sizes) - 1)] + [0]; y = 800 - sum(gaps) / 2 + sizes[0] * 0.3
+    for i, line in enumerate(lines):
+        k = back((lt - ts[i]) / 0.35)
+        if k > 0:
+            c.save(); c.translate(PW / 2, y); c.scale(k, k)
+            if i == hi:
+                fs = sizes[i]
+                while tw(c, line, fs) > 880 and fs > 30: fs -= 4
+                wdt = tw(c, line, fs); c.rotate(-0.02)
+                rgb(c, "#0F172A", 0.15); c.new_path(); rr(c, -wdt / 2 - 30, -fs * 0.82 + 10, wdt + 60, fs * 1.1, 26); c.fill()
+                rgb(c, color); c.new_path(); rr(c, -wdt / 2 - 34, -fs * 0.82, wdt + 68, fs * 1.1, 26); c.fill()
+                text(c, line, 0, 0, fs, "#FFFFFF", maxw=880)
+            else:
+                text(c, line, 0, 0, sizes[i], INK, maxw=940)
+            c.restore()
+        y += gaps[i]
+    if sc.get("char"):
+        k0 = back((lt - 0.3) / 0.45)
+        if k0 > 0:
+            c.save(); c.translate(540, 1420); c.scale(k0, k0); c.translate(-540, -1420)
+            character(c, 540, 1420, 0.62, sc["char"], sc.get("pose", "point"), sc.get("expr", "happy"), lt); c.restore()
+
+def p_stat(c, sc, lt, dur, idx):
+    p_background(c, lt, PALETTES[(idx + 1) % len(PALETTES)])
+    card(c, 60, 560, 960, 640, 44)
+    a = ease((lt - 0.05) / 0.4)
+    for j, ln in enumerate(wrap(c, sc.get("label", "").upper(), 46, 860)): text(c, ln, PW / 2, 680 + j * 60, 46, MUTED, a=a)
+    v = sc.get("value", 0); dd = max(0.6, dur * 0.4); k = ease((lt - 0.25) / dd)
+    shown = sc.get("prefix", "₹") + fmt_inr(v * k) + sc.get("unit", "")
+    punch = 1 + 0.12 * clamp(1 - abs(lt - (0.25 + dd)) / 0.25)
+    c.save(); c.translate(PW / 2, 960); c.scale(punch, punch); text(c, shown, 0, 0, 180, col(sc.get("color", GRN)), maxw=880); c.restore()
+    if sc.get("sub"):
+        b = ease((lt - 0.25 - dd) / 0.4)
+        for j, ln in enumerate(wrap(c, sc["sub"], 50, 860)): text(c, ln, PW / 2, 1080 + j * 62, 50, INK, a=b)
+    if sc.get("char"):
+        k0 = back((lt - 0.3) / 0.45)
+        if k0 > 0:
+            c.save(); c.translate(540, 560); c.scale(k0, k0); c.translate(-540, -560)
+            character(c, 540, 560, 0.55, sc["char"], sc.get("pose", "shrug"), sc.get("expr", "shock"), lt); c.restore()
+    elif sc.get("icon"):
+        kk = back((lt - 0.4) / 0.4)
+        if kk > 0: prop(c, sc["icon"], 540, 410 + math.sin(lt * 3) * 8, 1.4 * kk, lt)
+
+def p_list(c, sc, lt, dur, idx):
+    p_background(c, lt, PALETTES[(idx + 3) % len(PALETTES)])
+    items = sc.get("items", []); a = ease(lt / 0.4)
+    for j, ln in enumerate(wrap(c, sc.get("title", ""), 74, 940)): text(c, ln, PW / 2, 360 + j * 90, 74, INK, a=a)
+    ts = reveal_times(len(items), dur, 0.12, 0.7); y0 = 520; gap = 190
+    cc = col(sc.get("color", GRN))
+    for i, it in enumerate(items):
+        k = ease((lt - ts[i]) / 0.4)
+        if k <= 0: continue
+        y = y0 + i * gap; x = 90 + 160 * (1 - k); hgt = 160
+        card(c, x - 30, y, 960, hgt, 28, a=k)
+        rgb(c, cc, k); c.new_path(); c.arc(x + 45, y + hgt / 2, 42, 0, 7); c.fill()
+        c.set_line_width(9); c.set_line_cap(1); rgb(c, "#FFFFFF", k)
+        draw_partial(c, [[(x + 26, y + hgt / 2), (x + 40, y + hgt / 2 + 15), (x + 66, y + hgt / 2 - 15)]], (lt - ts[i] - 0.2) / 0.3)
+        ls = wrap(c, it, 50, 760)
+        for j, ln in enumerate(ls): text(c, ln, x + 115, y + hgt / 2 + 18 - (len(ls) - 1) * 29 + j * 58, 50, INK, align="l", a=k, maxw=780)
+
+def p_cta(c, sc, lt, dur, idx):
+    p_background(c, lt, PALETTES[0], 1170)
+    lines = sc.get("lines", ["Subscribe"])
+    for i, ln in enumerate(lines):
+        k = back((lt - 0.1 - i * 0.35) / 0.35)
+        if k > 0: c.save(); c.translate(PW / 2, 330 + i * 105); c.scale(k, k); text(c, ln, 0, 0, 84, INK if i else RED, maxw=960); c.restore()
+    k0 = back((lt - 0.1) / 0.45)
+    if k0 > 0:
+        c.save(); c.translate(540, 1170); c.scale(k0, k0); c.translate(-540, -1170)
+        character(c, 540, 1170, 0.98, sc.get("char", "arjun"), "wave", "big", lt); c.restore()
+    k = back((lt - 1.0) / 0.4)
+    if k > 0:
+        g = 0.5 + 0.5 * math.sin(lt * 6); c.save(); c.translate(PW / 2, 1300); c.scale(k, k)
+        rgb(c, RED, 0.25 * g); c.new_path(); rr(c, -280, -72, 560, 144, 72); c.fill(); rgb(c, RED); c.new_path(); rr(c, -250, -58, 500, 116, 58); c.fill()
+        text(c, sc.get("button", "FOLLOW"), 0, 22, 58, "#FFFFFF"); c.restore()
+
+P_SCENES = {"title": p_title, "headline": p_title, "stat": p_stat, "counter": p_stat, "list": p_list, "story": p_story, "cta": p_cta}
+
+def p_draw(c, spec, idx, lt, dur):
+    sc = spec["scenes"][idx]
+    c.save()
+    if idx > 0:
+        k = ease(lt / 0.3); c.translate((1 - k) * 160, 0)
+    P_SCENES[sc.get("type", "title")](c, sc, lt, dur, idx)
+    c.restore()
+    if idx > 0 and lt < 0.3:
+        rgb(c, "#FFFFFF", 0.5 * (1 - lt / 0.3)); c.paint()
+    if spec.get("tag"):
+        wdt = tw(c, spec["tag"], 34); rgb(c, INK); c.new_path(); rr(c, PW / 2 - wdt / 2 - 24, 100, wdt + 48, 60, 30); c.fill(); text(c, spec["tag"], PW / 2, 142, 34, "#FFFFFF")
+    starts = spec.get("_starts"); total = spec.get("_total")
+    if starts and total:
+        p = clamp((starts[idx] + lt) / total); rgb(c, "#FFFFFF", 0.6); c.rectangle(0, 0, PW, 12); c.fill(); rgb(c, RED); c.rectangle(0, 0, PW * p, 12); c.fill()
+    if spec.get("captions", True) and sc.get("say"): p_captions(c, sc["say"], lt, dur)
+
+_orig_frames = frames
+def frames(spec, idx, dur, n):
+    if spec.get("format") == "landscape":
+        yield from _orig_frames(spec, idx, dur, n); return
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, PW, PH)
+    for i in range(n):
+        c = cairo.Context(s); p_draw(c, spec, idx, i / FPS, dur); s.flush()
+        a = np.frombuffer(s.get_data(), np.uint8).reshape(PH, PW, 4)
         yield RGBFrame(a[:, :, [2, 1, 0]].tobytes())

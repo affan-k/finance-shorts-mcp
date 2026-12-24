@@ -1,33 +1,13 @@
-{
- "title": "Mistake in Your ITR? Fix It Free Before Dec 31",
- "tag": "REVISED ITR FEE",
- "currency": "₹",
- "channel": "",
- "voice": "am_michael",
- "speed": 1.1,
- "style": "sketch",
- "music_style": "upbeat",
- "credits": [
-  "Hand: KATRIN BOLOVTSOVA – https://www.pexels.com/video/take-a-break-message-6177472/"
- ],
- "scenes": [
-  {"say": "Made a mistake in your income tax return? Fixing it is free, but only till December thirty first.",
-   "type": "headline", "lines": ["Mistake in", "your ITR?", "Free fix till 31 Dec"], "highlight": 1, "icon": "document"},
-  {"say": "This year's Finance Act added a new fee for late corrections to your return.",
-   "type": "headline", "lines": ["New fee", "for late fixes"], "highlight": 1, "icon": "warning"},
-  {"say": "And stay till the end, for the one date after which you can't revise at all.",
-   "type": "headline", "lines": ["Stay till the end:", "the final date"], "highlight": 1, "icon": "calendar"},
-  {"say": "Revise from January first, and you pay a fee of one thousand rupees if your income is up to five lakh.",
-   "type": "counter", "label": "Fee from 1 Jan", "value": 1000, "suffix": "income up to ₹5 lakh"},
-  {"say": "Above five lakh, the fee is five thousand rupees.",
-   "type": "counter", "label": "Fee from 1 Jan", "value": 5000, "suffix": "income above ₹5 lakh"},
-  {"say": "Common mistakes? Missed F D or savings interest, a wrong deduction, or wrong bank details.",
-   "type": "list", "title": "Check for", "items": ["Missed FD / savings interest", "Wrong deduction", "Wrong bank details"]},
-  {"say": "To fix it, file your I T R again on the income tax portal, and choose revised return.",
-   "type": "headline", "lines": ["File again,", "choose", "\"Revised\""], "highlight": 2, "icon": "phone"},
-  {"say": "Now the final date. After March thirty first, twenty twenty seven, no revisions at all. Only an updated return, which costs more.",
-   "type": "headline", "lines": ["Last date to revise:", "31 March 2027", "after that, ITR-U only"], "highlight": 1, "icon": "clock"},
-  {"say": "Follow Paisa Simple, and share this with anyone who filed in a hurry.",
-   "type": "cta", "lines": ["Follow for", "money deadlines, simple"]}
- ]
-}
+{"style":"toon","tag":"TAX DEADLINE","currency":"₹","voice":"am_michael","speed":1.08,"music_style":"upbeat",
+ "scenes":[
+  {"say":"Made a mistake in your income tax return? You can fix it for free. But only till December thirty first.","type":"story","caption":"Mistake in your ITR?","tagline":"Free fix till 31 Dec","tag_color":"#16A34A",
+   "figures":[{"char":"ravi","face":"o","arms":"hold"}],"props":[{"kind":"document","x":0,"y":0,"in_hand":true,"dx":30,"dy":-60,"label":"ERROR"}]},
+  {"say":"This year's Finance Act added a new fee for fixing it late. And stay till the end, for the one date after which you can't fix it at all.","type":"title","lines":["New fee","for late fixes"],"highlight":0,"color":"#E11D48","char":"ravi","pose":"shrug","expr":"worried"},
+  {"say":"From January first, revising costs one thousand rupees, if your income is up to five lakh.","type":"stat","label":"Fee from 1 Jan 2027","value":1000,"sub":"income up to ₹5 lakh","color":"#EA580C","char":"ravi","expr":"shock","pose":"shrug"},
+  {"say":"Above five lakh? It's five thousand rupees.","type":"stat","label":"Income above ₹5 lakh","value":5000,"sub":"just to fix a mistake","color":"#E11D48","char":"priya","expr":"shock","pose":"head"},
+  {"say":"So check now. Common mistakes are missed F D or savings interest, a wrong deduction, or wrong bank details.","type":"list","title":"Check for these","items":["Missed FD / savings interest","Wrong deduction","Wrong bank details"],"color":"#0891B2"},
+  {"say":"To fix it, file your ITR again on the income tax portal, and choose revised return. That's it.","type":"story","caption":"File again, choose \"Revised\"","figures":[{"char":"arjun","face":"h","arms":"point","scale":1.05}],"xs":[330],
+   "props":[{"kind":"laptop","x":800,"y":1000,"s":1.25,"label":"Revised return"}],"tagline":"All online","tag_color":"#16A34A"},
+  {"say":"And the final date. After March thirty first, twenty twenty seven, you can't revise at all. Only an updated return, which costs more.","type":"title","lines":["Last date to revise:","31 March 2027","then ITR-U only"],"highlight":1,"color":"#E11D48","char":"arjun","pose":"point","expr":"neutral"},
+  {"say":"Share this with anyone who filed in a hurry. And follow Paisa Simple for money deadlines, made simple.","type":"cta","lines":["Share with anyone","who filed in a hurry"],"button":"FOLLOW","char":"arjun"}
+ ]}
