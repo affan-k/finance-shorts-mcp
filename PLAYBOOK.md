@@ -94,3 +94,14 @@ python ~/fsm/make_video.py spec.json "<Title>.mp4"
 
 ## 8. Log
 Save the spec to `videos/<YYYY-MM-DD>/spec.json` in the repo, commit and push, so topics are never repeated.
+
+
+## STYLE UPDATE (24 Dec 2026): use "toon" for everything
+The hand-drawn sketch style is retired (low views). Every video now uses `"style": "toon"`: flat cartoon characters on bright pastel scenes with bold motion graphics.
+- Shorts: leave out "format" (vertical 1080x1920). Long videos: `"format": "landscape"`.
+- Characters (use the same ones every time so viewers recognise them): `ravi` (orange shirt, makes the money mistakes), `arjun` (green shirt, beard, does it right), `priya` (pink), `kabir` (blue).
+- Scene types: `story` (caption, figures [{char, face h/s/o/n, arms down/up/wave/hold/shrug/point/head, name, walk, anim:"jump"}], props [{kind, x, y, s, fall, float, in_hand, label}], tagline), `title` (lines, highlight, color, optional char/pose/expr in Shorts), `stat` (label, value, sub, color, char or icon), `list`, `versus` (landscape only), `chart` (landscape only), `cta`.
+- Props: note, coin, bag, phone, car, house, coffee, calendar, piggy, document, laptop, chat.
+- Build at least half the scenes as `story` scenes with characters: a little story (Ravi makes a mistake, Arjun shows the fix) keeps people watching.
+- Portrait coordinates: canvas 1080x1920, floor at y=1330; keep important things between y=200 and y=1450 (the YouTube buttons cover the bottom right).
+- Examples: examples/spec_toon_short_itr.json (Short), examples/spec_toon_long_lifestyle.json (long). No hand credit is needed for toon videos.

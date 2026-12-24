@@ -1,0 +1,908 @@
+{
+ "style": "toon",
+ "format": "landscape",
+ "tag": "PAISA SIMPLE",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "music_style": "calm",
+ "music_volume": 0.06,
+ "scenes": [
+  {
+   "say": "This is Ravi. At twenty three, he earned twenty five thousand rupees a month, and saved almost nothing.",
+   "type": "story",
+   "caption": "Ravi, age 23",
+   "figures": [
+    {
+     "name": "₹25,000 a month",
+     "face": "n",
+     "arms": "down",
+     "walk": -500
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 1250,
+     "y": 420,
+     "float": true
+    },
+    {
+     "kind": "coin",
+     "x": 1350,
+     "y": 560,
+     "float": true
+    }
+   ]
+  },
+  {
+   "say": "Twelve years later, Ravi earns over seventy thousand a month. Almost three times more. And he still saves... almost nothing.",
+   "type": "story",
+   "caption": "Ravi, age 35",
+   "figures": [
+    {
+     "name": "₹71,000 a month",
+     "face": "s",
+     "arms": "shrug"
+    }
+   ],
+   "tagline": "Still saving ₹0",
+   "tag_color": "#F87171"
+  },
+  {
+   "say": "How is that even possible? And why does it happen to so many of us? Stay till the end, because I'll show you the simple rule that fixes it, and what it's worth in rupees.",
+   "type": "title",
+   "lines": [
+    "Salary 3x",
+    "Savings ₹0?"
+   ],
+   "highlight": 1,
+   "color": "#F87171"
+  },
+  {
+   "say": "If you've ever looked at your bank balance at the end of the month and wondered, where did my salary go? This video is for you.",
+   "type": "title",
+   "lines": [
+    "Where did my",
+    "salary go?"
+   ],
+   "highlight": 1,
+   "color": "#FBBF24"
+  },
+  {
+   "say": "It has a name. Lifestyle inflation. When your income goes up, your spending quietly goes up with it.",
+   "type": "title",
+   "lines": [
+    "Lifestyle",
+    "inflation"
+   ],
+   "highlight": 1,
+   "color": "#FBBF24"
+  },
+  {
+   "say": "Let's watch it happen. Year one. Ravi gets his first raise. Ten percent. He feels great.",
+   "type": "story",
+   "caption": "Raise #1: +10%",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "up",
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 700,
+     "y": 250,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 1220,
+     "y": 300,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 960,
+     "y": 200,
+     "fall": true
+    }
+   ],
+   "caption_color": "#4ADE80"
+  },
+  {
+   "say": "So he upgrades his phone. On EMI, of course. Just two thousand a month. Easy.",
+   "type": "story",
+   "caption": "\"Just ₹2,000 a month\"",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 1110,
+     "y": 480,
+     "s": 1.2
+    }
+   ],
+   "tagline": "EMI #1",
+   "tag_color": "#FB923C"
+  },
+  {
+   "say": "Next raise. Now the shared flat feels too small. He moves into his own one BHK. Rent goes up by eight thousand.",
+   "type": "story",
+   "caption": "Raise #2: own flat",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "point"
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": 1300,
+     "y": 520,
+     "s": 1.4
+    }
+   ],
+   "tagline": "Rent +₹8,000",
+   "tag_color": "#FB923C"
+  },
+  {
+   "say": "Next raise. The bus feels slow. He buys a car. Another EMI.",
+   "type": "story",
+   "caption": "Raise #3: a car",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "down"
+    }
+   ],
+   "props": [
+    {
+     "kind": "car",
+     "x": 1320,
+     "y": 640,
+     "s": 1.3
+    }
+   ],
+   "tagline": "EMI #2",
+   "tag_color": "#FB923C"
+  },
+  {
+   "say": "And every weekend, friends want the new cafe, the new restaurant, the new trip. Saying no feels awkward.",
+   "type": "story",
+   "caption": "Every weekend",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "hold",
+     "color": "#22D3EE"
+    },
+    {
+     "face": "h",
+     "arms": "up",
+     "name": "Ravi"
+    },
+    {
+     "face": "h",
+     "arms": "hold",
+     "color": "#F472B6"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coffee",
+     "x": 560,
+     "y": 540
+    },
+    {
+     "kind": "bag",
+     "x": 1380,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "say": "No single choice was crazy. Each one felt normal. That's what makes lifestyle inflation so dangerous. It never feels like a big decision.",
+   "type": "story",
+   "caption": "Each choice felt normal",
+   "figures": [
+    {
+     "face": "n",
+     "arms": "shrug"
+    }
+   ],
+   "tagline": "That's the trap",
+   "tag_color": "#F87171"
+  },
+  {
+   "say": "Here's the problem in one line. Ravi's salary went up three times. But his savings stayed exactly the same. Two thousand rupees a month.",
+   "type": "title",
+   "lines": [
+    "Salary: 3x",
+    "Savings: same ₹2,000"
+   ],
+   "highlight": 1,
+   "color": "#F87171"
+  },
+  {
+   "say": "Look at Ravi at thirty. He earns fifty thousand a month. And he spends around forty eight thousand of it. Every month.",
+   "type": "stat",
+   "label": "Ravi at 30 spends",
+   "value": 48000,
+   "prefix": "₹",
+   "unit": "",
+   "sub": "out of ₹50,000 earned",
+   "color": "#F87171",
+   "icon": "bag"
+  },
+  {
+   "say": "Why does our brain do this? There's a simple reason. We get used to new comforts very fast. Psychologists call it hedonic adaptation.",
+   "type": "title",
+   "lines": [
+    "Hedonic",
+    "adaptation"
+   ],
+   "highlight": 1,
+   "color": "#22D3EE"
+  },
+  {
+   "say": "The new phone feels amazing for a few weeks. Then it just feels normal. The car feels like a luxury for a month. Then it's just how you get to work. So we look for the next upgrade.",
+   "type": "story",
+   "caption": "Amazing... then normal",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 1150,
+     "y": 480
+    },
+    {
+     "kind": "car",
+     "x": 1450,
+     "y": 680,
+     "s": 0.8
+    }
+   ],
+   "tagline": "Then we want the next one",
+   "tag_color": "#F87171"
+  },
+  {
+   "say": "And that's why a higher salary alone will never make you rich. What you keep matters more than what you earn.",
+   "type": "title",
+   "lines": [
+    "Keep more,",
+    "not just earn more"
+   ],
+   "highlight": 1,
+   "color": "#4ADE80"
+  },
+  {
+   "say": "Let's break this down into five traps. See how many you've fallen into.",
+   "type": "title",
+   "lines": [
+    "The 5 traps",
+    "that keep you broke"
+   ],
+   "highlight": 1,
+   "color": "#FBBF24"
+  },
+  {
+   "say": "Trap number one. The EMI trap. EMIs make expensive things feel cheap. A sixty thousand rupee phone becomes just a few thousand a month. So you buy more than you would ever pay for in one go.",
+   "type": "story",
+   "caption": "Trap #1: The EMI trap",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 1150,
+     "y": 470
+    },
+    {
+     "kind": "car",
+     "x": 1450,
+     "y": 680,
+     "s": 0.8
+    }
+   ],
+   "tagline": "Small EMIs, big total",
+   "tag_color": "#F87171",
+   "caption_color": "#F87171"
+  },
+  {
+   "say": "Trap number two. The rent jump. Rent is the biggest monthly cost for most young earners. And once you move to a bigger place, it's very hard to move back.",
+   "type": "story",
+   "caption": "Trap #2: The rent jump",
+   "figures": [
+    {
+     "face": "n",
+     "arms": "point"
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": 1300,
+     "y": 520,
+     "s": 1.2
+    },
+    {
+     "kind": "house",
+     "x": 1600,
+     "y": 470,
+     "s": 1.6
+    }
+   ],
+   "caption_color": "#F87171"
+  },
+  {
+   "say": "Trap number three. Keeping up with friends. Your friends upgrade, and you feel you have to match them. Same cafes, same trips, same phones.",
+   "type": "story",
+   "caption": "Trap #3: Keeping up",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "up",
+     "color": "#22D3EE"
+    },
+    {
+     "face": "o",
+     "arms": "down",
+     "name": "You"
+    },
+    {
+     "face": "h",
+     "arms": "hold",
+     "color": "#F472B6"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bag",
+     "x": 420,
+     "y": 800,
+     "s": 0.8
+    },
+    {
+     "kind": "phone",
+     "x": 1500,
+     "y": 780,
+     "s": 0.7
+    }
+   ],
+   "caption_color": "#F87171"
+  },
+  {
+   "say": "Trap number four. The I deserve it feeling. You worked hard, so you reward yourself. Once is fine. But when every month has a reward, it becomes your new normal.",
+   "type": "story",
+   "caption": "Trap #4: \"I deserve it\"",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "up"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bag",
+     "x": 1200,
+     "y": 520
+    },
+    {
+     "kind": "coffee",
+     "x": 700,
+     "y": 540
+    },
+    {
+     "kind": "bag",
+     "x": 1350,
+     "y": 600,
+     "s": 0.8
+    }
+   ],
+   "caption_color": "#F87171"
+  },
+  {
+   "say": "And trap number five, the biggest one. No plan for the raise. When the extra money arrives with no plan, it simply disappears into spending.",
+   "type": "story",
+   "caption": "Trap #5: No plan for the raise",
+   "figures": [
+    {
+     "face": "o",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 1200,
+     "y": 300,
+     "float": true
+    },
+    {
+     "kind": "note",
+     "x": 1400,
+     "y": 400,
+     "float": true
+    }
+   ],
+   "tagline": "Unplanned money disappears",
+   "tag_color": "#F87171",
+   "caption_color": "#F87171"
+  },
+  {
+   "say": "Now meet Arjun. Same age as Ravi. Same starting salary. Same ten percent raises every year.",
+   "type": "story",
+   "caption": "Meet Arjun",
+   "figures": [
+    {
+     "name": "Ravi",
+     "face": "n",
+     "color": "#F87171"
+    },
+    {
+     "name": "Arjun",
+     "face": "h",
+     "color": "#4ADE80",
+     "walk": 500
+    }
+   ],
+   "caption_color": "#4ADE80"
+  },
+  {
+   "say": "Arjun also enjoys his raises. He also upgrades his life. But he follows one simple rule.",
+   "type": "story",
+   "caption": "Arjun enjoys life too",
+   "figures": [
+    {
+     "name": "Arjun",
+     "face": "h",
+     "arms": "wave",
+     "color": "#4ADE80"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coffee",
+     "x": 1250,
+     "y": 520
+    },
+    {
+     "kind": "phone",
+     "x": 680,
+     "y": 500
+    }
+   ],
+   "caption_color": "#4ADE80"
+  },
+  {
+   "say": "Every time his salary goes up, half the raise goes to savings first. The other half, he enjoys.",
+   "type": "title",
+   "lines": [
+    "Save half",
+    "of every raise"
+   ],
+   "highlight": 1,
+   "color": "#4ADE80"
+  },
+  {
+   "say": "So when his salary goes up by two thousand five hundred rupees, one thousand two fifty goes to savings, on salary day, automatically. And he enjoys the other one thousand two fifty, guilt free.",
+   "type": "story",
+   "caption": "The 50% raise rule",
+   "figures": [
+    {
+     "name": "Arjun",
+     "face": "h",
+     "arms": "hold",
+     "color": "#4ADE80"
+    }
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 1350,
+     "y": 520
+    },
+    {
+     "kind": "coffee",
+     "x": 620,
+     "y": 540
+    }
+   ],
+   "tagline": "Half saved, half enjoyed",
+   "tag_color": "#4ADE80",
+   "caption_color": "#4ADE80"
+  },
+  {
+   "say": "By thirty five, Arjun is saving about twenty five thousand rupees every month. Not because he earns more than Ravi. Just because he followed the rule.",
+   "type": "stat",
+   "label": "Arjun saves every month at 35",
+   "value": 25000,
+   "prefix": "₹",
+   "unit": "",
+   "sub": "same salary as Ravi",
+   "color": "#4ADE80",
+   "icon": "piggy"
+  },
+  {
+   "say": "Now let's compare them after twelve years. We'll assume both invest their savings every month at ten percent a year. That's just an example. Returns are never guaranteed.",
+   "type": "title",
+   "lines": [
+    "12 years later",
+    "assumed 10% a year"
+   ],
+   "highlight": 0,
+   "color": "#FBBF24"
+  },
+  {
+   "say": "At thirty five, Ravi has saved and grown about five and a half lakh rupees. Arjun has about twenty six lakh. Almost five times more.",
+   "type": "versus",
+   "title": "By age 35",
+   "left": {
+    "name": "Ravi",
+    "value": 553000,
+    "color": "#F87171",
+    "face": "s",
+    "arms": "shrug"
+   },
+   "right": {
+    "name": "Arjun",
+    "value": 2600000,
+    "color": "#4ADE80",
+    "face": "h",
+    "arms": "up"
+   },
+   "prefix": "₹"
+  },
+  {
+   "say": "And here's the best part. Arjun's lifestyle still grew a lot. At thirty five, he lives on about forty six thousand a month. Almost double what he started with. He didn't live like a monk.",
+   "type": "story",
+   "caption": "Arjun didn't suffer",
+   "figures": [
+    {
+     "name": "Arjun",
+     "face": "h",
+     "arms": "up",
+     "color": "#4ADE80",
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": 1350,
+     "y": 520
+    },
+    {
+     "kind": "car",
+     "x": 580,
+     "y": 690,
+     "s": 0.9
+    }
+   ],
+   "tagline": "Lifestyle almost 2x",
+   "tag_color": "#4ADE80",
+   "caption_color": "#4ADE80"
+  },
+  {
+   "say": "Now, if both just keep saving the same amounts till forty five, the gap explodes. Ravi reaches about nineteen lakh. Arjun crosses one point two crore.",
+   "type": "chart",
+   "title": "If both keep going till 45",
+   "series": [
+    {
+     "label": "Arjun ₹1.2 crore",
+     "color": "#4ADE80",
+     "points": [
+      0,
+      0.3,
+      0.8,
+      1.5,
+      2.6,
+      4.1,
+      6.1,
+      8.7,
+      12.2
+     ]
+    },
+    {
+     "label": "Ravi ₹19 lakh",
+     "color": "#F87171",
+     "points": [
+      0,
+      0.1,
+      0.25,
+      0.4,
+      0.55,
+      0.8,
+      1.1,
+      1.45,
+      1.9
+     ]
+    }
+   ],
+   "xlabels": [
+    [
+     0,
+     "23"
+    ],
+    [
+     0.5,
+     "35"
+    ],
+    [
+     1,
+     "45"
+    ]
+   ]
+  },
+  {
+   "say": "Same salary. Same raises. One simple rule. A difference of more than one crore rupees.",
+   "type": "stat",
+   "label": "The difference at 45",
+   "value": 10300000,
+   "prefix": "₹",
+   "unit": "",
+   "sub": "from one simple rule",
+   "color": "#4ADE80",
+   "icon": "piggy"
+  },
+  {
+   "say": "So how do you stop lifestyle inflation? Here are five simple fixes you can start this month.",
+   "type": "title",
+   "lines": [
+    "5 simple fixes",
+    "start this month"
+   ],
+   "highlight": 0,
+   "color": "#22D3EE"
+  },
+  {
+   "say": "Fix number one. The fifty percent raise rule. Every raise, every bonus, save at least half before you get used to it.",
+   "type": "story",
+   "caption": "Fix #1: Save half of every raise",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "hold",
+     "color": "#22D3EE"
+    }
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 1300,
+     "y": 520
+    }
+   ],
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "Fix number two. Make it automatic. Set your savings to move out on salary day, before you can spend it. What you don't see, you don't miss.",
+   "type": "story",
+   "caption": "Fix #2: Automate on salary day",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "point",
+     "color": "#22D3EE"
+    }
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 1300,
+     "y": 480,
+     "label": "1"
+    },
+    {
+     "kind": "note",
+     "x": 1520,
+     "y": 560,
+     "float": true
+    }
+   ],
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "For example, if your salary comes on the first, set up an automatic transfer on the second. A recurring deposit, or a monthly investment plan. Then spend whatever is left, without guilt.",
+   "type": "list",
+   "title": "Example: salary on the 1st",
+   "items": [
+    "1st: salary arrives",
+    "2nd: savings move out automatically",
+    "Rest of month: spend freely"
+   ],
+   "color": "#22D3EE"
+  },
+  {
+   "say": "Fix number three. One upgrade per raise. Want a better flat and a car? Pick one. Let the next raise pay for the next upgrade.",
+   "type": "story",
+   "caption": "Fix #3: One upgrade per raise",
+   "figures": [
+    {
+     "face": "n",
+     "arms": "shrug",
+     "color": "#22D3EE"
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": 620,
+     "y": 520,
+     "s": 0.9
+    },
+    {
+     "kind": "car",
+     "x": 1320,
+     "y": 640,
+     "s": 0.9
+    }
+   ],
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "Fix number four. Wait before big buys. For anything above ten thousand rupees, wait thirty days. If you still want it, then buy it, ideally without an EMI.",
+   "type": "story",
+   "caption": "Fix #4: The 30-day wait",
+   "figures": [
+    {
+     "face": "n",
+     "arms": "down",
+     "color": "#22D3EE"
+    }
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 1300,
+     "y": 480,
+     "label": "30"
+    }
+   ],
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "And fix number five. Track your savings rate, not your salary. Ask yourself every year: what percentage of my income am I saving? If that number isn't growing, lifestyle inflation is winning.",
+   "type": "story",
+   "caption": "Fix #5: Track your savings rate",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "up",
+     "color": "#22D3EE"
+    }
+   ],
+   "tagline": "Is your savings % growing?",
+   "tag_color": "#22D3EE",
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "Here's a quick example. If you earn fifty thousand and save five thousand, your savings rate is ten percent. Next year, aim for fifteen. Then twenty. Small steps, every year.",
+   "type": "list",
+   "title": "Your savings rate",
+   "items": [
+    "Earn ₹50,000, save ₹5,000 = 10%",
+    "Next year: 15%",
+    "Then: 20%"
+   ],
+   "color": "#22D3EE"
+  },
+  {
+   "say": "Now, what if you're already a Ravi? Lots of EMIs, high rent, and no savings. Don't panic. You can still turn it around.",
+   "type": "title",
+   "lines": [
+    "Already a Ravi?",
+    "You can still fix it"
+   ],
+   "highlight": 0,
+   "color": "#FBBF24"
+  },
+  {
+   "say": "Step one: write down every EMI and subscription you pay. Step two: stop adding new EMIs. Let the current ones finish. Step three: when each EMI ends, don't spend that money. Move the same amount into savings.",
+   "type": "list",
+   "title": "Your escape plan",
+   "items": [
+    "List every EMI",
+    "No new EMIs",
+    "Ended EMI = new savings"
+   ],
+   "color": "#22D3EE"
+  },
+  {
+   "say": "And from your very next raise, start with the fifty percent rule. Even if you start at thirty five, twenty years of saving can still build a big amount. The best time was yesterday. The next best time is your next salary day.",
+   "type": "story",
+   "caption": "Start from your next raise",
+   "figures": [
+    {
+     "face": "h",
+     "arms": "point",
+     "color": "#22D3EE"
+    }
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 1300,
+     "y": 480,
+     "label": "1"
+    }
+   ],
+   "tagline": "Next salary day = day one",
+   "tag_color": "#22D3EE",
+   "caption_color": "#22D3EE"
+  },
+  {
+   "say": "Quick recap. Lifestyle inflation is when spending grows as fast as your income. Watch out for EMIs, rent jumps, keeping up with friends, I deserve it spending, and raises with no plan.",
+   "type": "list",
+   "title": "The 5 traps",
+   "items": [
+    "The EMI trap",
+    "The rent jump",
+    "Keeping up with friends",
+    "\"I deserve it\"",
+    "No plan for the raise"
+   ],
+   "color": "#F87171"
+  },
+  {
+   "say": "And the fixes: save half of every raise, automate it on salary day, one upgrade per raise, wait thirty days before big buys, and track your savings rate.",
+   "type": "list",
+   "title": "The 5 fixes",
+   "items": [
+    "Save half of every raise",
+    "Automate on salary day",
+    "One upgrade per raise",
+    "30-day wait",
+    "Track your savings rate"
+   ],
+   "color": "#4ADE80"
+  },
+  {
+   "say": "One reminder. The returns in this video are examples, not promises. Markets go up and down. But the habit of saving half of every raise works no matter where you invest. Please do your own research before investing.",
+   "type": "title",
+   "lines": [
+    "Returns: examples only",
+    "The habit: always works"
+   ],
+   "highlight": 1,
+   "color": "#4ADE80"
+  },
+  {
+   "say": "You don't have to live like a monk. Enjoy your raises. Just enjoy half of them.",
+   "type": "title",
+   "lines": [
+    "Enjoy your raises",
+    "just half of them"
+   ],
+   "highlight": 1,
+   "color": "#4ADE80"
+  },
+  {
+   "say": "So, are you a Ravi or an Arjun right now? Tell me honestly in the comments. And subscribe to Paisa Simple, for money lessons, made simple.",
+   "type": "cta",
+   "lines": [
+    "Ravi or Arjun?",
+    "Comment below"
+   ],
+   "button": "SUBSCRIBE"
+  }
+ ]
+}
