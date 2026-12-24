@@ -639,3 +639,50 @@ def frames(spec, idx, dur, n):
         c = cairo.Context(s); p_draw(c, spec, idx, i / FPS, dur); s.flush()
         a = np.frombuffer(s.get_data(), np.uint8).reshape(PH, PW, 4)
         yield RGBFrame(a[:, :, [2, 1, 0]].tobytes())
+
+# ---------- HOOK scene (first 1-3 s): bold slam, shake, rays, stamp ----------
+def p_hook(c, sc, lt, dur, idx):
+    # sunburst
+    g = cairo.RadialGradient(PW / 2, 760, 50, PW / 2, 760, 1300); g.add_color_stop_rgb(0, *hexc(sc.get("bg1", "#FDE047"))); g.add_color_stop_rgb(1, *hexc(sc.get("bg2", "#FB923C")))
+    c.set_source(g); c.paint()
+    c.save(); c.translate(PW / 2, 760); c.rotate(lt * 0.35)
+    for i in range(16):
+        a0 = i * 2 * math.pi / 16; rgb(c, "#FFFFFF", 0.16); c.new_path(); c.move_to(0, 0)
+        c.line_to(math.cos(a0) * 1800, math.sin(a0) * 1800); c.line_to(math.cos(a0 + 0.19) * 1800, math.sin(a0 + 0.19) * 1800); c.close_path(); c.fill()
+    c.restore()
+    # shake in the first 0.5 s and at the stamp moment
+    sh = 0
+    if lt < 0.45: sh = (0.45 - lt) * 40
+    st = sc.get("stamp_at", 0.7)
+    if st < lt < st + 0.3: sh = (st + 0.3 - lt) * 50
+    c.save(); c.translate(math.sin(lt * 90) * sh, math.cos(lt * 77) * sh)
+    # big word: visible from frame 0 (starts at 1.6x and settles)
+    word = sc.get("word", "STOP!")
+    k = 1.6 - 0.6 * ease(lt / 0.25)
+    c.save(); c.translate(PW / 2, 470); c.scale(k, k); c.rotate(-0.06)
+    fs = 230
+    while tw(c, word, fs) > 900 and fs > 60: fs -= 6
+    text(c, word, 8, 12, fs, "#7C2D12", a=0.35); text(c, word, 0, 0, fs, sc.get("word_color", RED)); c.restore()
+    # line under it
+    if sc.get("line"):
+        a = ease((lt - 0.25) / 0.3)
+        for j, ln in enumerate(wrap(c, sc["line"], 64, 940)):
+            c.save(); c.translate(PW / 2, 620 + j * 80); text(c, ln, 0, 0, 64, INK, a=a, maxw=960); c.restore()
+    # stamp
+    if sc.get("stamp"):
+        ks = back((lt - st) / 0.28)
+        if ks > 0:
+            c.save(); c.translate(PW / 2 + 200, 900); c.rotate(-0.18); s2 = 1 + 1.5 * (1 - clamp((lt - st) / 0.18)); c.scale(s2 * ks, s2 * ks)
+            fs = 120; wdt = tw(c, sc["stamp"], fs)
+            rgb(c, "#FFFFFF"); c.new_path(); rr(c, -wdt / 2 - 40, -fs - 10, wdt + 80, fs + 60, 30); c.fill()
+            c.set_line_width(12); rgb(c, RED); c.new_path(); rr(c, -wdt / 2 - 40, -fs - 10, wdt + 80, fs + 60, 30); c.stroke()
+            text(c, sc["stamp"], 0, 12, fs, RED); c.restore()
+    # panicking character, bouncing
+    bob = -abs(math.sin(lt * 7)) * 25
+    character(c, 300, 1400 + bob, 1.0, sc.get("char", "ravi"), sc.get("pose", "head"), "shock", lt + 0.5)
+    for i in range(3):  # sweat drops
+        ph = (lt * 1.6 + i * 0.33) % 1
+        rgb(c, "#38BDF8", 1 - ph); c.new_path(); c.arc(300 + 140 + i * 25, 1400 - 640 + ph * 120 + i * 20, 12, 0, 7); c.fill()
+    c.restore()
+
+P_SCENES["hook"] = p_hook

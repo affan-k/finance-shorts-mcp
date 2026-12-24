@@ -105,3 +105,4 @@ The hand-drawn sketch style is retired (low views). Every video now uses `"style
 - Build at least half the scenes as `story` scenes with characters: a little story (Ravi makes a mistake, Arjun shows the fix) keeps people watching.
 - Portrait coordinates: canvas 1080x1920, floor at y=1330; keep important things between y=200 and y=1450 (the YouTube buttons cover the bottom right).
 - Examples: examples/spec_toon_short_itr.json (Short), examples/spec_toon_long_lifestyle.json (long). No hand credit is needed for toon videos.
+- ALWAYS open with a `hook` scene (first 2-3 s): `{"type":"hook","word":"STOP!","line":"...","stamp":"₹5,000","char":"ravi","pose":"head"}` with a punchy first line ("Stop!", "Wait!", "Don't do this!"), a shocking number or loss as the stamp, and a panicking character. It is visible from the very first frame, which is what people see while scrolling.
