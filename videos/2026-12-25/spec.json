@@ -1,0 +1,193 @@
+{
+ "title": "Zero-Balance Account With Free Debit Card? Your RBI Right",
+ "style": "toon",
+ "tag": "ZERO BALANCE",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Stop! Still paying fines for not keeping minimum balance in your bank account?",
+   "type": "hook",
+   "word": "STOP!",
+   "line": "Minimum balance fines?",
+   "stamp": "FINE",
+   "stamp_at": 0.8,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Ravi's balance dipped, and the bank cut a penalty. Again.",
+   "type": "story",
+   "caption": "Balance dipped? Penalty.",
+   "tagline": "Every single month",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 40,
+     "dy": -70,
+     "label": "FINE"
+    },
+    {
+     "kind": "coin",
+     "x": 860,
+     "y": 900,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "Arjun pays zero. He has a basic savings account, called B S B D. And stay till the end for the one catch.",
+   "type": "story",
+   "caption": "Arjun pays ₹0 in fines",
+   "tagline": "Basic Savings (BSBD)",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "wave"
+    }
+   ],
+   "xs": [
+    360
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 800,
+     "y": 1080,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Under R B I rules, this account needs no minimum balance at all.",
+   "type": "title",
+   "lines": [
+    "Minimum balance needed:",
+    "ZERO"
+   ],
+   "highlight": 1,
+   "color": "#16A34A",
+   "char": "arjun",
+   "pose": "point",
+   "expr": "happy"
+  },
+  {
+   "say": "And it comes free: a debit card with no annual fee, twenty five cheque leaves a year, and net and mobile banking.",
+   "type": "list",
+   "title": "Free with BSBD",
+   "color": "#0891B2",
+   "items": [
+    "Debit card, ₹0 annual fee",
+    "25 cheque leaves a year",
+    "Net + mobile banking"
+   ]
+  },
+  {
+   "say": "You get at least four free withdrawals a month, and U P I payments don't count in those four.",
+   "type": "story",
+   "caption": "4 free withdrawals a month",
+   "tagline": "UPI doesn't count",
+   "tag_color": "#7C3AED",
+   "figures": [
+    {
+     "char": "priya",
+     "face": "h",
+     "arms": "point"
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "chat",
+     "x": 790,
+     "y": 900,
+     "s": 1.1,
+     "label": "UPI: not counted"
+    }
+   ]
+  },
+  {
+   "say": "Already have a savings account? Ask your bank in writing to convert it. They must do it within seven days.",
+   "type": "story",
+   "caption": "Convert your account",
+   "tagline": "Bank must do it in 7 days",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 40,
+     "dy": -70,
+     "label": "BSBD"
+    },
+    {
+     "kind": "calendar",
+     "x": 860,
+     "y": 980,
+     "label": "7"
+    }
+   ]
+  },
+  {
+   "say": "The catch? Only one B S B D account per person, across all banks. And it's for regular commercial banks.",
+   "type": "story",
+   "caption": "The catch",
+   "tagline": "Only ONE BSBD, across all banks",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "shrug"
+    },
+    {
+     "char": "arjun",
+     "face": "n",
+     "arms": "point",
+     "flip": true
+    }
+   ],
+   "props": [],
+   "xs": [
+    250,
+    840
+   ]
+  },
+  {
+   "say": "Share this with someone paying balance fines, and follow Paisa Simple for more.",
+   "type": "cta",
+   "lines": [
+    "Share with someone",
+    "paying balance fines"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
