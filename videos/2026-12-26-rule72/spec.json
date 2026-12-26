@@ -1,0 +1,175 @@
+{
+ "style": "toon",
+ "title": "When Will Your Money Double? The Rule of 72 in 10 Seconds",
+ "tag": "RULE OF 72",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! When will your money double? There's a ten second trick.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "When will your money double?",
+   "stamp": "2×",
+   "stamp_at": 0.8,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Ravi has one lakh rupees in a fixed deposit. When will it become two lakh?",
+   "type": "story",
+   "caption": "₹1 lakh to ₹2 lakh. When?",
+   "tagline": "No idea",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bag",
+     "x": 830,
+     "y": 1050,
+     "s": 1.2,
+     "label": "₹1 lakh"
+    }
+   ]
+  },
+  {
+   "say": "Use the rule of seventy two. And stay till the end, because it also shows how fast your money shrinks.",
+   "type": "story",
+   "caption": "The Rule of 72",
+   "tagline": "Works both ways",
+   "tag_color": "#7C3AED",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "wave",
+     "walk": -300
+    }
+   ]
+  },
+  {
+   "say": "Divide seventy two by the yearly interest rate. That's roughly how many years it takes to double.",
+   "type": "story",
+   "caption": "72 ÷ interest rate",
+   "tagline": "= years to double",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "laptop",
+     "x": 790,
+     "y": 1000,
+     "s": 1.25,
+     "label": "72 ÷ 7 ≈ 10"
+    }
+   ]
+  },
+  {
+   "say": "At seven percent, seventy two divided by seven is about ten years.",
+   "type": "stat",
+   "label": "At 7% a year",
+   "value": 10,
+   "prefix": "",
+   "unit": " years",
+   "sub": "72 ÷ 7 ≈ 10 years to double",
+   "color": "#16A34A",
+   "char": "ravi",
+   "expr": "happy",
+   "pose": "up"
+  },
+  {
+   "say": "At four percent? About eighteen years.",
+   "type": "stat",
+   "label": "At 4% a year",
+   "value": 18,
+   "prefix": "",
+   "unit": " years",
+   "sub": "72 ÷ 4 = 18 years to double",
+   "color": "#EA580C",
+   "char": "priya",
+   "expr": "shock",
+   "pose": "shrug"
+  },
+  {
+   "say": "Now the twist. It works for inflation too. If prices rise six percent a year, they double in about twelve years. So the same money buys half as much.",
+   "type": "story",
+   "caption": "Inflation 6%? 72 ÷ 6 = 12",
+   "tagline": "Prices double in ~12 years",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "head"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coin",
+     "x": 220,
+     "y": 980,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 840,
+     "y": 900,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "So always compare your interest rate with inflation. That gap is what really grows your money.",
+   "type": "story",
+   "caption": "Compare: rate vs inflation",
+   "tagline": "The gap is what grows",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50,
+     "label": "RATE"
+    }
+   ]
+  },
+  {
+   "say": "Quick test. At eight percent, how many years to double? Comment your answer, and follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "At 8%, how many years?",
+    "Comment your answer!"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}

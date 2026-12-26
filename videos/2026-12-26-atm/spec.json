@@ -1,0 +1,146 @@
+{
+ "style": "toon",
+ "title": "Checking Balance at the ATM Uses a Free Transaction? RBI ATM Rules",
+ "tag": "ATM RULES",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! That balance check at the ATM? It can use up one of your free transactions.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "That ATM balance check?",
+   "stamp": "-1 FREE",
+   "stamp_at": 0.8,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "At your own bank's ATM, you get five free transactions a month. And RBI's latest rules count balance checks too.",
+   "type": "story",
+   "caption": "Own bank ATM: 5 free a month",
+   "tagline": "Balance checks count too",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "say": "After that, each one can cost up to twenty three rupees, plus tax. And stay till the end, for what to do if the ATM eats your money.",
+   "type": "story",
+   "caption": "After that: up to ₹23 + tax",
+   "tagline": "Every single time",
+   "tag_color": "#EA580C",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coin",
+     "x": 220,
+     "y": 980,
+     "fall": true
+    },
+    {
+     "kind": "coin",
+     "x": 860,
+     "y": 1030,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "Using another bank's ATM? Only three free in big metros like Mumbai, Delhi and Bengaluru. Five in other cities.",
+   "type": "stat",
+   "label": "Other bank ATM, metro city",
+   "value": 3,
+   "prefix": "",
+   "unit": " free",
+   "sub": "5 free in other cities",
+   "color": "#0891B2",
+   "char": "priya",
+   "expr": "shock",
+   "pose": "shrug"
+  },
+  {
+   "say": "The easy fix? Check your balance on your bank's app instead. Save ATM visits for cash.",
+   "type": "story",
+   "caption": "Check balance on your app",
+   "tagline": "Save ATM visits for cash",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50,
+     "label": "BALANCE"
+    }
+   ]
+  },
+  {
+   "say": "And if the ATM didn't give cash, but your account was debited? Your bank must refund it within five days, or pay you one hundred rupees for every day of delay.",
+   "type": "story",
+   "caption": "No cash, but money debited?",
+   "tagline": "Refund in 5 days or ₹100/day",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "priya",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "₹100"
+    }
+   ]
+  },
+  {
+   "say": "Share this with someone who checks their balance at every ATM. And follow Paisa Simple for money rules, made simple.",
+   "type": "cta",
+   "lines": [
+    "Share with someone",
+    "who checks balance at ATMs"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
