@@ -1,0 +1,206 @@
+{
+ "style": "toon",
+ "title": "Cash From Your Credit Card? Interest Starts on Day 1",
+ "tag": "CREDIT CARD CASH",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! Cash from your credit card? Interest starts the same day.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Cash from your credit card?",
+   "stamp": "DAY 1",
+   "stamp_at": 0.8,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Rent was due, so Ravi took ten thousand rupees from an ATM with his credit card.",
+   "type": "story",
+   "caption": "₹10,000 cash... on a credit card",
+   "tagline": "Rent was due",
+   "tag_color": "#EA580C",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "hold",
+     "scale": 1.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -50
+    },
+    {
+     "kind": "house",
+     "x": 850,
+     "y": 1180,
+     "s": 1.0,
+     "label": "RENT"
+    }
+   ],
+   "xs": [
+    360
+   ]
+  },
+  {
+   "say": "A free loan? No. Stay till the end for a card change from January first.",
+   "type": "story",
+   "caption": "A free loan? NOT free",
+   "tagline": "+ a 1 Jan change at the end",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "shrug"
+    },
+    {
+     "char": "arjun",
+     "face": "s",
+     "arms": "point"
+    }
+   ]
+  },
+  {
+   "say": "First, a cash fee of two and a half percent or more. Two hundred and fifty rupees, gone.",
+   "type": "story",
+   "caption": "Cash fee: 2.5% or more",
+   "tagline": "₹250+ gone instantly",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50,
+     "label": "-₹250"
+    }
+   ]
+  },
+  {
+   "say": "Second, no interest free days. Interest starts the day you withdraw. On SBI Card's regular cards, three point seven five percent a month.",
+   "type": "story",
+   "caption": "No interest-free days on cash",
+   "tagline": "3.75% a month (SBI Card)",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "head"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coin",
+     "x": 220,
+     "y": 980,
+     "fall": true
+    },
+    {
+     "kind": "coin",
+     "x": 860,
+     "y": 1030,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 820,
+     "y": 860,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "One month later, that ten thousand cost him over six hundred rupees, plus GST.",
+   "type": "stat",
+   "label": "Cost of ₹10,000 for 1 month",
+   "value": 625,
+   "sub": "₹250 fee + ₹375 interest, + GST",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "Arjun's way? Keep an emergency fund and pay by UPI from savings. Took cash already? Repay it fast.",
+   "type": "story",
+   "caption": "Use your own savings",
+   "tagline": "Took cash? Repay it fast",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "hold",
+     "scale": 1.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50,
+     "label": "UPI"
+    },
+    {
+     "kind": "piggy",
+     "x": 850,
+     "y": 1180,
+     "s": 1.0,
+     "label": "SAVINGS"
+    }
+   ],
+   "xs": [
+    360
+   ]
+  },
+  {
+   "say": "And from January, Canara Bank cuts its card cash limit to twenty percent of your limit, or twenty thousand rupees, if lower.",
+   "type": "title",
+   "lines": [
+    "Canara Bank, from 1 Jan:",
+    "Card cash limit cut to",
+    "20% or ₹20,000",
+    "(whichever is lower)"
+   ],
+   "highlight": 2,
+   "color": "#0891B2",
+   "char": "priya",
+   "pose": "point",
+   "expr": "neutral"
+  },
+  {
+   "say": "Share this with a friend who does this. Follow Paisa Simple for more.",
+   "type": "cta",
+   "lines": [
+    "Share with a friend",
+    "who does this"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
