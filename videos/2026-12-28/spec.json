@@ -1,0 +1,220 @@
+{
+ "style": "toon",
+ "title": "No-Cost EMI Isn't Always Free. The ₹3,800 Math",
+ "tag": "NO-COST EMI",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.18,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! No-cost EMI? It can still cost you nearly four thousand rupees.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "\"No-cost\" EMI can still cost",
+   "stamp": "₹3,800",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Ravi bought a sixty thousand rupee phone. Six EMIs of ten thousand. Zero interest, right?",
+   "type": "story",
+   "caption": "₹60,000 phone on 6 EMIs",
+   "tagline": "\"Zero interest!\"",
+   "tag_color": "#EA580C",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "hold",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    360
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50
+    },
+    {
+     "kind": "calendar",
+     "x": 840,
+     "y": 1080,
+     "s": 1.1,
+     "label": "6 EMIs"
+    }
+   ]
+  },
+  {
+   "say": "Not quite. Stay till the end for one question to ask before you pay.",
+   "type": "story",
+   "caption": "Is it really free?",
+   "tagline": "1 question at the end",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "shrug"
+    },
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point"
+    }
+   ]
+  },
+  {
+   "say": "The interest isn't gone. The shop gives it as a discount, and the bank charges it back in your EMIs.",
+   "type": "story",
+   "caption": "Interest is hidden, not gone",
+   "tagline": "Discount in, interest back",
+   "tag_color": "#7C3AED",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 800,
+     "y": 1000,
+     "s": 1.3,
+     "label": "EMI"
+    }
+   ]
+  },
+  {
+   "say": "But eighteen percent GST on that interest isn't waived. About five hundred rupees.",
+   "type": "stat",
+   "label": "18% GST on the interest",
+   "value": 490,
+   "sub": "paid by you, on ₹2,700 interest",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "shrug"
+  },
+  {
+   "say": "Then a processing fee. One bank charges two ninety nine, plus GST.",
+   "type": "story",
+   "caption": "Processing fee + GST",
+   "tagline": "e.g. ₹299 + GST",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "FEE"
+    }
+   ]
+  },
+  {
+   "say": "The big one: some sales give an instant discount only on full payment. Arjun paid upfront and got three thousand off.",
+   "type": "story",
+   "caption": "Pay in full: ₹3,000 off",
+   "tagline": "No discount on EMI",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "up",
+     "anim": "jump"
+    },
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "down"
+    }
+   ],
+   "props": [
+    {
+     "kind": "coin",
+     "x": 545,
+     "y": 1250,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 545,
+     "y": 1150,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "Ravi paid about three thousand eight hundred more.",
+   "type": "stat",
+   "label": "Ravi paid extra",
+   "value": 3840,
+   "sub": "GST + fee + lost discount",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "So before you pay, ask: what's the price if I pay today? Compare it with all the EMIs added up.",
+   "type": "story",
+   "caption": "\"Price if I pay today?\"",
+   "tagline": "Compare with total EMIs",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "laptop",
+     "x": 800,
+     "y": 1000,
+     "s": 1.25,
+     "label": "Pay-today price?"
+    }
+   ]
+  },
+  {
+   "say": "Shopping in the New Year sale? Share this, and follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Shopping in a sale?",
+    "Share this first"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
