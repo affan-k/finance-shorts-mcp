@@ -1,0 +1,198 @@
+{
+ "style": "toon",
+ "tag": "CAR PRICE HIKE",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! Buying a car before prices go up on January first?",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Buying a car before 1 Jan?",
+   "stamp": "₹30,000",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Many carmakers raise prices in January. Some models, by up to thirty thousand rupees.",
+   "type": "story",
+   "caption": "Car prices up from January",
+   "tagline": "Up to ₹30,000 more",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "shrug"
+    }
+   ],
+   "xs": [
+    300
+   ],
+   "props": [
+    {
+     "kind": "car",
+     "x": 790,
+     "y": 1250,
+     "s": 1.5
+    },
+    {
+     "kind": "calendar",
+     "x": 800,
+     "y": 900,
+     "s": 1.2,
+     "label": "1",
+     "float": true
+    }
+   ]
+  },
+  {
+   "say": "So Ravi, on sixty thousand a month, rushes into an eight lakh car with a seven year loan. Stay till the end for what that rush really costs.",
+   "type": "story",
+   "caption": "Ravi earns ₹60,000 a month",
+   "tagline": "₹8 lakh car, 7-year loan",
+   "tag_color": "#EA580C",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "xs": [
+    300
+   ],
+   "props": [
+    {
+     "kind": "car",
+     "x": 790,
+     "y": 1250,
+     "s": 1.5
+    },
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "LOAN"
+    }
+   ]
+  },
+  {
+   "say": "His E M I? About twelve thousand. One fifth of his salary, before fuel and insurance.",
+   "type": "stat",
+   "label": "Ravi's EMI, about",
+   "value": 12067,
+   "sub": "20% of salary, before fuel and insurance",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "Arjun earns the same, but first checks a thumb rule: twenty, four, ten.",
+   "type": "story",
+   "caption": "Arjun checks one rule first",
+   "tagline": "20 / 4 / 10",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point"
+    }
+   ],
+   "xs": [
+    300
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 800,
+     "y": 1000,
+     "s": 1.5,
+     "float": true
+    }
+   ]
+  },
+  {
+   "say": "Twenty percent down. A loan of four years at most. And all car costs under ten percent of income.",
+   "type": "list",
+   "title": "The 20/4/10 rule",
+   "items": [
+    "20% down payment",
+    "Loan for 4 years max",
+    "Car costs under 10% of income"
+   ],
+   "color": "#16A34A"
+  },
+  {
+   "say": "That's about six thousand a month. So Arjun picks a cheaper car, and saves a bigger down payment.",
+   "type": "story",
+   "caption": "10% of ₹60,000 = ₹6,000",
+   "tagline": "Cheaper car, bigger down payment",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "wave"
+    }
+   ],
+   "xs": [
+    300
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 800,
+     "y": 1150,
+     "s": 1.4
+    },
+    {
+     "kind": "coin",
+     "x": 700,
+     "y": 820,
+     "s": 1.2,
+     "fall": true
+    },
+    {
+     "kind": "coin",
+     "x": 900,
+     "y": 760,
+     "s": 1.2,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "And Ravi? He rushed to save thirty thousand, but pays over two and a half lakh in interest.",
+   "type": "title",
+   "lines": [
+    "Saved ₹30,000",
+    "Paid ₹2.6 lakh",
+    "in interest"
+   ],
+   "highlight": 1,
+   "color": "#E11D48",
+   "char": "ravi",
+   "pose": "shrug",
+   "expr": "worried"
+  },
+  {
+   "say": "Buying a car? Share this, and follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Buying a car?",
+    "Check 20/4/10 first"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
