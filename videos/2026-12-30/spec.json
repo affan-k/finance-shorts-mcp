@@ -1,0 +1,187 @@
+{
+ "style": "toon",
+ "title": "UPI Money Cut But Not Received? Your Bank Owes You ₹100 a Day",
+ "tag": "FAILED UPI?",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.2,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! UPI money cut, but never reached? Your bank may owe you a hundred rupees a day.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Money cut, never reached?",
+   "stamp": "₹100/day",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Ravi paid two thousand rupees rent on UPI. Money gone, but his landlord got nothing.",
+   "type": "story",
+   "caption": "₹2,000 debited...",
+   "tagline": "...but not received",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "hold"
+    },
+    {
+     "char": "kabir",
+     "face": "s",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50
+    }
+   ]
+  },
+  {
+   "say": "Don't just wait. There's an RBI rule. And stay till the end, for what to do if the bank won't pay.",
+   "type": "story",
+   "caption": "Don't just wait!",
+   "tagline": "1 last step at the end",
+   "tag_color": "#7C3AED",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "shrug"
+    },
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point"
+    }
+   ]
+  },
+  {
+   "say": "A failed UPI or IMPS transfer must be reversed by the next day. T plus one.",
+   "type": "story",
+   "caption": "Failed UPI / IMPS transfer",
+   "tagline": "Refund by T+1 day",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 800,
+     "y": 1040,
+     "s": 1.25,
+     "label": "T+1"
+    }
+   ]
+  },
+  {
+   "say": "Late? The bank pays you a hundred rupees for every extra day. Automatically.",
+   "type": "stat",
+   "label": "Bank pays you, per day late",
+   "value": 100,
+   "sub": "automatically, no complaint needed",
+   "color": "#16A34A",
+   "char": "arjun",
+   "expr": "happy",
+   "pose": "up"
+  },
+  {
+   "say": "ATM debited you, but no cash? The bank gets five days, then the same hundred a day.",
+   "type": "story",
+   "caption": "ATM: no cash, still debited?",
+   "tagline": "Refund by T+5, then ₹100/day",
+   "tag_color": "#EA580C",
+   "figures": [
+    {
+     "char": "priya",
+     "face": "o",
+     "arms": "shrug",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 800,
+     "y": 1000,
+     "s": 1.3,
+     "float": true,
+     "label": "₹0"
+    }
+   ]
+  },
+  {
+   "say": "Still not paid? Complain in your UPI app or bank, and save the reference number.",
+   "type": "story",
+   "caption": "Complain in the app or bank",
+   "tagline": "Save the reference no.",
+   "tag_color": "#0891B2",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "hold",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    360
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -50
+    }
+   ]
+  },
+  {
+   "say": "Last step: if the bank doesn't fix it, complain to the RBI Ombudsman online. It's free.",
+   "type": "title",
+   "lines": [
+    "No fix?",
+    "RBI Ombudsman",
+    "online, free"
+   ],
+   "highlight": 1,
+   "color": "#16A34A",
+   "char": "arjun",
+   "pose": "point",
+   "expr": "happy"
+  },
+  {
+   "say": "Share this with someone who pays rent on UPI, and follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Share with someone",
+    "who pays on UPI"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
