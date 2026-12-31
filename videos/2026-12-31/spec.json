@@ -1,0 +1,219 @@
+{
+ "title": "Your 2027 'Surprise' Bills Aren't Surprises. The ₹3,000 Fix",
+ "style": "toon",
+ "tag": "2027 MONEY PLAN",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! Thirty six thousand rupees of bills are coming in twenty twenty seven. You already know them.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Bills you already know are coming",
+   "stamp": "₹36,000",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Last March, Ravi's insurance renewal came. Twelve thousand rupees. Nothing saved.",
+   "type": "story",
+   "caption": "Insurance renewal: ₹12,000",
+   "tagline": "Nothing saved",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "o",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "DUE"
+    }
+   ]
+  },
+  {
+   "say": "So he swiped his credit card. Then Diwali. Then a wedding.",
+   "type": "story",
+   "caption": "Swipe. Swipe. Swipe.",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 860,
+     "y": 820,
+     "s": 1.1,
+     "fall": true
+    },
+    {
+     "kind": "bag",
+     "x": 200,
+     "y": 860,
+     "s": 1.1,
+     "fall": true
+    },
+    {
+     "kind": "calendar",
+     "x": 860,
+     "y": 1180,
+     "s": 1.0,
+     "label": "31"
+    }
+   ]
+  },
+  {
+   "say": "Stay till the end for the trick that stops this.",
+   "type": "title",
+   "lines": [
+    "One simple trick",
+    "stops this"
+   ],
+   "highlight": 1,
+   "color": "#16A34A",
+   "char": "arjun",
+   "pose": "point",
+   "expr": "happy"
+  },
+  {
+   "say": "Can't pay the card in full? Many banks charge up to three point seven five percent a month. About forty five percent a year.",
+   "type": "stat",
+   "label": "Card interest, per year",
+   "value": 45,
+   "prefix": "",
+   "unit": "%",
+   "sub": "up to 3.75% a month at many banks",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "Arjun lists every yearly bill. Insurance, Diwali, bike service, weddings.",
+   "type": "story",
+   "caption": "Arjun lists every yearly bill",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 800,
+     "y": 760,
+     "s": 1.3,
+     "label": "₹36K"
+    },
+    {
+     "kind": "calendar",
+     "x": 800,
+     "y": 1100,
+     "s": 1.0,
+     "label": "12"
+    }
+   ],
+   "tagline": "Total: ₹36,000",
+   "tag_color": "#0891B2"
+  },
+  {
+   "say": "Thirty six thousand, divided by twelve. Just three thousand a month.",
+   "type": "stat",
+   "label": "₹36,000 ÷ 12 months",
+   "value": 3000,
+   "sub": "every salary day",
+   "color": "#16A34A",
+   "char": "arjun",
+   "expr": "happy",
+   "pose": "cheer"
+  },
+  {
+   "say": "That's the trick, a sinking fund. Every salary day, three thousand goes to a separate account or a recurring deposit.",
+   "type": "story",
+   "caption": "The trick: a sinking fund",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 60,
+     "dy": -40,
+     "s": 1.0
+    },
+    {
+     "kind": "coin",
+     "x": 220,
+     "y": 760,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 860,
+     "y": 760,
+     "fall": true
+    }
+   ],
+   "tagline": "₹3,000 every month",
+   "tag_color": "#16A34A"
+  },
+  {
+   "say": "So when the bill comes, the money's ready. No card. No interest.",
+   "type": "story",
+   "caption": "Bill comes? Money's ready.",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "up",
+     "anim": "jump"
+    },
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "wave"
+    }
+   ],
+   "tagline": "No card. No interest.",
+   "tag_color": "#16A34A"
+  },
+  {
+   "say": "Comment your biggest yearly bill, and follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Your biggest",
+    "yearly bill?"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
