@@ -1,0 +1,133 @@
+{
+ "style": "toon",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "music_style": "upbeat",
+ "tag": "CAR BUYING RULE",
+ "scenes": [
+  {
+   "say": "Wait! Buying a car this year? This one mistake can cost you over three lakh rupees in interest.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Buying a car this year?",
+   "stamp": "₹3 lakh",
+   "char": "ravi",
+   "pose": "head",
+   "stamp_at": 0.9
+  },
+  {
+   "say": "Ravi earns sixty thousand a month. He buys a ten lakh rupee car, pays just one lakh down, and takes a seven year loan.",
+   "type": "story",
+   "caption": "Ravi earns ₹60,000",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "car",
+     "x": 790,
+     "y": 1160,
+     "s": 1.4
+    }
+   ],
+   "tagline": "7-year loan!",
+   "tag_color": "#EA580C",
+   "xs": [
+    300
+   ]
+  },
+  {
+   "say": "His EMI? About fourteen and a half thousand rupees a month. Almost a quarter of his salary. And that's before fuel and insurance.",
+   "type": "stat",
+   "label": "Ravi's EMI every month",
+   "value": 14480,
+   "sub": "almost 1/4 of his salary",
+   "color": "#EA580C",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "shrug"
+  },
+  {
+   "say": "Over seven years, he pays more than three lakh rupees just in interest, at an assumed nine percent rate.",
+   "type": "stat",
+   "label": "Total interest in 7 years",
+   "value": 316334,
+   "sub": "at an assumed 9% rate",
+   "color": "#E11D48",
+   "char": "ravi",
+   "expr": "sad",
+   "pose": "sad"
+  },
+  {
+   "say": "Arjun follows a simple rule of thumb that many experts suggest. The twenty, four, ten rule.",
+   "type": "title",
+   "lines": [
+    "Arjun uses the",
+    "20/4/10 rule"
+   ],
+   "highlight": 1,
+   "color": "#16A34A",
+   "char": "arjun",
+   "pose": "point",
+   "expr": "happy"
+  },
+  {
+   "say": "Pay at least twenty percent down. Take a loan of four years or less. And keep all car costs, the EMI, fuel and insurance, under ten percent of your income.",
+   "type": "list",
+   "title": "The 20/4/10 rule",
+   "items": [
+    "20% down payment",
+    "Loan: 4 years or less",
+    "All car costs under 10% of income"
+   ],
+   "color": "#16A34A"
+  },
+  {
+   "say": "On sixty thousand a month, that's about six thousand rupees for everything car related. So Arjun picks a cheaper car, or a good used one, and keeps saving.",
+   "type": "story",
+   "caption": "₹60,000 salary = ₹6,000 for car",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point"
+    }
+   ],
+   "props": [
+    {
+     "kind": "car",
+     "x": 800,
+     "y": 1200,
+     "s": 1.05
+    },
+    {
+     "kind": "piggy",
+     "x": 810,
+     "y": 860,
+     "float": true
+    }
+   ],
+   "tagline": "No stress, still saving",
+   "tag_color": "#16A34A",
+   "xs": [
+    300
+   ],
+   "caption_color": "#16A34A"
+  },
+  {
+   "say": "Know someone planning a car this year? Share this with them. And follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Planning a car?",
+    "Try 20/4/10 first"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}

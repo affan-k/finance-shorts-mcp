@@ -1,0 +1,147 @@
+{
+ "style": "toon",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "music_style": "upbeat",
+ "tag": "WEDDING LOAN",
+ "scenes": [
+  {
+   "say": "Wait! Taking a loan for a wedding? Here's what it really costs.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Taking a loan for a wedding?",
+   "stamp": "₹1.15 lakh",
+   "char": "ravi",
+   "pose": "head",
+   "stamp_at": 0.9
+  },
+  {
+   "say": "Ravi and Priya want a big wedding. So Ravi takes a five lakh rupee personal loan.",
+   "type": "story",
+   "caption": "Ravi & Priya's big day",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "cheer"
+    },
+    {
+     "char": "priya",
+     "face": "h",
+     "arms": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 540,
+     "y": 700,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 300,
+     "y": 620,
+     "fall": true
+    },
+    {
+     "kind": "note",
+     "x": 780,
+     "y": 660,
+     "fall": true
+    }
+   ],
+   "tagline": "₹5 lakh loan",
+   "tag_color": "#EA580C"
+  },
+  {
+   "say": "At an assumed fourteen percent for three years, the EMI is about seventeen thousand rupees a month.",
+   "type": "stat",
+   "label": "EMI for 3 years",
+   "value": 17089,
+   "sub": "at an assumed 14% rate",
+   "color": "#EA580C",
+   "char": "ravi",
+   "expr": "shock",
+   "pose": "shrug"
+  },
+  {
+   "say": "In total, they pay more than one lakh fifteen thousand rupees just in interest. For one day.",
+   "type": "stat",
+   "label": "Paid only as interest",
+   "value": 115197,
+   "sub": "for a one-day party",
+   "color": "#E11D48",
+   "char": "priya",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "And they start married life with a big EMI, every month, for three years.",
+   "type": "title",
+   "lines": [
+    "Married life starts",
+    "with an EMI"
+   ],
+   "highlight": 1,
+   "color": "#E11D48",
+   "char": "ravi",
+   "pose": "sad",
+   "expr": "sad"
+  },
+  {
+   "say": "Arjun does it differently. He saves for the wedding in advance, and spends only what he has saved.",
+   "type": "story",
+   "caption": "Arjun saves first",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point"
+    }
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 800,
+     "y": 1000,
+     "s": 1.1
+    },
+    {
+     "kind": "calendar",
+     "x": 800,
+     "y": 700,
+     "label": "12"
+    }
+   ],
+   "tagline": "No loan, no EMI",
+   "tag_color": "#16A34A",
+   "xs": [
+    320
+   ],
+   "caption_color": "#16A34A"
+  },
+  {
+   "say": "So fix a budget first. Save every month in advance. And cut the things guests won't even remember.",
+   "type": "list",
+   "title": "Smart wedding money",
+   "items": [
+    "Fix a budget first",
+    "Save in advance",
+    "Cut what guests forget"
+   ],
+   "color": "#16A34A"
+  },
+  {
+   "say": "Big wedding with a loan, or smaller wedding with no loan? Tell me in the comments. And follow Paisa Simple.",
+   "type": "cta",
+   "lines": [
+    "Big wedding or",
+    "no loan?"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
