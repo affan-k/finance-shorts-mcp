@@ -1,0 +1,193 @@
+{
+ "style": "toon",
+ "currency": "₹",
+ "voice": "af_heart",
+ "speed": 1.13,
+ "music_style": "upbeat",
+ "tag": "NOMINEE CHECK",
+ "scenes": [
+  {
+   "say": "Wait! Over eighty six thousand crore rupees is lying unclaimed in Indian bank accounts.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Unclaimed in Indian banks",
+   "stamp": "₹86,000 Cr",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Money gets stuck when a family doesn't know an account exists, or can't claim it easily.",
+   "type": "story",
+   "caption": "Whose money is this?",
+   "figures": [
+    {
+     "char": "priya",
+     "face": "s",
+     "arms": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bag",
+     "x": 800,
+     "y": 1050,
+     "s": 1.1,
+     "label": "UNCLAIMED"
+    },
+    {
+     "kind": "coin",
+     "x": 250,
+     "y": 700,
+     "s": 0.9,
+     "float": true
+    }
+   ],
+   "xs": [
+    430
+   ]
+  },
+  {
+   "say": "Ravi opened his account years ago, and left the nominee box empty. Stay till the end for a free way to find lost money.",
+   "type": "story",
+   "caption": "Nominee: ______",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "hold",
+     "say": "Skip it!"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "FORM"
+    }
+   ],
+   "tagline": "Empty nominee box",
+   "tag_color": "#E11D48"
+  },
+  {
+   "say": "Without a nominee, his family may need extra legal papers, and months, to get his money.",
+   "type": "story",
+   "caption": "Family stuck with paperwork",
+   "figures": [
+    {
+     "char": "priya",
+     "face": "s",
+     "arms": "head"
+    },
+    {
+     "char": "kabir",
+     "face": "o",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 540,
+     "y": 1100,
+     "s": 0.9,
+     "label": "PAPERS"
+    }
+   ],
+   "tagline": "Months of delay",
+   "tag_color": "#EA580C"
+  },
+  {
+   "say": "The good news? Since November twenty twenty five, you can add up to four nominees to your bank account.",
+   "type": "title",
+   "lines": [
+    "Up to 4 nominees",
+    "since 1 Nov 2025"
+   ],
+   "highlight": 0,
+   "color": "#16A34A",
+   "char": "arjun",
+   "pose": "point",
+   "expr": "happy"
+  },
+  {
+   "say": "Arjun split his savings account. Fifty percent to his mother, fifty to his wife. The shares must add up to one hundred.",
+   "type": "story",
+   "caption": "50% Mom + 50% Wife",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 800,
+     "y": 1000,
+     "s": 1.2,
+     "label": "= 100%"
+    }
+   ],
+   "tagline": "Shares add to 100%",
+   "tag_color": "#16A34A"
+  },
+  {
+   "say": "For lockers, nominees come one after another. Update yours at the branch, or in the app if your bank allows it.",
+   "type": "list",
+   "title": "Quick rules",
+   "items": [
+    "Account: split by %",
+    "Locker: one after another",
+    "Update at branch or app"
+   ],
+   "color": "#0891B2"
+  },
+  {
+   "say": "And the free way to find lost money? Search the R B I's UDGAM portal for old accounts in your family's name.",
+   "type": "story",
+   "caption": "Search RBI's UDGAM portal",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "wave"
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "laptop",
+     "x": 800,
+     "y": 1000,
+     "s": 1.25,
+     "label": "UDGAM"
+    }
+   ],
+   "tagline": "Free to search",
+   "tag_color": "#16A34A"
+  },
+  {
+   "say": "Check your nominee today. And follow Paisa Simple for money, made simple.",
+   "type": "cta",
+   "lines": [
+    "Check your",
+    "nominee today"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ],
+ "title": "No Nominee on Your Bank Account? You Can Now Add Up to 4"
+}

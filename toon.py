@@ -674,6 +674,7 @@ def p_hook(c, sc, lt, dur, idx):
         if ks > 0:
             c.save(); c.translate(PW / 2 + 200, 900); c.rotate(-0.18); s2 = 1 + 1.5 * (1 - clamp((lt - st) / 0.18)); c.scale(s2 * ks, s2 * ks)
             fs = 120; wdt = tw(c, sc["stamp"], fs)
+            while wdt > 540 and fs > 72: fs -= 4; wdt = tw(c, sc["stamp"], fs)  # long stamps: shrink to stay clear of the character and edges
             rgb(c, "#FFFFFF"); c.new_path(); rr(c, -wdt / 2 - 40, -fs - 10, wdt + 80, fs + 60, 30); c.fill()
             c.set_line_width(12); rgb(c, RED); c.new_path(); rr(c, -wdt / 2 - 40, -fs - 10, wdt + 80, fs + 60, 30); c.stroke()
             text(c, sc["stamp"], 0, 12, fs, RED); c.restore()
