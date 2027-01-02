@@ -1,0 +1,173 @@
+{
+ "style": "toon",
+ "tag": "SALARY ACCOUNT",
+ "currency": "₹",
+ "voice": "am_michael",
+ "speed": 1.18,
+ "music_style": "upbeat",
+ "scenes": [
+  {
+   "say": "Wait! Changed jobs? Your old salary account could start charging you.",
+   "type": "hook",
+   "word": "WAIT!",
+   "line": "Changed jobs? Your old salary account...",
+   "stamp": "₹1,200",
+   "stamp_at": 0.9,
+   "char": "ravi",
+   "pose": "head"
+  },
+  {
+   "say": "Ravi switched jobs. New salary, new bank. The old account? Forgotten.",
+   "type": "story",
+   "caption": "New job, new bank",
+   "tagline": "Old account forgotten",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "h",
+     "arms": "wave",
+     "walk": -300
+    }
+   ],
+   "props": [
+    {
+     "kind": "bag",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 20,
+     "dy": -20
+    }
+   ]
+  },
+  {
+   "say": "No salary for two or three months, and many banks make it a regular account. Stay for the free fix.",
+   "type": "title",
+   "lines": [
+    "No salary for 2-3 months?",
+    "Now a regular account"
+   ],
+   "highlight": 1,
+   "color": "#EA580C",
+   "char": "ravi",
+   "pose": "shrug",
+   "expr": "worried"
+  },
+  {
+   "say": "Now it may need a minimum balance. Dip below it, and you pay a penalty.",
+   "type": "story",
+   "caption": "Zero-balance perk gone",
+   "tagline": "Below minimum? Penalty",
+   "tag_color": "#E11D48",
+   "figures": [
+    {
+     "char": "ravi",
+     "face": "s",
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 0,
+     "y": 0,
+     "in_hand": true,
+     "dx": 30,
+     "dy": -60,
+     "label": "FINE"
+    }
+   ]
+  },
+  {
+   "say": "And from today, SBI charges up to twelve hundred rupees plus GST a year on some RuPay cards in these accounts. It used to be free.",
+   "type": "stat",
+   "label": "SBI RuPay Select card, from 2 Jan",
+   "value": 1200,
+   "sub": "+ GST a year (Platinum: ₹800). Was free.",
+   "color": "#E11D48",
+   "char": "priya",
+   "expr": "shock",
+   "pose": "head"
+  },
+  {
+   "say": "Arjun checked his old account in the app: the balance rule and the card fee.",
+   "type": "story",
+   "caption": "Arjun checks his old account",
+   "tagline": "Balance rule + card fees",
+   "tag_color": "#0891B2",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "point",
+     "scale": 1.05
+    }
+   ],
+   "xs": [
+    330
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 800,
+     "y": 980,
+     "s": 1.3,
+     "label": "Old account"
+    }
+   ]
+  },
+  {
+   "say": "The free fix? Ask your bank to switch it to a B S B D account. Zero balance, and a debit card with no annual fee.",
+   "type": "story",
+   "caption": "Free fix: switch to BSBD",
+   "tagline": "Zero balance, free card",
+   "tag_color": "#16A34A",
+   "figures": [
+    {
+     "char": "arjun",
+     "face": "h",
+     "arms": "up",
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "kind": "piggy",
+     "x": 830,
+     "y": 1000,
+     "s": 1.1,
+     "float": true
+    },
+    {
+     "kind": "coin",
+     "x": 240,
+     "y": 900,
+     "s": 1.0,
+     "fall": true
+    }
+   ]
+  },
+  {
+   "say": "Or move your new salary there, or close it.",
+   "type": "list",
+   "title": "Your 3 options",
+   "items": [
+    "Switch to zero-balance BSBD",
+    "Move your new salary there",
+    "Close it if you don't need it"
+   ],
+   "color": "#16A34A"
+  },
+  {
+   "say": "Changed jobs? Check your old account. Follow Paisa Simple for more.",
+   "type": "cta",
+   "lines": [
+    "Changed jobs?",
+    "Check your old account"
+   ],
+   "button": "FOLLOW",
+   "char": "arjun"
+  }
+ ]
+}
